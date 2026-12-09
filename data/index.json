@@ -12,19 +12,19 @@
   {
    "ow": "02",
    "woj": "kujawsko-pomorskie",
-   "ok": null,
-   "aktualizacja": null,
-   "ostatnia_proba": null,
-   "liczba": 0,
+   "ok": true,
+   "aktualizacja": "2026-12-09T20:46:35+01:00",
+   "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+   "liczba": 5,
    "runner": "pl"
   },
   {
    "ow": "03",
    "woj": "lubelskie",
-   "ok": null,
-   "aktualizacja": null,
-   "ostatnia_proba": null,
-   "liczba": 0,
+   "ok": true,
+   "aktualizacja": "2026-12-09T20:46:35+01:00",
+   "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+   "liczba": 44,
    "runner": "pl"
   },
   {
@@ -39,10 +39,10 @@
   {
    "ow": "05",
    "woj": "łódzkie",
-   "ok": true,
-   "aktualizacja": "2026-12-09T20:56:39+01:00",
-   "ostatnia_proba": "2026-12-09T20:56:39+01:00",
-   "liczba": 53,
+   "ok": null,
+   "aktualizacja": null,
+   "ostatnia_proba": null,
+   "liczba": 0,
    "runner": "cloud"
   },
   {
@@ -84,10 +84,10 @@
   {
    "ow": "10",
    "woj": "podlaskie",
-   "ok": null,
-   "aktualizacja": null,
-   "ostatnia_proba": null,
-   "liczba": 0,
+   "ok": true,
+   "aktualizacja": "2026-12-09T20:46:35+01:00",
+   "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+   "liczba": 8,
    "runner": "pl"
   },
   {
@@ -111,10 +111,10 @@
   {
    "ow": "13",
    "woj": "świętokrzyskie",
-   "ok": true,
-   "aktualizacja": "2026-12-09T20:46:57+01:00",
-   "ostatnia_proba": "2026-12-09T20:46:57+01:00",
-   "liczba": 13,
+   "ok": null,
+   "aktualizacja": null,
+   "ostatnia_proba": null,
+   "liczba": 0,
    "runner": "cloud"
   },
   {
@@ -129,10 +129,10 @@
   {
    "ow": "15",
    "woj": "wielkopolskie",
-   "ok": null,
-   "aktualizacja": null,
-   "ostatnia_proba": null,
-   "liczba": 0,
+   "ok": true,
+   "aktualizacja": "2026-12-09T20:46:35+01:00",
+   "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+   "liczba": 54,
    "runner": "pl"
   },
   {

@@ -1,0 +1,1725 @@
+{
+ "ow": "03",
+ "woj": "lubelskie",
+ "system": "ap-pubpst",
+ "url": "https://www-2.nfz-lublin.pl/ap-pubpst/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T20:46:35+01:00",
+ "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+ "liczba": 44,
+ "records": [
+  {
+   "numer": "03-27-000015/SZP/03/5/03.0000.483.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów LUBARTOWSKI, LUBELSKI, LUBLIN, ŁĘCZYŃSKI, OPOLSKI, PUŁAWSKI, ŚWIDNICKI, RYCKI, JANOWSKI, KRAŚNICKI lista powiatów",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000015/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000015_SZP_03_5_03_0000_483_02_01/Ogoszenie_postepowania_nr_03_27_000015_SZP_03_5_03_0000_483_.rtf",
+     "sha1": "e24b6a6e554b8121699cae3902ad400cc97405ac",
+     "rozmiar": 80483,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000015/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000015_SZP_03_5_03_0000_483_02_01/Plik_zpo_do_postepowania_nr_03_27_000015_SZP_03_5_03_0000_48.zip",
+     "sha1": "54d61ed8504730d5f1cb937291950b2f2caabb01",
+     "rozmiar": 33275,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000014/SZP/03/5/03.0000.483.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000014/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000014_SZP_03_5_03_0000_483_02_01/Ogoszenie_postepowania_nr_03_27_000014_SZP_03_5_03_0000_483_.rtf",
+     "sha1": "ebe47e490d7605ef83c181d376c51efb10ac8143",
+     "rozmiar": 80463,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000014/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000014_SZP_03_5_03_0000_483_02_01/Plik_zpo_do_postepowania_nr_03_27_000014_SZP_03_5_03_0000_48.zip",
+     "sha1": "bab79d89a9258fc2fa854f02df719611b11ae6fc",
+     "rozmiar": 33271,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000013/SZP/03/5/03.0000.483.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIAŁA PODLASKA, BIALSKI, ŁUKOWSKI, PARCZEWSKI, RADZYŃSKI, WŁODAWSKI lista powiatów",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000013/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000013_SZP_03_5_03_0000_483_02_01/Ogoszenie_postepowania_nr_03_27_000013_SZP_03_5_03_0000_483_.rtf",
+     "sha1": "f3ae753e93496412440dfd3a3fd3a495ad361133",
+     "rozmiar": 80431,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000013/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000013_SZP_03_5_03_0000_483_02_01/Plik_zpo_do_postepowania_nr_03_27_000013_SZP_03_5_03_0000_48.zip",
+     "sha1": "2bd5f7584c9999cad8dc74a5593029366dbd446b",
+     "rozmiar": 33251,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000012/SZP/03/5/03.0000.482.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000012/SZP/03/5/03.0000.482.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000012_SZP_03_5_03_0000_482_02_01/Ogoszenie_postepowania_nr_03_27_000012_SZP_03_5_03_0000_482_.rtf",
+     "sha1": "a5a1b4a37c55201c94b86221c2c560af8063bc30",
+     "rozmiar": 80313,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000012/SZP/03/5/03.0000.482.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000012_SZP_03_5_03_0000_482_02_01/Plik_zpo_do_postepowania_nr_03_27_000012_SZP_03_5_03_0000_48.zip",
+     "sha1": "60dee1a76461247fd53e541b8910086069acf652",
+     "rozmiar": 34535,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000011/SZP/03/5/03.0000.481.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów LUBARTOWSKI, LUBELSKI, LUBLIN, ŁĘCZYŃSKI, OPOLSKI, PUŁAWSKI, ŚWIDNICKI, RYCKI, JANOWSKI, KRAŚNICKI lista powiatów",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000011/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000011_SZP_03_5_03_0000_481_02_01/Ogoszenie_postepowania_nr_03_27_000011_SZP_03_5_03_0000_481_.rtf",
+     "sha1": "dd91b2784cb78101e0d10d6b5aa8d3a3a15ea936",
+     "rozmiar": 80504,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000011/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000011_SZP_03_5_03_0000_481_02_01/Plik_zpo_do_postepowania_nr_03_27_000011_SZP_03_5_03_0000_48.zip",
+     "sha1": "ed1c092177695d45f524d66b230fd54daa5be810",
+     "rozmiar": 33360,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000010/SZP/03/5/03.0000.481.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000010/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000010_SZP_03_5_03_0000_481_02_01/Ogoszenie_postepowania_nr_03_27_000010_SZP_03_5_03_0000_481_.rtf",
+     "sha1": "a6d34dab0d9725ad13a48973f76308253f9e7bc3",
+     "rozmiar": 80484,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000010/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000010_SZP_03_5_03_0000_481_02_01/Plik_zpo_do_postepowania_nr_03_27_000010_SZP_03_5_03_0000_48.zip",
+     "sha1": "086524af9a114f6a8463a549b6ef64cb01e507e5",
+     "rozmiar": 33345,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000009/SZP/03/5/03.0000.481.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIAŁA PODLASKA, BIALSKI, ŁUKOWSKI, PARCZEWSKI, RADZYŃSKI, WŁODAWSKI lista powiatów",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000009/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000009_SZP_03_5_03_0000_481_02_01/Ogoszenie_postepowania_nr_03_27_000009_SZP_03_5_03_0000_481_.rtf",
+     "sha1": "f112025de65a04ed7fb70c8ce26299dee2eaeb50",
+     "rozmiar": 80452,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000009/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000009_SZP_03_5_03_0000_481_02_01/Plik_zpo_do_postepowania_nr_03_27_000009_SZP_03_5_03_0000_48.zip",
+     "sha1": "79cd7968435c6972feeaf7ae2f9f9e1fda8d97e9",
+     "rozmiar": 33331,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000008/SZP/03/5/03.0000.480.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2027-01-29 - 2031-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000008/SZP/03/5/03.0000.480.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000008_SZP_03_5_03_0000_480_02_01/Ogoszenie_postepowania_nr_03_27_000008_SZP_03_5_03_0000_480_.rtf",
+     "sha1": "e00e9cabbaf98dfaf9c573ea4e597fe6bd539edc",
+     "rozmiar": 80318,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000008/SZP/03/5/03.0000.480.02/01 (2026-11-19)",
+     "plik": "pliki/OW03/03_27_000008_SZP_03_5_03_0000_480_02_01/Plik_zpo_do_postepowania_nr_03_27_000008_SZP_03_5_03_0000_48.zip",
+     "sha1": "03b3bdce19e6d5283ad833db88068a417d408922",
+     "rozmiar": 33262,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000002/SZP/03/5/03.0000.355.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-09-28",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat ŁĘCZYŃSKI",
+   "okres": "2027-01-01 - 2030-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000002/SZP/03/5/03.0000.355.02/01 (2026-09-28)",
+     "plik": "pliki/OW03/03_27_000002_SZP_03_5_03_0000_355_02_01/Ogoszenie_postepowania_nr_03_27_000002_SZP_03_5_03_0000_355_.rtf",
+     "sha1": "333af4a035baed3fb29397997c2dcc4a7cec72b1",
+     "rozmiar": 80999,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000002/SZP/03/5/03.0000.355.02/01 (2026-09-28)",
+     "plik": "pliki/OW03/03_27_000002_SZP_03_5_03_0000_355_02_01/Plik_zpo_do_postepowania_nr_03_27_000002_SZP_03_5_03_0000_35.zip",
+     "sha1": "7611dc865fc6cf5805178f82a0cfbf70a6691267",
+     "rozmiar": 33127,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-27-000001/SZP/03/5/03.0000.332.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-09-28",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat ŁĘCZYŃSKI",
+   "okres": "2027-01-01 - 2030-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-27-000001/SZP/03/5/03.0000.332.02/01 (2026-09-28)",
+     "plik": "pliki/OW03/03_27_000001_SZP_03_5_03_0000_332_02_01/Ogoszenie_postepowania_nr_03_27_000001_SZP_03_5_03_0000_332_.rtf",
+     "sha1": "47d3d02ab177002df7e85ae27cd2e2c24b2388ba",
+     "rozmiar": 81139,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-27-000001/SZP/03/5/03.0000.332.02/01 (2026-09-28)",
+     "plik": "pliki/OW03/03_27_000001_SZP_03_5_03_0000_332_02_01/Plik_zpo_do_postepowania_nr_03_27_000001_SZP_03_5_03_0000_33.zip",
+     "sha1": "329783a242182f6926b388046fe3c804e9a404ea",
+     "rozmiar": 33962,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-26-000494/SZP/03/5/03.0000.479.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-05",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-10-16 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000494/SZP/03/5/03.0000.479.02/01 (2026-08-05)",
+     "plik": "pliki/OW03/03_26_000494_SZP_03_5_03_0000_479_02_01/Ogoszenie_postepowania_nr_03_26_000494_SZP_03_5_03_0000_479_.rtf",
+     "sha1": "f565e6a1dfb86b47e64b992b4b2764141e0a7640",
+     "rozmiar": 80594,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000494/SZP/03/5/03.0000.479.02/01 (2026-08-05)",
+     "plik": "pliki/OW03/03_26_000494_SZP_03_5_03_0000_479_02_01/Plik_zpo_do_postepowania_nr_03_26_000494_SZP_03_5_03_0000_47.zip",
+     "sha1": "82d5894a646d574821d2a0d670dcfb1a32fe225e",
+     "rozmiar": 33437,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000494/SZP/03/5/03.0000.479.02/01 (2026-09-25)",
+     "plik": "pliki/OW03/03_26_000494_SZP_03_5_03_0000_479_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000494_SZP_03_5_03.rtf",
+     "sha1": "fcc8ad62459974bfe2ee914ca0ff87c1f32b7520",
+     "rozmiar": 52369,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|PORADNIA OKULISTYCZNA OGÓLNA 20-079 LUBLIN ul. CHMIELNA 1|11458|"
+  },
+  {
+   "numer": "03-26-000362/SZP/03/5/03.0000.357.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000362/SZP/03/5/03.0000.357.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000362_SZP_03_5_03_0000_357_02_01/Ogoszenie_postepowania_nr_03_26_000362_SZP_03_5_03_0000_357_.rtf",
+     "sha1": "ae3508ee0b5d3d7d71a44cc22d4df03b4c4d4ff0",
+     "rozmiar": 82194,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000362/SZP/03/5/03.0000.357.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000362_SZP_03_5_03_0000_357_02_01/Plik_zpo_do_postepowania_nr_03_26_000362_SZP_03_5_03_0000_35.zip",
+     "sha1": "eae1f9abbe1637c1283ba90a2a622edd633d1b3a",
+     "rozmiar": 33835,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000362/SZP/03/5/03.0000.357.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000362_SZP_03_5_03_0000_357_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000362_SZP_03_5_03.rtf",
+     "sha1": "f89aaed1340a8b88cae5ca26588e54597dd7d70a",
+     "rozmiar": 57099,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ALLMEDICA LUBLIN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|20-362 LUBLIN ul. KAZIMIERZA PRZERWY-TETMAJERA 21|PORADNIA REHABILITACYJNA 20-362 LUBLIN ul. TETMAJERA 21|55884| 2|SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PAWŁA II W ZAMOŚCIU|22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA II 10|ODDZIAŁ REHABILITACJI 22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA 10|12346| 3|SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PAWŁA II W ZAMOŚCIU|22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA II 10|PORADNIA REHABILITACYJNA 22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA 10|12836| 4|SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PAWŁA II W ZAMOŚCIU|22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA II 10|PODODDZIAŁ REHABILITACJI NEUROLOGICZNEJ 22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA 10|29069| 5|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|PORADNIA REHABILITACYJNA 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11667| 6|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|KLINICZNY ODDZIAŁ REHABILITACJI 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11711|"
+  },
+  {
+   "numer": "03-26-000361/SZP/03/5/03.0000.339.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIALSKI, BIAŁA PODLASKA, LUBARTOWSKI, ŁUKOWSKI, PARCZEWSKI, PUŁAWSKI, RADZYŃSKI, WŁODAWSKI, lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000361/SZP/03/5/03.0000.339.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000361_SZP_03_5_03_0000_339_02_01/Ogoszenie_postepowania_nr_03_26_000361_SZP_03_5_03_0000_339_.rtf",
+     "sha1": "2b20e9ad472fdaa3cc960bbde02ca3442b4fb2bd",
+     "rozmiar": 82537,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000361/SZP/03/5/03.0000.339.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000361_SZP_03_5_03_0000_339_02_01/Plik_zpo_do_postepowania_nr_03_26_000361_SZP_03_5_03_0000_33.zip",
+     "sha1": "b7c4fc80053a493b2fab067bf58ccb26c4767235",
+     "rozmiar": 33336,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000361/SZP/03/5/03.0000.339.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000361_SZP_03_5_03_0000_339_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000361_SZP_03_5_03.rtf",
+     "sha1": "619235176a5c2d55f5c8b7d210e2402ea7c0a5be",
+     "rozmiar": 55112,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|54-202 WROCŁAW ul. LEGNICKA 48/BUD.F|STACJA DIALIZ BIAŁA PODLASKA 21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|41751| 2|DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|54-202 WROCŁAW ul. LEGNICKA 48/BUD.F|STACJA DIALIZ RADZYŃ PODLASKI 21-300 RADZYŃ PODLASKI ul. WISZNICKA 111|49479| 3|DIAVERUM POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|04-769 WAWER ul. CYLICHOWSKA 13/15|STACJA DIALIZ 21-100 LUBARTÓW ul. SŁOWACKIEGO 7|40271| 4|FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|60-118 POZNAŃ ul. KRZYWA 13|OŚRODEK DIALIZ NR 20 W PUŁAWACH 24-100 PUŁAWY ul. BEMA 1|37636|"
+  },
+  {
+   "numer": "03-26-000360/SZP/03/5/03.0000.339.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów JANOWSKI, KRAŚNICKI, LUBELSKI, ŁĘCZYŃSKI, OPOLSKI, RYCKI, ŚWIADNICKI, LUBLIN lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000360/SZP/03/5/03.0000.339.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000360_SZP_03_5_03_0000_339_02_01/Ogoszenie_postepowania_nr_03_26_000360_SZP_03_5_03_0000_339_.rtf",
+     "sha1": "85ba607531cd027b37d3ba35b9bb504b786413ba",
+     "rozmiar": 82522,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000360/SZP/03/5/03.0000.339.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000360_SZP_03_5_03_0000_339_02_01/Plik_zpo_do_postepowania_nr_03_26_000360_SZP_03_5_03_0000_33.zip",
+     "sha1": "68cc1b842709c98b2037be0daf6ac98ddc6ca87e",
+     "rozmiar": 33318,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000360/SZP/03/5/03.0000.339.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000360_SZP_03_5_03_0000_339_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000360_SZP_03_5_03.rtf",
+     "sha1": "0136bccb89b0b99f85f0291d8748a789fc105a9d",
+     "rozmiar": 56093,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|54-202 WROCŁAW ul. LEGNICKA 48/BUD.F|STACJA DIALIZ ŁĘCZNA 21-010 ŁĘCZNA ul. KRASNYSTAWSKA 52|53565| 2|DIAVERUM POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|04-769 WAWER ul. CYLICHOWSKA 13/15|STACJA DIALIZ 20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|11729| 3|DIAVERUM POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|04-769 WAWER ul. CYLICHOWSKA 13/15|STACJA DIALIZ 20-718 LUBLIN ul. AL. KRAŚNICKA 100|40265| 4|DIAVERUM POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|04-769 WAWER ul. CYLICHOWSKA 13/15|STACJA DIALIZ 23-300 JANÓW LUBELSKI ul. JANA ZAMOYSKIEGO 149|40270| 5|FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|60-118 POZNAŃ ul. KRZYWA 13|STACJA DIALIZ 23-200 KRAŚNIK ul. FRYDERYKA CHOPINA 13|51217|"
+  },
+  {
+   "numer": "03-26-000359/SZP/03/5/03.0000.339.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000359/SZP/03/5/03.0000.339.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000359_SZP_03_5_03_0000_339_02_01/Ogoszenie_postepowania_nr_03_26_000359_SZP_03_5_03_0000_339_.rtf",
+     "sha1": "8f5d6e7df876ca87581830243e5f6b66b5a04ff2",
+     "rozmiar": 82535,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000359/SZP/03/5/03.0000.339.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000359_SZP_03_5_03_0000_339_02_01/Plik_zpo_do_postepowania_nr_03_26_000359_SZP_03_5_03_0000_33.zip",
+     "sha1": "4b7c352e333778eabe487660845b57910f852d31",
+     "rozmiar": 33337,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000359/SZP/03/5/03.0000.339.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000359_SZP_03_5_03_0000_339_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000359_SZP_03_5_03.rtf",
+     "sha1": "492008c35e7e9b7cfc1149aebab0f3339f6a159f",
+     "rozmiar": 55133,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|54-202 WROCŁAW ul. LEGNICKA 48/BUD.F|STACJA DIALIZ HRUBIESZÓW 22-500 HRUBIESZÓW ul. JÓZEFA PIŁSUDSKIEGO 11|49477| 2|DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|54-202 WROCŁAW ul. LEGNICKA 48/BUD.F|STACJA DIALIZ KRASNYSTAW 22-300 KRASNYSTAW ul. SOBIESKIEGO 4B|49478| 3|DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|54-202 WROCŁAW ul. LEGNICKA 48/BUD.F|STACJA DIALIZ TOMASZÓW LUBELSKI 22-600 TOMASZÓW LUBELSKI ul. ALEJE GRUNWALDZKIE 1|53564| 4|FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|60-118 POZNAŃ ul. KRZYWA 13|OŚRODEK DIALIZ NR 51 W CHEŁMIE 22-100 CHEŁM ul. SZPITALNA 53B|39173|"
+  },
+  {
+   "numer": "03-26-000358/SZP/03/5/03.0000.433.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000358/SZP/03/5/03.0000.433.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000358_SZP_03_5_03_0000_433_02_01/Ogoszenie_postepowania_nr_03_26_000358_SZP_03_5_03_0000_433_.rtf",
+     "sha1": "585ee30e120b3c8f74a9b28f55cbe202c810f106",
+     "rozmiar": 82138,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000358/SZP/03/5/03.0000.433.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000358_SZP_03_5_03_0000_433_02_01/Plik_zpo_do_postepowania_nr_03_26_000358_SZP_03_5_03_0000_43.zip",
+     "sha1": "ddf0a5cd350f32addb1b934f406fddbbbd988361",
+     "rozmiar": 32834,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000358/SZP/03/5/03.0000.433.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000358_SZP_03_5_03_0000_433_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000358_SZP_03_5_03.rtf",
+     "sha1": "2e8fcfa53f61848cb093c6bec0c7f7ec3a548c4a",
+     "rozmiar": 53999,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ALLMEDICA LUBLIN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|20-362 LUBLIN ul. KAZIMIERZA PRZERWY-TETMAJERA 21|PORADNIA NEUROLOGICZNA TETMAJERA 20-362 LUBLIN ul. TETMAJERA 21|37563| 2|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|PORADNIA NEUROLOGICZNA 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11664| 3|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|KLINICZNY ODDZIAŁ NEUROLOGII 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11701|"
+  },
+  {
+   "numer": "03-26-000357/SZP/03/5/03.0000.370.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIALSKI, LUBELSKI, AMD lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000357/SZP/03/5/03.0000.370.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000357_SZP_03_5_03_0000_370_02_01/Ogoszenie_postepowania_nr_03_26_000357_SZP_03_5_03_0000_370_.rtf",
+     "sha1": "dec1217b00b74af11521902d27d7120b7b9c716a",
+     "rozmiar": 82346,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000357/SZP/03/5/03.0000.370.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000357_SZP_03_5_03_0000_370_02_01/Plik_zpo_do_postepowania_nr_03_26_000357_SZP_03_5_03_0000_37.zip",
+     "sha1": "30ee20e360e2393c848bd41fe11e773751b780d9",
+     "rozmiar": 33222,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000357/SZP/03/5/03.0000.370.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000357_SZP_03_5_03_0000_370_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000357_SZP_03_5_03.rtf",
+     "sha1": "af7561fc93fcb0e029d468e10a60b45a3cadb7f6",
+     "rozmiar": 65090,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|BALMED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|20-451 LUBLIN ul. KUNICKIEGO 181|PORADNIA OKULISTYCZNA 20-451 LUBLIN ul. WŁADYSŁAWA KUNICKIEGO 181|54096| 2|CENTRUM MEDYCZNE \"SANITAS\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|20-022 LUBLIN ul. OKOPOWA 3|PORADNIA OKULISTYCZNA 20-022 LUBLIN ul. OKOPOWA 3|10936| 3|CENTRUM MEDYCZNE \"SANITAS\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|20-022 LUBLIN ul. OKOPOWA 3|ODDZIAŁ LECZENIA JEDNEGO DNIA 20-022 LUBLIN ul. OKOPOWA 3|20109| 4|CENTRUM OKULISTYCZNE EYEMED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|20-093 LUBLIN ul. DRA WITOLDA CHODŹKI 10A/401|ZESPÓŁ CHIRURGII JEDNEGO DNIA W ZAKRESIE ZABIEGÓW OKULISTYCZNYCH 20-718 LUBLIN ul. ALEJA KRAŚNICKA 27/B211|57130| 5|GABINETY OKULISTYCZNE SP. Z O.O.|20-066 LUBLIN ul. SPOKOJNA 17/9|PORADNIA OKULISTYCZNA 20-704 LUBLIN ul. WOJCIECHOWSKA 3|55424| 6|NOWOCZESNE CENTRUM MEDYCZNE OKOKLINIK SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA JAWNA|01-493 WARSZAWA ul. ORLICH GNIAZD 8/13|PORADNIA OKULISTYCZNA 20-625 LUBLIN ul. LEONARDA 12|28999| 7|OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI|20-055 LUBLIN ul. SKAUTÓW 11B/21|ODDZIAŁ LECZENIA JEDNEGO DNIA 23-100 BYCHAWA ul. PIŁSUDSKIEGO 28-30|43091| 8|OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI|20-055 LUBLIN ul. SKAUTÓW 11B/21|PORADNIA OKULISTYCZNA 23-100 BYCHAWA ul. PIŁSUDSKIEGO 28-30|44001| 9|OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI|20-055 LUBLIN ul. SKAUTÓW 11B/21|PORADNIA OKULISTYCZNA 20-540 LUBLIN ul. RADOŚCI 9/5A|48241| 10|OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI|20-055 LUBLIN ul. SKAUTÓW 11B/21|ODDZIAŁ LECZENIA JEDNEGO DNIA 20-470 LUBLIN ul. NAŁKOWSKICH 107A/3|50891| 11|OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI|20-055 LUBLIN ul. SKAUTÓW 11B/21|PORADNIA OKULISTYCZNA 20-470 LUBLIN ul. NAŁKOWSKICH 107A/3|54101| 12|OPHTHAL SP. ZO.O.|20-562 LUBLIN ul. SZCZYTOWA 7|OFTAL GABINETY OKULISTYCZNE 20-562 LUBLIN ul. SZCZYTOWA 7|57025| 13|OŚRODEK CHIRURGII OKA PROF. ZAGÓRSKIEGO W NAŁĘCZOWIE SPÓŁKA Z O.O.|24-140 NAŁĘCZÓW ul. AL. STANISŁAWA MAŁACHOWSKIEGO 5|PORADNIA OKULISTYCZNA 24-140 NAŁĘCZÓW ul. KASZTANOWA 6|17868| 14|OŚRODEK CHIRURGII OKA PROF. ZAGÓRSKIEGO W NAŁĘCZOWIE SPÓŁKA Z O.O.|24-140 NAŁĘCZÓW ul. AL. STANISŁAWA MAŁACHOWSKIEGO 5|ODDZIAŁ OKULISTYCZNY JEDNEGO DNIA 24-140 NAŁĘCZÓW ul. AL. KASZTANOWA 6|49363|"
+  },
+  {
+   "numer": "03-26-000356/SZP/03/5/03.0000.370.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000356/SZP/03/5/03.0000.370.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000356_SZP_03_5_03_0000_370_02_01/Ogoszenie_postepowania_nr_03_26_000356_SZP_03_5_03_0000_370_.rtf",
+     "sha1": "01990931db65f1f4a3a4cb54a535d4280f2f0dce",
+     "rozmiar": 82228,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000356/SZP/03/5/03.0000.370.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000356_SZP_03_5_03_0000_370_02_01/Plik_zpo_do_postepowania_nr_03_26_000356_SZP_03_5_03_0000_37.zip",
+     "sha1": "a67719f0b0f0fd4dd72638d7a4b03c049ec71dcf",
+     "rozmiar": 33190,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000356/SZP/03/5/03.0000.370.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000356_SZP_03_5_03_0000_370_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000356_SZP_03_5_03.rtf",
+     "sha1": "5b948457a663c00f857cbdcb389f1ecf4c6effac",
+     "rozmiar": 57158,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|BOGUSŁAW WOJDA - NIEPUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ PORADNIE SPECJALISTYCZNE|22-460 SZCZEBRZESZYN ul. PLAC TADEUSZA KOŚCIUSZKI 25|PORADNIA OKULISTYCZNA 22-460 SZCZEBRZESZYN ul. PLAC TADEUSZA KOŚCIUSZKI 25|26324| 2|BOGUSŁAW WOJDA - NIEPUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ PORADNIE SPECJALISTYCZNE|22-460 SZCZEBRZESZYN ul. PLAC TADEUSZA KOŚCIUSZKI 25|CHIRURGIA JEDNEGO DNIA 22-460 SZCZEBRZESZYN ul. PLAC KOŚCIUSZKI 25|29782| 3|CENTRUM OKULISTYKI OKO-MED. SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. POLNA 9A|PORADNIA OKULISTYCZNA 22-400 ZAMOŚĆ ul. POLNA 9A|15388| 4|CENTRUM OKULISTYKI OKO-MED. SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. POLNA 9A|ODDZIAŁ OKULISTYCZNY 22-400 ZAMOŚĆ ul. POLNA 9A|15390| 5|OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI|20-055 LUBLIN ul. SKAUTÓW 11B/21|ODDZIAŁ LECZENIA JEDNEGO DNIA W TOMASZOWIE LUBELSKIM, WYSPIAŃSKIEGO 23 22-600 TOMASZÓW LUBELSKI ul. WYSPIAŃSKIEGO 23|41787| 6|OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI|20-055 LUBLIN ul. SKAUTÓW 11B/21|PORADNIA OKULISTYCZNA W TOMASZOWIE LUBELSKIM, WYSPIAŃSKIEGO 23 22-600 TOMASZÓW LUBELSKI ul. WYSPIAŃSKIEGO 23|41977|"
+  },
+  {
+   "numer": "03-26-000355/SZP/03/5/03.0000.337.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIALSKI, BIAŁA PODLASKA lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000355/SZP/03/5/03.0000.337.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000355_SZP_03_5_03_0000_337_02_01/Ogoszenie_postepowania_nr_03_26_000355_SZP_03_5_03_0000_337_.rtf",
+     "sha1": "b4c3811ec735ad20fb38cb96791742adfb697577",
+     "rozmiar": 82184,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000355/SZP/03/5/03.0000.337.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000355_SZP_03_5_03_0000_337_02_01/Plik_zpo_do_postepowania_nr_03_26_000355_SZP_03_5_03_0000_33.zip",
+     "sha1": "8491c43004569fee592c25ea6042f0d47cd399ea",
+     "rozmiar": 33469,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000355/SZP/03/5/03.0000.337.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000355_SZP_03_5_03_0000_337_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000355_SZP_03_5_03.rtf",
+     "sha1": "fe11e9f41d74082251549ca2614f337e588459e0",
+     "rozmiar": 52007,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|54-202 WROCŁAW ul. LEGNICKA 48/BUD.F|PORADNIA NEFROLOGICZNA BIAŁA PODLASKA 21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|41750|"
+  },
+  {
+   "numer": "03-26-000354/SZP/03/5/03.0000.435.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000354/SZP/03/5/03.0000.435.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000354_SZP_03_5_03_0000_435_02_01/Ogoszenie_postepowania_nr_03_26_000354_SZP_03_5_03_0000_435_.rtf",
+     "sha1": "df10bd384fa9ea63c99b61fce35fc6f57877ef7a",
+     "rozmiar": 82126,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000354/SZP/03/5/03.0000.435.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000354_SZP_03_5_03_0000_435_02_01/Plik_zpo_do_postepowania_nr_03_26_000354_SZP_03_5_03_0000_43.zip",
+     "sha1": "ae7a861e827550136303e208613c58c86dda5f99",
+     "rozmiar": 33294,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000354/SZP/03/5/03.0000.435.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000354_SZP_03_5_03_0000_435_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000354_SZP_03_5_03.rtf",
+     "sha1": "0a38635dca7ce836339a6b2096e43159ba5984c9",
+     "rozmiar": 59361,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W PUŁAWACH|24-100 PUŁAWY ul. JÓZEFA BEMA 1|PORADNIA REUMATOLOGICZNA DLA DOROSŁYCH I DZIECI 24-100 PUŁAWY ul. CENTRALNA 16|10571| 2|SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W PUŁAWACH|24-100 PUŁAWY ul. JÓZEFA BEMA 1|PODODDZIAŁ REUMATOLOGICZNY 24-100 PUŁAWY ul. BEMA 1|10822| 3|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|PORADNIA CHORÓB PŁUC I GRUŹLICY 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11563| 4|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|PORADNIA REUMATOLOGICZNA 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11668| 5|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|KLINICZNY ODDZIAŁ PNEUMONOLOGII, ALERGOLOGII, ONKOLOGII PULMONOLOGICZNEJ I CHORÓB WEWNĘTRZNYCH 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11688| 6|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|KLINICZNY ODDZIAŁ REUMATOLOGII, UKŁADOWYCH CHORÓB TKANKI ŁĄCZNEJ I CHORÓB WEWNĘTRZNYCH 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11705| 7|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-718 LUBLIN ul. ALEJA KRAŚNICKA 100|ODDZIAŁ CHORÓB PŁUC I GRUŹLICY NR 2 20-468 LUBLIN ul. ZBIGNIEWA HERBERTA 21|54724| 8|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-718 LUBLIN ul. ALEJA KRAŚNICKA 100|PORADNIA GRUŹLICY I CHORÓB PŁUC 20-468 LUBLIN ul. ZBIGNIEWA HERBERTA 21|54768|"
+  },
+  {
+   "numer": "03-26-000353/SZP/03/5/03.0000.418.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000353/SZP/03/5/03.0000.418.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000353_SZP_03_5_03_0000_418_02_01/Ogoszenie_postepowania_nr_03_26_000353_SZP_03_5_03_0000_418_.rtf",
+     "sha1": "ae75b4b6f0812af5150779af89e7e356e9227d69",
+     "rozmiar": 82105,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000353/SZP/03/5/03.0000.418.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000353_SZP_03_5_03_0000_418_02_01/Plik_zpo_do_postepowania_nr_03_26_000353_SZP_03_5_03_0000_41.zip",
+     "sha1": "91210437bc290a021830b6f4041c584453773518",
+     "rozmiar": 32757,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-26-000352/SZP/03/5/03.0000.412.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów LUBLIN, LUBELSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000352/SZP/03/5/03.0000.412.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000352_SZP_03_5_03_0000_412_02_01/Ogoszenie_postepowania_nr_03_26_000352_SZP_03_5_03_0000_412_.rtf",
+     "sha1": "20cd5e5c68f090b3c5cd251390988b57ea563d76",
+     "rozmiar": 82110,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000352/SZP/03/5/03.0000.412.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000352_SZP_03_5_03_0000_412_02_01/Plik_zpo_do_postepowania_nr_03_26_000352_SZP_03_5_03_0000_41.zip",
+     "sha1": "8b204af452185dcef6e04ede1dba50bb0efbcd7d",
+     "rozmiar": 32994,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000352/SZP/03/5/03.0000.412.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000352_SZP_03_5_03_0000_412_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000352_SZP_03_5_03.rtf",
+     "sha1": "fa16e841bc3b55aa395299689d3eb3a506db5383",
+     "rozmiar": 51990,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE|20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|ODDZIAŁ PEDIATRII CHORÓB PŁUC I REUMATOLOGII 20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|11060|"
+  },
+  {
+   "numer": "03-26-000351/SZP/03/5/03.0000.356.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000351/SZP/03/5/03.0000.356.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000351_SZP_03_5_03_0000_356_02_01/Ogoszenie_postepowania_nr_03_26_000351_SZP_03_5_03_0000_356_.rtf",
+     "sha1": "4838e6df088a25a443c25efc21c9a6c188a524d0",
+     "rozmiar": 82120,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000351/SZP/03/5/03.0000.356.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000351_SZP_03_5_03_0000_356_02_01/Plik_zpo_do_postepowania_nr_03_26_000351_SZP_03_5_03_0000_35.zip",
+     "sha1": "993ef4b483e85872bde96d6b65c0fab10a2eefed",
+     "rozmiar": 34791,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000351/SZP/03/5/03.0000.356.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000351_SZP_03_5_03_0000_356_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000351_SZP_03_5_03.rtf",
+     "sha1": "6c504ac91e85b96ce825cc753d26fa82f8e7351e",
+     "rozmiar": 58417,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|PORADNIA ONKOLOGICZNA 20-080 LUBLIN ul. RADZIWIŁŁOWSKA 13|36189| 2|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|ODDZIAŁ ONKOLOGII KLINICZNEJ 20-080 LUBLIN ul. RADZIWIŁŁOWSKA 13|48466| 3|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|ODDZIAŁ CHEMIOTERAPII DZIENNEJ-PODODDZIAŁ ONKOLOGII KLINICZNEJ 20-081 LUBLIN ul. STANISŁAWA STASZICA 16|56549| 4|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-718 LUBLIN ul. ALEJA KRAŚNICKA 100|ODDZIAŁ UROLOGII I ONKOLOGII UROLOGICZNEJ Z CENTRUM LECZENIA KAMICY UKŁADU MOCZOWEGO 20-718 LUBLIN ul. AL. KRAŚNICKA 100|10642| 5|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-718 LUBLIN ul. ALEJA KRAŚNICKA 100|PORADNIA ONKOLOGICZNA 20-718 LUBLIN ul. AL. KRAŚNICKA 100|10665| 6|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-718 LUBLIN ul. ALEJA KRAŚNICKA 100|PORADNIA UROLOGICZNA 20-468 LUBLIN ul. ZBIGNIEWA HERBERTA 21|54770| 7|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-718 LUBLIN ul. ALEJA KRAŚNICKA 100|ODDZIAŁ ONKOLOGII KLINICZNEJ 20-718 LUBLIN ul. AL. KRAŚNICKA 100|54982|"
+  },
+  {
+   "numer": "03-26-000350/SZP/03/5/03.0000.355.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000350/SZP/03/5/03.0000.355.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000350_SZP_03_5_03_0000_355_02_01/Ogoszenie_postepowania_nr_03_26_000350_SZP_03_5_03_0000_355_.rtf",
+     "sha1": "6e19e66020bd0f61651d73065cf3714a216c0f32",
+     "rozmiar": 82166,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000350/SZP/03/5/03.0000.355.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000350_SZP_03_5_03_0000_355_02_01/Plik_zpo_do_postepowania_nr_03_26_000350_SZP_03_5_03_0000_35.zip",
+     "sha1": "af2687ee8b8673335151d202d5bf861a9d175829",
+     "rozmiar": 33412,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000350/SZP/03/5/03.0000.355.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000350_SZP_03_5_03_0000_355_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000350_SZP_03_5_03.rtf",
+     "sha1": "068c7ac9ced253a9b7dffb4903ec6f245e8e4d41",
+     "rozmiar": 55192,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W BIAŁEJ PODLASKIEJ|21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|ODDZIAŁ CHORÓB WEWNĘTRZNYCH 21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|10767| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W BIAŁEJ PODLASKIEJ|21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|PORADNIA GASTROENTEROLOGICZNA 21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|10823| 3|1 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-049 LUBLIN ul. ALEJE RACŁAWICKIE 23|PORADNIA GASTROLOGICZNA 20-904 LUBLIN ul. AL. RACŁAWICKIE 23|12484| 4|1 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-049 LUBLIN ul. ALEJE RACŁAWICKIE 23|ODDZIAŁ GASTROENTEROLOGICZNY 20-904 LUBLIN ul. AL. RACŁAWICKIE 23|15156|"
+  },
+  {
+   "numer": "03-26-000349/SZP/03/5/03.0000.332.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000349/SZP/03/5/03.0000.332.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000349_SZP_03_5_03_0000_332_02_01/Ogoszenie_postepowania_nr_03_26_000349_SZP_03_5_03_0000_332_.rtf",
+     "sha1": "461e69ca06ef7f344cceca1ea4df341c92280a3a",
+     "rozmiar": 82130,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000349/SZP/03/5/03.0000.332.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000349_SZP_03_5_03_0000_332_02_01/Plik_zpo_do_postepowania_nr_03_26_000349_SZP_03_5_03_0000_33.zip",
+     "sha1": "ab1a1e7ea706e402f440c774c3939e032be1ca60",
+     "rozmiar": 33082,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000349/SZP/03/5/03.0000.332.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000349_SZP_03_5_03_0000_332_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000349_SZP_03_5_03.rtf",
+     "sha1": "de390af4d911e1301f5bed79ec36079c8fd1f6f8",
+     "rozmiar": 55156,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W BIAŁEJ PODLASKIEJ|21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|ODDZIAŁ CHORÓB WEWNĘTRZNYCH 21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|10767| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W BIAŁEJ PODLASKIEJ|21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|PORADNIA GASTROENTEROLOGICZNA 21-500 BIAŁA PODLASKA ul. TEREBELSKA 57-65|10823| 3|1 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-049 LUBLIN ul. ALEJE RACŁAWICKIE 23|PORADNIA GASTROLOGICZNA 20-904 LUBLIN ul. AL. RACŁAWICKIE 23|12484| 4|1 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-049 LUBLIN ul. ALEJE RACŁAWICKIE 23|ODDZIAŁ GASTROENTEROLOGICZNY 20-904 LUBLIN ul. AL. RACŁAWICKIE 23|15156|"
+  },
+  {
+   "numer": "03-26-000348/SZP/03/5/03.0000.322.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000348/SZP/03/5/03.0000.322.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000348_SZP_03_5_03_0000_322_02_01/Ogoszenie_postepowania_nr_03_26_000348_SZP_03_5_03_0000_322_.rtf",
+     "sha1": "01fcd86fa284aa9a545fcee924999b98e9665f57",
+     "rozmiar": 82104,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000348/SZP/03/5/03.0000.322.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000348_SZP_03_5_03_0000_322_02_01/Plik_zpo_do_postepowania_nr_03_26_000348_SZP_03_5_03_0000_32.zip",
+     "sha1": "11c5e82a53aad50a654c31fe3b795b086e5c96b6",
+     "rozmiar": 33436,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000348/SZP/03/5/03.0000.322.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000348_SZP_03_5_03_0000_322_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000348_SZP_03_5_03.rtf",
+     "sha1": "d2b1a23ae1d1c3a442643b0c605098104b0b1ea5",
+     "rozmiar": 54023,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE|20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|ODDZIAŁ PEDIATRII, ENDOKRYNOLOGII I DIABETOLOGII 20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|11063| 2|UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE|20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|ODDZIAŁ NEUROLOGII DZIECIĘCEJ 20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|11089| 3|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|KLINICZNY ODDZIAŁ NEUROLOGII 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11701|"
+  },
+  {
+   "numer": "03-26-000347/SZP/03/5/03.0000.432.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów LUBARTOWSKI, LUBELSKI, LUBLIN, ŁĘCZYŃSKI, OPOLSKI, PUŁAWSKI, ŚWIDNICKI, RYCKI, JANOWSKI, KRAŚNICKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000347/SZP/03/5/03.0000.432.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000347_SZP_03_5_03_0000_432_02_01/Ogoszenie_postepowania_nr_03_26_000347_SZP_03_5_03_0000_432_.rtf",
+     "sha1": "d2713d7138b7b5ddb72e6f7b2dd9dc549ead72b5",
+     "rozmiar": 82580,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000347/SZP/03/5/03.0000.432.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000347_SZP_03_5_03_0000_432_02_01/Plik_zpo_do_postepowania_nr_03_26_000347_SZP_03_5_03_0000_43.zip",
+     "sha1": "ef9a48a1c05e2170cea655bf3e44f21f0c569e19",
+     "rozmiar": 34896,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000347/SZP/03/5/03.0000.432.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000347_SZP_03_5_03_0000_432_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000347_SZP_03_5_03.rtf",
+     "sha1": "c1ad8965cb0c39868ab960adbd6cc64c77b56599",
+     "rozmiar": 55333,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI|20-090 LUBLIN ul. DR. K. JACZEWSKIEGO 7|PORADNIA TRANSPLANTOLOGICZNA 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 7|53487| 2|CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI|20-090 LUBLIN ul. DR. K. JACZEWSKIEGO 7|ODDZIAŁ HEMATOLOGII I TRANSPLANTACJI SZPIKU 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 7|53544| 3|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|ODDZIAŁ HEMATOONKOLOGII, TRANSPLANTACJI SZPIKU I CHEMIOTERAPII 20-081 LUBLIN ul. STANISŁAWA STASZICA 11|11239| 4|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|PORADNIA HEMATOONKOLOGII 20-841 LUBLIN ul. ALEJA SOLIDARNOŚCI 8|36188|"
+  },
+  {
+   "numer": "03-26-000346/SZP/03/5/03.0000.432.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000346/SZP/03/5/03.0000.432.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000346_SZP_03_5_03_0000_432_02_01/Ogoszenie_postepowania_nr_03_26_000346_SZP_03_5_03_0000_432_.rtf",
+     "sha1": "20fc31e5a6f9ec555bc0a700e85f1a7449e548ad",
+     "rozmiar": 82554,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000346/SZP/03/5/03.0000.432.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000346_SZP_03_5_03_0000_432_02_01/Plik_zpo_do_postepowania_nr_03_26_000346_SZP_03_5_03_0000_43.zip",
+     "sha1": "86f3fea0f8d6d79eaa76375423e2e9c319fe3295",
+     "rozmiar": 34865,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000346/SZP/03/5/03.0000.432.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000346_SZP_03_5_03_0000_432_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000346_SZP_03_5_03.rtf",
+     "sha1": "d6f1e531978745fa46cfce5fdbeabf398425bf6b",
+     "rozmiar": 53227,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|ODDZIAŁ HEMATOLOGICZNY 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11524| 2|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|PORADNIA HEMATOLOGICZNA 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11559|"
+  },
+  {
+   "numer": "03-26-000345/SZP/03/5/03.0000.432.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIAŁA PODLASKA, BIALSKI, ŁUKOWSKI, PARCZEWSKI, RADZYŃSKI, WŁODAWSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000345/SZP/03/5/03.0000.432.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000345_SZP_03_5_03_0000_432_02_01/Ogoszenie_postepowania_nr_03_26_000345_SZP_03_5_03_0000_432_.rtf",
+     "sha1": "be06449f40ffdc3e99727a678849397db5df1dfe",
+     "rozmiar": 82522,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000345/SZP/03/5/03.0000.432.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000345_SZP_03_5_03_0000_432_02_01/Plik_zpo_do_postepowania_nr_03_26_000345_SZP_03_5_03_0000_43.zip",
+     "sha1": "1beaca6fa6cd38fcafcd48130241530ce5a070d5",
+     "rozmiar": 34554,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-26-000344/SZP/03/5/03.0000.431.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów LUBARTOWSKI, LUBELSKI, LUBLIN, ŁĘCZYŃSKI, OPOLSKI, PUŁAWSKI, ŚWIDNICKI, RYCKI, JANOWSKI, KRAŚNICKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000344/SZP/03/5/03.0000.431.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000344_SZP_03_5_03_0000_431_02_01/Ogoszenie_postepowania_nr_03_26_000344_SZP_03_5_03_0000_431_.rtf",
+     "sha1": "42a1fab7cdfa8592f952ade1c53efb78932f30ca",
+     "rozmiar": 82298,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000344/SZP/03/5/03.0000.431.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000344_SZP_03_5_03_0000_431_02_01/Plik_zpo_do_postepowania_nr_03_26_000344_SZP_03_5_03_0000_43.zip",
+     "sha1": "5e92c3fad013335b771f4021c471ac7e139a88c8",
+     "rozmiar": 34546,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000344/SZP/03/5/03.0000.431.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000344_SZP_03_5_03_0000_431_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000344_SZP_03_5_03.rtf",
+     "sha1": "2fde55c0a37262f2bdf099fa3b4b5b53b42070b3",
+     "rozmiar": 55048,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI|20-090 LUBLIN ul. DR. K. JACZEWSKIEGO 7|PORADNIA HEMATOLOGICZNA 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 7|43938| 2|CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI|20-090 LUBLIN ul. DR. K. JACZEWSKIEGO 7|ODDZIAŁ HEMATOLOGII I TRANSPLANTACJI SZPIKU 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 7|53544| 3|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|ODDZIAŁ HEMATOONKOLOGII, TRANSPLANTACJI SZPIKU I CHEMIOTERAPII 20-081 LUBLIN ul. STANISŁAWA STASZICA 11|11239| 4|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE|20-081 LUBLIN ul. STANISŁAWA STASZICA 16|PORADNIA HEMATOONKOLOGII 20-841 LUBLIN ul. ALEJA SOLIDARNOŚCI 8|36188|"
+  },
+  {
+   "numer": "03-26-000343/SZP/03/5/03.0000.431.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000343/SZP/03/5/03.0000.431.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000343_SZP_03_5_03_0000_431_02_01/Ogoszenie_postepowania_nr_03_26_000343_SZP_03_5_03_0000_431_.rtf",
+     "sha1": "c03bfb045fd80712b589b5bb583d757437eb1d69",
+     "rozmiar": 82274,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000343/SZP/03/5/03.0000.431.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000343_SZP_03_5_03_0000_431_02_01/Plik_zpo_do_postepowania_nr_03_26_000343_SZP_03_5_03_0000_43.zip",
+     "sha1": "162c790738446030bc08967560131d7e38ff32d6",
+     "rozmiar": 34506,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000343/SZP/03/5/03.0000.431.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000343_SZP_03_5_03_0000_431_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000343_SZP_03_5_03.rtf",
+     "sha1": "b82a5d2556165853a448539b7f2ce543a5cf8244",
+     "rozmiar": 52947,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|ODDZIAŁ HEMATOLOGICZNY 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11524| 2|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|PORADNIA HEMATOLOGICZNA 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11559|"
+  },
+  {
+   "numer": "03-26-000342/SZP/03/5/03.0000.431.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIAŁA PODLASKA, BIALSKI, ŁUKOWSKI, PARCZEWSKI, RADZYŃSKI, WŁODAWSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000342/SZP/03/5/03.0000.431.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000342_SZP_03_5_03_0000_431_02_01/Ogoszenie_postepowania_nr_03_26_000342_SZP_03_5_03_0000_431_.rtf",
+     "sha1": "f742e5cdf1b05f397fd04bfba92313bdea4be5dc",
+     "rozmiar": 82242,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000342/SZP/03/5/03.0000.431.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000342_SZP_03_5_03_0000_431_02_01/Plik_zpo_do_postepowania_nr_03_26_000342_SZP_03_5_03_0000_43.zip",
+     "sha1": "2a5cf7970eb1b1ce31825b851360d0b1c4551648",
+     "rozmiar": 34486,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-26-000341/SZP/03/5/03.0000.427.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów ZAMOŚĆ I ZAMOJSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000341/SZP/03/5/03.0000.427.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000341_SZP_03_5_03_0000_427_02_01/Ogoszenie_postepowania_nr_03_26_000341_SZP_03_5_03_0000_427_.rtf",
+     "sha1": "b71076824a469839f81926c1b16b4a5ddb0db88c",
+     "rozmiar": 82147,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000341/SZP/03/5/03.0000.427.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000341_SZP_03_5_03_0000_427_02_01/Plik_zpo_do_postepowania_nr_03_26_000341_SZP_03_5_03_0000_42.zip",
+     "sha1": "6f2c683ba8d870756848148e5d0051790fa5c15d",
+     "rozmiar": 33361,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000341/SZP/03/5/03.0000.427.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000341_SZP_03_5_03_0000_427_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000341_SZP_03_5_03.rtf",
+     "sha1": "70128d9ddcc39cd3e28edd1d7caa35b4a7689708",
+     "rozmiar": 52923,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|ODDZIAŁ HEMATOLOGICZNY 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11524| 2|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|PORADNIA HEMATOLOGICZNA 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11559|"
+  },
+  {
+   "numer": "03-26-000340/SZP/03/5/03.0000.415.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów ZAMOŚĆ I ZAMOJSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000340/SZP/03/5/03.0000.415.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000340_SZP_03_5_03_0000_415_02_01/Ogoszenie_postepowania_nr_03_26_000340_SZP_03_5_03_0000_415_.rtf",
+     "sha1": "b7c138e6b57ffd2321ae1ceb0124545664ce180d",
+     "rozmiar": 82163,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000340/SZP/03/5/03.0000.415.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000340_SZP_03_5_03_0000_415_02_01/Plik_zpo_do_postepowania_nr_03_26_000340_SZP_03_5_03_0000_41.zip",
+     "sha1": "b01013ae286f6b86749f0a9d16cd8bb62dce538a",
+     "rozmiar": 34521,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000340/SZP/03/5/03.0000.415.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000340_SZP_03_5_03_0000_415_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000340_SZP_03_5_03.rtf",
+     "sha1": "cfc4ccd4652dfe21bf5acab424673f2f6bc0bf79",
+     "rozmiar": 52939,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|ODDZIAŁ HEMATOLOGICZNY 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11524| 2|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|PORADNIA HEMATOLOGICZNA 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11559|"
+  },
+  {
+   "numer": "03-26-000339/SZP/03/5/03.0000.414.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów ZAMOŚĆ I ZAMOJSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000339/SZP/03/5/03.0000.414.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000339_SZP_03_5_03_0000_414_02_01/Ogoszenie_postepowania_nr_03_26_000339_SZP_03_5_03_0000_414_.rtf",
+     "sha1": "bd0b774bd752303d3853a191f834378f8850b8cd",
+     "rozmiar": 82296,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000339/SZP/03/5/03.0000.414.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000339_SZP_03_5_03_0000_414_02_01/Plik_zpo_do_postepowania_nr_03_26_000339_SZP_03_5_03_0000_41.zip",
+     "sha1": "6eca387b21e2810ec0748cb49f378dec8c9ce1e9",
+     "rozmiar": 35008,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000339/SZP/03/5/03.0000.414.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000339_SZP_03_5_03_0000_414_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000339_SZP_03_5_03.rtf",
+     "sha1": "9e81b992cb33751d1a6913d6246c4079e96457d8",
+     "rozmiar": 52987,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|ODDZIAŁ HEMATOLOGICZNY 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11524| 2|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|PORADNIA HEMATOLOGICZNA 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11559|"
+  },
+  {
+   "numer": "03-26-000338/SZP/03/5/03.0000.379.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-03-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów ZAMOŚĆ I ZAMOJSKI lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000338/SZP/03/5/03.0000.379.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000338_SZP_03_5_03_0000_379_02_01/Ogoszenie_postepowania_nr_03_26_000338_SZP_03_5_03_0000_379_.rtf",
+     "sha1": "4b24ea40f25cb8e6ef6042e05cd48a7a7e2c763d",
+     "rozmiar": 82148,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000338/SZP/03/5/03.0000.379.02/01 (2026-03-03)",
+     "plik": "pliki/OW03/03_26_000338_SZP_03_5_03_0000_379_02_01/Plik_zpo_do_postepowania_nr_03_26_000338_SZP_03_5_03_0000_37.zip",
+     "sha1": "c22d9a7d89b7f47646c8eca6a61faf24da23e2b4",
+     "rozmiar": 34389,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000338/SZP/03/5/03.0000.379.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000338_SZP_03_5_03_0000_379_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000338_SZP_03_5_03.rtf",
+     "sha1": "6e56ec9f5c60ca552ee38612cda2a39494737f32",
+     "rozmiar": 52917,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|ODDZIAŁ HEMATOLOGICZNY 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11524| 2|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|PORADNIA HEMATOLOGICZNA 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11559|"
+  },
+  {
+   "numer": "03-26-000337/SZP/03/5/03.0000.478.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-02-10",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów LUBARTOWSKI, LUBELSKI, LUBLIN, ŁĘCZYŃSKI, OPOLSKI, PUŁAWSKI, ŚWIDNICKI, RYCKI, JANOWSKI, KRAŚNICKI lista powiatów",
+   "okres": "2026-04-29 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000337/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
+     "plik": "pliki/OW03/03_26_000337_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_03_26_000337_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "a1fc9bdfa78119b628fe8286692aca0f760a71ca",
+     "rozmiar": 81410,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000337/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
+     "plik": "pliki/OW03/03_26_000337_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_03_26_000337_SZP_03_5_03_0000_47.zip",
+     "sha1": "ea3ea01407249f8dbfda9ab7403864b719e56b2c",
+     "rozmiar": 33040,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000337/SZP/03/5/03.0000.478.02/01 (2026-06-09)",
+     "plik": "pliki/OW03/03_26_000337_SZP_03_5_03_0000_478_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000337_SZP_03_5_03.rtf",
+     "sha1": "5c0239f2b0c5ce61ab4a401b48f490b0d038c012",
+     "rozmiar": 53019,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|PORADNIA UROLOGICZNA 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11670| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE|20-718 LUBLIN ul. ALEJA KRAŚNICKA 100|PORADNIA UROLOGICZNA 20-468 LUBLIN ul. ZBIGNIEWA HERBERTA 21|54770|"
+  },
+  {
+   "numer": "03-26-000336/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-10",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2026-04-29 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000336/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
+     "plik": "pliki/OW03/03_26_000336_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_03_26_000336_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "faedda91439edb7bd17092f874292efa643b3732",
+     "rozmiar": 81390,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000336/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
+     "plik": "pliki/OW03/03_26_000336_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_03_26_000336_SZP_03_5_03_0000_47.zip",
+     "sha1": "ff103f7882715929541fca299d9c5ea844492f19",
+     "rozmiar": 33029,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-26-000335/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-10",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIAŁA PODLASKA, BIALSKI, ŁUKOWSKI, PARCZEWSKI, RADZYŃSKI, WŁODAWSKI lista powiatów",
+   "okres": "2026-04-29 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000335/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
+     "plik": "pliki/OW03/03_26_000335_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_03_26_000335_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "64f4a4d5674d3ed0d8c93964e88aa1cd2dae6e0e",
+     "rozmiar": 81357,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000335/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
+     "plik": "pliki/OW03/03_26_000335_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_03_26_000335_SZP_03_5_03_0000_47.zip",
+     "sha1": "a8ca8393fc6f4246ca3c5ea49935133a6065d378",
+     "rozmiar": 33007,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-26-000271/SZP/03/5/03.0000.477.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-11-07",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-01-21 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000271/SZP/03/5/03.0000.477.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000271_SZP_03_5_03_0000_477_02_01/Ogoszenie_postepowania_nr_03_26_000271_SZP_03_5_03_0000_477_.rtf",
+     "sha1": "a970898fe4b4b272a6e412dac3d4f8309e703d9f",
+     "rozmiar": 78879,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000271/SZP/03/5/03.0000.477.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000271_SZP_03_5_03_0000_477_02_01/Plik_zpo_do_postepowania_nr_03_26_000271_SZP_03_5_03_0000_47.zip",
+     "sha1": "ab046853bfd94752305b58d0ad76d5ac95c450e9",
+     "rozmiar": 34508,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000271/SZP/03/5/03.0000.477.02/01 (2025-12-30)",
+     "plik": "pliki/OW03/03_26_000271_SZP_03_5_03_0000_477_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000271_SZP_03_5_03.rtf",
+     "sha1": "7b1fbedcd63ba53849329233db9046ccf4fbd99c",
+     "rozmiar": 55577,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI|20-090 LUBLIN ul. DR. K. JACZEWSKIEGO 7|I ODDZIAŁ ONKOLOGII KLINICZNEJ Z CHEMIOTERAPIĄ DZIENNĄ 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 7|11304| 2|CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI|20-090 LUBLIN ul. DR. K. JACZEWSKIEGO 7|PORADNIA CHEMIOTERAPII 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 7|39501| 3|CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI|20-090 LUBLIN ul. DR. K. JACZEWSKIEGO 7|II ODDZIAŁ ONKOLOGII I IMMUNOLOGII KLINICZNEJ Z CHEMIOTERAPIĄ DZIENNĄ 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 7|53482| 4|UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE|20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|ODDZIAŁ HEMATOLOGII, ONKOLOGII I TRANSPALNTOLOGII DZIECIĘCEJ 20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|10969| 5|UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE|20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|PORADNIA ONKOLOGII I HEMATOLOGII DZIECIĘCEJ 20-093 LUBLIN ul. PROF. ANTONIEGO GĘBALI 6|38762|"
+  },
+  {
+   "numer": "03-26-000270/SZP/03/5/03.0000.476.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-11-07",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów LUBARTOWSKI, LUBELSKI, LUBLIN, ŁĘCZYŃSKI, OPOLSKI, PUŁAWSKI, ŚWIDNICKI, RYCKI, JANOWSKI, KRAŚNICKI lista powiatów",
+   "okres": "2026-01-21 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000270/SZP/03/5/03.0000.476.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000270_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_03_26_000270_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "002808f3308435649d0ad2e6306009f60c6356f9",
+     "rozmiar": 79010,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000270/SZP/03/5/03.0000.476.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000270_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_03_26_000270_SZP_03_5_03_0000_47.zip",
+     "sha1": "0b9c90634496097bd94f90360e5497d13594d495",
+     "rozmiar": 32988,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000270/SZP/03/5/03.0000.476.02/01 (2025-12-30)",
+     "plik": "pliki/OW03/03_26_000270_SZP_03_5_03_0000_476_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000270_SZP_03_5_03.rtf",
+     "sha1": "39abdb75e1843dcd465a1c602768ded4f7aa6871",
+     "rozmiar": 52383,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|PORADNIA NEUROLOGICZNA 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11664| 2|UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE|20-090 LUBLIN ul. JACZEWSKIEGO 8|KLINICZNY ODDZIAŁ NEUROLOGII 20-090 LUBLIN ul. DRA KAZIMIERZA JACZEWSKIEGO 8|11701|"
+  },
+  {
+   "numer": "03-26-000269/SZP/03/5/03.0000.476.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-11-07",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIŁGORAJSKI, HRUBIESZOWSKI, KRASNOSTAWSKI, TOMASZOWSKI, ZAMOJSKI, ZAMOŚĆ, CHEŁM, CHEŁMSKI lista powiatów",
+   "okres": "2026-01-21 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000269/SZP/03/5/03.0000.476.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000269_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_03_26_000269_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "d130b501e73b5b71b18298f7e6d172b17def8f2c",
+     "rozmiar": 78990,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000269/SZP/03/5/03.0000.476.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000269_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_03_26_000269_SZP_03_5_03_0000_47.zip",
+     "sha1": "a197cfb6cd427a473378218d5f9695c459d545c7",
+     "rozmiar": 32972,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 03-26-000269/SZP/03/5/03.0000.476.02/01 (2025-12-30)",
+     "plik": "pliki/OW03/03_26_000269_SZP_03_5_03_0000_476_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_03_26_000269_SZP_03_5_03.rtf",
+     "sha1": "37ba1c8b1363aa436b36a8f501f8b02f12571b47",
+     "rozmiar": 52452,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PAWŁA II W ZAMOŚCIU|22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA II 10|ODDZIAŁ NEUROLOGICZNY 22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA 10|12333| 2|SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PAWŁA II W ZAMOŚCIU|22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA II 10|PORADNIA NEUROLOGICZNA I LECZENIA PADACZKI 22-400 ZAMOŚĆ ul. ALEJE JANA PAWŁA 10|13674|"
+  },
+  {
+   "numer": "03-26-000268/SZP/03/5/03.0000.476.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2025-11-07",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów BIAŁA PODLASKA, BIALSKI, ŁUKOWSKI, PARCZEWSKI, RADZYŃSKI, WŁODAWSKI lista powiatów",
+   "okres": "2026-01-21 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000268/SZP/03/5/03.0000.476.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000268_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_03_26_000268_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "81a41b4eec5ed7819651797f2e9488677ed44ac2",
+     "rozmiar": 78958,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000268/SZP/03/5/03.0000.476.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000268_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_03_26_000268_SZP_03_5_03_0000_47.zip",
+     "sha1": "808720731eedd13820b08f248fe9954549bdf1e5",
+     "rozmiar": 32955,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "03-26-000267/SZP/03/5/03.0000.450.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2025-11-07",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo LUBELSKIE",
+   "okres": "2026-01-21 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 03-26-000267/SZP/03/5/03.0000.450.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000267_SZP_03_5_03_0000_450_02_01/Ogoszenie_postepowania_nr_03_26_000267_SZP_03_5_03_0000_450_.rtf",
+     "sha1": "ea13d6a29a01daa89b7e7587934e025f34498d84",
+     "rozmiar": 78905,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 03-26-000267/SZP/03/5/03.0000.450.02/01 (2025-11-07)",
+     "plik": "pliki/OW03/03_26_000267_SZP_03_5_03_0000_450_02_01/Plik_zpo_do_postepowania_nr_03_26_000267_SZP_03_5_03_0000_45.zip",
+     "sha1": "2828d53c2954238ddebb7fa4cafbdeb143cd2d43",
+     "rozmiar": 33294,
+     "typ": "zip"
+    }
+   ]
+  }
+ ]
+}

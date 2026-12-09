@@ -1,0 +1,223 @@
+{
+ "ow": "02",
+ "woj": "kujawsko-pomorskie",
+ "system": "ap-pubpst",
+ "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T20:46:35+01:00",
+ "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+ "liczba": 5,
+ "records": [
+  {
+   "numer": "02-26-000094/SZP/03/5/03.0000.479.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo KUJAWSKO-POMORSKIE",
+   "okres": "2026-09-16 - 2027-12-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "02",
+   "woj": "kujawsko-pomorskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 02-26-000094/SZP/03/5/03.0000.479.02/01 (2026-08-12)",
+     "plik": "pliki/OW02/02_26_000094_SZP_03_5_03_0000_479_02_01/Ogoszenie_postepowania_nr_02_26_000094_SZP_03_5_03_0000_479_.rtf",
+     "sha1": "6d8652831da7b7e66d3c68c154844568322b9168",
+     "rozmiar": 60809,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 02-26-000094/SZP/03/5/03.0000.479.02/01 (2026-08-12)",
+     "plik": "pliki/OW02/02_26_000094_SZP_03_5_03_0000_479_02_01/Plik_zpo_do_postepowania_nr_02_26_000094_SZP_03_5_03_0000_47.zip",
+     "sha1": "183a05012d698e5eabcad3429c381b378ca853b9",
+     "rozmiar": 34666,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 02-26-000094/SZP/03/5/03.0000.479.02/01 (2026-09-08)",
+     "plik": "pliki/OW02/02_26_000094_SZP_03_5_03_0000_479_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_02_26_000094_SZP_03_5_03.rtf",
+     "sha1": "a314d8568c7e267a979bab2d2f7d7ccfff39286a",
+     "rozmiar": 50421,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY|85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|PORADNIA CHORÓB OCZU 85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|18219|"
+  },
+  {
+   "numer": "02-26-000093/SZP/03/5/03.0000.478.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo KUJAWSKO-POMORSKIE",
+   "okres": "2026-09-16 - 2027-12-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "02",
+   "woj": "kujawsko-pomorskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 02-26-000093/SZP/03/5/03.0000.478.02/01 (2026-08-12)",
+     "plik": "pliki/OW02/02_26_000093_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_02_26_000093_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "6800759be43fc06249a684fd09acd81746f7e01a",
+     "rozmiar": 60797,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 02-26-000093/SZP/03/5/03.0000.478.02/01 (2026-08-12)",
+     "plik": "pliki/OW02/02_26_000093_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_02_26_000093_SZP_03_5_03_0000_47.zip",
+     "sha1": "4cc48ee08e465e1bbd7a33a2dc03de8c01d4d6d1",
+     "rozmiar": 34672,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 02-26-000093/SZP/03/5/03.0000.478.02/01 (2026-09-08)",
+     "plik": "pliki/OW02/02_26_000093_SZP_03_5_03_0000_478_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_02_26_000093_SZP_03_5_03.rtf",
+     "sha1": "b7dd7e0d4c23770805c239c1acb188ff66b79921",
+     "rozmiar": 50409,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY|85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|PORADNIA UROLOGICZNA 85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|18227|"
+  },
+  {
+   "numer": "02-26-000092/SZP/03/5/03.0000.409.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo KUJAWSKO-POMORSKIE",
+   "okres": "2026-09-16 - 2027-12-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "02",
+   "woj": "kujawsko-pomorskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 02-26-000092/SZP/03/5/03.0000.409.02/01 (2026-08-12)",
+     "plik": "pliki/OW02/02_26_000092_SZP_03_5_03_0000_409_02_01/Ogoszenie_postepowania_nr_02_26_000092_SZP_03_5_03_0000_409_.rtf",
+     "sha1": "5ad77c9b4f1ddf7c3da8ef55ef33cb66d856266e",
+     "rozmiar": 60800,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 02-26-000092/SZP/03/5/03.0000.409.02/01 (2026-08-12)",
+     "plik": "pliki/OW02/02_26_000092_SZP_03_5_03_0000_409_02_01/Plik_zpo_do_postepowania_nr_02_26_000092_SZP_03_5_03_0000_40.zip",
+     "sha1": "cbdc36f67ff27cc7afb1db1a66f8f13ad439491e",
+     "rozmiar": 35108,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 02-26-000092/SZP/03/5/03.0000.409.02/01 (2026-09-08)",
+     "plik": "pliki/OW02/02_26_000092_SZP_03_5_03_0000_409_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_02_26_000092_SZP_03_5_03.rtf",
+     "sha1": "931b9c89100ea707c36ca35939997def05eda3fe",
+     "rozmiar": 50430,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY|85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|KLINIKA ENDOKRYNOLOGII I DIABETOLOGII 85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|17699|"
+  },
+  {
+   "numer": "02-26-000058/SZP/03/5/03.0000.477.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-12-01",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo KUJAWSKO-POMORSKIE",
+   "okres": "2026-01-12 - 2027-12-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "02",
+   "woj": "kujawsko-pomorskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 02-26-000058/SZP/03/5/03.0000.477.02/01 (2025-12-01)",
+     "plik": "pliki/OW02/02_26_000058_SZP_03_5_03_0000_477_02_01/Ogoszenie_postepowania_nr_02_26_000058_SZP_03_5_03_0000_477_.rtf",
+     "sha1": "6df403be0f029efec91e98656cdcab90bdd7d0de",
+     "rozmiar": 60700,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 02-26-000058/SZP/03/5/03.0000.477.02/01 (2025-12-01)",
+     "plik": "pliki/OW02/02_26_000058_SZP_03_5_03_0000_477_02_01/Plik_zpo_do_postepowania_nr_02_26_000058_SZP_03_5_03_0000_47.zip",
+     "sha1": "8002dcf2abd9641927a4a1ce0ef5316099dbcc7f",
+     "rozmiar": 35508,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 02-26-000058/SZP/03/5/03.0000.477.02/01 (2025-12-22)",
+     "plik": "pliki/OW02/02_26_000058_SZP_03_5_03_0000_477_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_02_26_000058_SZP_03_5_03.rtf",
+     "sha1": "1d7a9884a75a688cc5955b4641977534a1c8a06d",
+     "rozmiar": 53585,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY|85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|PORADNIA ONKOLOGICZNA DLA DZIECI 85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|18114| 2|SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY|85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|KLINIKA PEDIATRII, HEMATOLOGII, ONKOLOGII, IMMUNOLOGII I TRANSPLANTOLOGII 85-094 BYDGOSZCZ ul. MARII SKŁODOWSKIEJ-CURIE 9|21020| 3|WOJEWÓDZKI SZPITAL DZIECIĘCY IM. J. BRUDZIŃSKIEGO W BYDGOSZCZY|85-667 BYDGOSZCZ ul. JANA KAROLA CHODKIEWICZA 44|PORADNIA HEMATOLOGII I ONKOLOGII DZIECI I MŁODZIEŻY 85-667 BYDGOSZCZ ul. CHODKIEWICZA 44|37998| 4|WOJEWÓDZKI SZPITAL DZIECIĘCY IM. J. BRUDZIŃSKIEGO W BYDGOSZCZY|85-667 BYDGOSZCZ ul. JANA KAROLA CHODKIEWICZA 44|ODDZIAŁ PEDIATRII, HEMATOLOGII, ONKOLOGII I REUMATOLOGII 85-667 BYDGOSZCZ ul. CHODKIEWICZA 44|42721|"
+  },
+  {
+   "numer": "02-26-000057/SZP/03/5/03.0000.476.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-12-01",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo KUJAWSKO-POMORSKIE",
+   "okres": "2026-01-12 - 2027-12-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "02",
+   "woj": "kujawsko-pomorskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 02-26-000057/SZP/03/5/03.0000.476.02/01 (2025-12-01)",
+     "plik": "pliki/OW02/02_26_000057_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_02_26_000057_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "4f2b60c38f7f20aa5ee1e6c002a1b8059aa60ce3",
+     "rozmiar": 60698,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 02-26-000057/SZP/03/5/03.0000.476.02/01 (2025-12-01)",
+     "plik": "pliki/OW02/02_26_000057_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_02_26_000057_SZP_03_5_03_0000_47.zip",
+     "sha1": "853a3ce02108db0eaa7f8454e870c77a241ea6d1",
+     "rozmiar": 35155,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 02-26-000057/SZP/03/5/03.0000.476.02/01 (2025-12-22)",
+     "plik": "pliki/OW02/02_26_000057_SZP_03_5_03_0000_476_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_02_26_000057_SZP_03_5_03.rtf",
+     "sha1": "3eba1a1fead38f21303993e0dcf21c794b807e2c",
+     "rozmiar": 55656,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SAMODZIELNY PUBLICZNY WIELOSPECJALISTYCZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W BYDGOSZCZY|85-015 BYDGOSZCZ ul. MARKWARTA 4-6|PORADNIA NEUROLOGICZNA 85-015 BYDGOSZCZ ul. MARKWARTA 4-6|14139| 2|SAMODZIELNY PUBLICZNY WIELOSPECJALISTYCZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W BYDGOSZCZY|85-015 BYDGOSZCZ ul. MARKWARTA 4-6|ODDZIAŁ NEUROLOGICZNY 85-015 BYDGOSZCZ ul. MARKWARTA 4-6|14664| 3|WOJEWÓDZKI SZPITAL ZESPOLONY IM. L. RYDYGIERA W TORUNIU|87-100 TORUŃ ul. ŚW. JÓZEFA 53-59|PORADNIA NEUROLOGICZNA I LECZENIA PADACZKI 87-100 TORUŃ ul. ŚW. JÓZEFA 53-59|14491| 4|WOJEWÓDZKI SZPITAL ZESPOLONY IM. L. RYDYGIERA W TORUNIU|87-100 TORUŃ ul. ŚW. JÓZEFA 53-59|ODDZIAŁ NEUROLOGICZNY I LECZENIA UDARÓW MÓZGU 87-100 TORUŃ ul. ŚW. JÓZEFA 53-59|18011| 5|10 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ|85-681 BYDGOSZCZ ul. POWSTAŃCÓW WARSZAWY 5|PORADNIA NEUROLOGICZNA 85-681 BYDGOSZCZ ul. POWSTAŃCÓW WARSZAWY 5|16650| 6|10 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ|85-681 BYDGOSZCZ ul. POWSTAŃCÓW WARSZAWY 5|KLINIKA NEUROLOGICZNA - ODDZIAŁ KLINICZNY NEUROLOGICZNY 85-681 BYDGOSZCZ ul. POWSTAŃCÓW WARSZAWY 5|16806|"
+  }
+ ]
+}

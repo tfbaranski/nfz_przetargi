@@ -1,0 +1,317 @@
+{
+ "ow": "10",
+ "woj": "podlaskie",
+ "system": "ap-pubpst",
+ "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T20:46:35+01:00",
+ "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+ "liczba": 8,
+ "records": [
+  {
+   "numer": "10-26-000103/SZP/03/5/03.0000.479.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-08-21",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-10-01 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000103/SZP/03/5/03.0000.479.02/01 (2026-08-21)",
+     "plik": "pliki/OW10/10_26_000103_SZP_03_5_03_0000_479_02_01/Ogoszenie_postepowania_nr_10_26_000103_SZP_03_5_03_0000_479_.rtf",
+     "sha1": "7410662665dd7b93e30450803be7890b5f0aac63",
+     "rozmiar": 60492,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000103/SZP/03/5/03.0000.479.02/01 (2026-08-21)",
+     "plik": "pliki/OW10/10_26_000103_SZP_03_5_03_0000_479_02_01/Plik_zpo_do_postepowania_nr_10_26_000103_SZP_03_5_03_0000_47.zip",
+     "sha1": "6077e535a16bdb25c844600d651aec5f4d88755f",
+     "rozmiar": 33521,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "10-26-000094/SZP/03/5/03.0000.465.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-04-29",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-06-01 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000094/SZP/03/5/03.0000.465.02/01 (2026-04-29)",
+     "plik": "pliki/OW10/10_26_000094_SZP_03_5_03_0000_465_02_01/Ogoszenie_postepowania_nr_10_26_000094_SZP_03_5_03_0000_465_.rtf",
+     "sha1": "299435d99ae2e108444197977a22f78758e812f3",
+     "rozmiar": 61520,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000094/SZP/03/5/03.0000.465.02/01 (2026-04-29)",
+     "plik": "pliki/OW10/10_26_000094_SZP_03_5_03_0000_465_02_01/Plik_zpo_do_postepowania_nr_10_26_000094_SZP_03_5_03_0000_46.zip",
+     "sha1": "de72bb9f5a55053d52808f890e8a1ee3f6838e33",
+     "rozmiar": 33204,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 10-26-000094/SZP/03/5/03.0000.465.02/01 (2026-05-22)",
+     "plik": "pliki/OW10/10_26_000094_SZP_03_5_03_0000_465_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_10_26_000094_SZP_03_5_03.rtf",
+     "sha1": "9e45f6744f54a2ed16f2a9a71be8f44b194ac2f0",
+     "rozmiar": 51973,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|KLINIKA PEDIATRII REUMATOLOGII IMMUNOLOGII I CHORÓB METABOLICZNYCH KOŚCI 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6127| 2|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|PORADNIA METABOLICZNA 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6834|"
+  },
+  {
+   "numer": "10-26-000093/SZP/03/5/03.0000.438.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-04-29",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-06-01 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000093/SZP/03/5/03.0000.438.02/01 (2026-04-29)",
+     "plik": "pliki/OW10/10_26_000093_SZP_03_5_03_0000_438_02_01/Ogoszenie_postepowania_nr_10_26_000093_SZP_03_5_03_0000_438_.rtf",
+     "sha1": "ce4041386e96c018d5c32325f9811892a1ce1ffa",
+     "rozmiar": 61554,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000093/SZP/03/5/03.0000.438.02/01 (2026-04-29)",
+     "plik": "pliki/OW10/10_26_000093_SZP_03_5_03_0000_438_02_01/Plik_zpo_do_postepowania_nr_10_26_000093_SZP_03_5_03_0000_43.zip",
+     "sha1": "c523ad4331ea39edf74fbf19694abab2565d40fc",
+     "rozmiar": 33170,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 10-26-000093/SZP/03/5/03.0000.438.02/01 (2026-05-22)",
+     "plik": "pliki/OW10/10_26_000093_SZP_03_5_03_0000_438_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_10_26_000093_SZP_03_5_03.rtf",
+     "sha1": "bd0abd75b1cdb45f034cf7c773bd70203f9f22ec",
+     "rozmiar": 51917,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|PORADNIA NEUROLOGICZNA 15-276 BIAŁYSTOK ul. WASZYNGTONA 15A|6888| 2|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|KLINIKA NEUROLOGII 15-276 BIAŁYSTOK ul. M.C.SKŁODOWSKIEJ 24A|7054|"
+  },
+  {
+   "numer": "10-26-000092/SZP/03/5/03.0000.409.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-04-29",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-06-01 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000092/SZP/03/5/03.0000.409.02/01 (2026-04-29)",
+     "plik": "pliki/OW10/10_26_000092_SZP_03_5_03_0000_409_02_01/Ogoszenie_postepowania_nr_10_26_000092_SZP_03_5_03_0000_409_.rtf",
+     "sha1": "2774cddbe0fc9d70c8e1d45b5f7a6b9520ceeecd",
+     "rozmiar": 61523,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000092/SZP/03/5/03.0000.409.02/01 (2026-04-29)",
+     "plik": "pliki/OW10/10_26_000092_SZP_03_5_03_0000_409_02_01/Plik_zpo_do_postepowania_nr_10_26_000092_SZP_03_5_03_0000_40.zip",
+     "sha1": "9e5956c765fc8a0a7411e69ff9a40668cd051177",
+     "rozmiar": 32990,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 10-26-000092/SZP/03/5/03.0000.409.02/01 (2026-05-22)",
+     "plik": "pliki/OW10/10_26_000092_SZP_03_5_03_0000_409_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_10_26_000092_SZP_03_5_03.rtf",
+     "sha1": "4d388f3b3c89702703b33802723ff917d9f5b4bd",
+     "rozmiar": 51977,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|KLINIKA PEDIATRII REUMATOLOGII IMMUNOLOGII I CHORÓB METABOLICZNYCH KOŚCI 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6127| 2|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|PORADNIA METABOLICZNA 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6834|"
+  },
+  {
+   "numer": "10-26-000038/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-03-11",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-04-22 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000038/SZP/03/5/03.0000.478.02/01 (2026-03-11)",
+     "plik": "pliki/OW10/10_26_000038_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_10_26_000038_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "b9fe976121296474e6eb235bef682657b624f594",
+     "rozmiar": 61401,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000038/SZP/03/5/03.0000.478.02/01 (2026-03-11)",
+     "plik": "pliki/OW10/10_26_000038_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_10_26_000038_SZP_03_5_03_0000_47.zip",
+     "sha1": "ee333fe7a3899613b4cccab9c133ffe594fb40d4",
+     "rozmiar": 32930,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "10-26-000037/SZP/03/5/03.0000.402.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-03-11",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-05-01 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000037/SZP/03/5/03.0000.402.02/01 (2026-03-11)",
+     "plik": "pliki/OW10/10_26_000037_SZP_03_5_03_0000_402_02_01/Ogoszenie_postepowania_nr_10_26_000037_SZP_03_5_03_0000_402_.rtf",
+     "sha1": "975eb746c293c7f34d28499552840cf1b305cebe",
+     "rozmiar": 61347,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000037/SZP/03/5/03.0000.402.02/01 (2026-03-11)",
+     "plik": "pliki/OW10/10_26_000037_SZP_03_5_03_0000_402_02_01/Plik_zpo_do_postepowania_nr_10_26_000037_SZP_03_5_03_0000_40.zip",
+     "sha1": "1b5c1a3c92911781078d73615fc21048d41680cb",
+     "rozmiar": 33112,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "10-26-000016/SZP/03/5/03.0000.477.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2025-11-28",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-01-20 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000016/SZP/03/5/03.0000.477.02/01 (2025-11-28)",
+     "plik": "pliki/OW10/10_26_000016_SZP_03_5_03_0000_477_02_01/Ogoszenie_postepowania_nr_10_26_000016_SZP_03_5_03_0000_477_.rtf",
+     "sha1": "11211a763606b907db8ce4a4c6f5b50167dc9679",
+     "rozmiar": 61014,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000016/SZP/03/5/03.0000.477.02/01 (2025-11-28)",
+     "plik": "pliki/OW10/10_26_000016_SZP_03_5_03_0000_477_02_01/Plik_zpo_do_postepowania_nr_10_26_000016_SZP_03_5_03_0000_47.zip",
+     "sha1": "ee50bbd42954f4c400caa544c1c23f3e2ddd2ec9",
+     "rozmiar": 34301,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "10-26-000015/SZP/03/5/03.0000.476.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-11-28",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo PODLASKIE",
+   "okres": "2026-01-20 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 10-26-000015/SZP/03/5/03.0000.476.02/01 (2025-11-28)",
+     "plik": "pliki/OW10/10_26_000015_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_10_26_000015_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "9f8ee5897636f7cccfa7113f6c1d92e54eab29aa",
+     "rozmiar": 61013,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 10-26-000015/SZP/03/5/03.0000.476.02/01 (2025-11-28)",
+     "plik": "pliki/OW10/10_26_000015_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_10_26_000015_SZP_03_5_03_0000_47.zip",
+     "sha1": "fcb3ba069c2061a6e311e8a71d08ef3ebca43bad",
+     "rozmiar": 32995,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 10-26-000015/SZP/03/5/03.0000.476.02/01 (2026-01-14)",
+     "plik": "pliki/OW10/10_26_000015_SZP_03_5_03_0000_476_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_10_26_000015_SZP_03_5_03.rtf",
+     "sha1": "cb387db5e0850a139bd78d1a016f90b7db84e45f",
+     "rozmiar": 51841,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|PORADNIA NEUROLOGICZNA 15-276 BIAŁYSTOK ul. WASZYNGTONA 15A|6888| 2|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|KLINIKA NEUROLOGII 15-276 BIAŁYSTOK ul. M.C.SKŁODOWSKIEJ 24A|7054|"
+  }
+ ]
+}
