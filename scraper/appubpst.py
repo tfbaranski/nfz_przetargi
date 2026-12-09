@@ -1,5 +1,6 @@
 """Adapter „Przeglądarki postępowań” (ap-pubpst, Kamsoft/SIKCH)."""
-import re, base64
+import re, time
+DEADLINE = [float("inf")]
 from bs4 import BeautifulSoup
 from common import norm, LEK_RE
 
@@ -15,6 +16,16 @@ async ([year]) => {
 """
 GET_JS = r"""
 async ([url, post]) => { const r = await fetch(url, {method: post ? 'POST' : 'GET'}); return await r.text(); }
+"""
+DL_JS = r"""
+async () => {
+  const r = await fetch('../pst/getzal@default$rapget5?download=1');
+  const cd = r.headers.get('content-disposition') || '';
+  const buf = new Uint8Array(await r.arrayBuffer());
+  let bin = ''; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
+  const m = cd.match(/filename="?([^";]+)/);
+  return {b64: btoa(bin), fn: m ? m[1] : ''};
+}
 """
 NEXT_RE = re.compile(r"tnavNext\"\s*onclick=\"if\(this\.className\.indexOf\('Disable'\)<0\)kamAjaxInit\.postUrl\('\.\./pst/([^']+)'")
 
@@ -81,13 +92,18 @@ def scrape(page, portal, years, known, log):
                     r["opis"] = " | ".join(x for x in names if x and not x.isdigit())[:500]
                 except Exception as e:
                     log(f"    {r['numer']}: błąd zakresu: {e!r}")
-            need = (old is None or old.get("status") != r["status"] or not old.get("dokumenty")
+            if time.time() > DEADLINE[0]:
+                need = False
+            else:
+                need = None
+            need = need if need is False else (old is None or old.get("status") != r["status"] or not old.get("dokumenty")
                     or (r["status"].lower().startswith("roz") and not old.get("wynik_pobrany")))
             if not need:
-                r["dokumenty"] = old.get("dokumenty", [])
+                r["dokumenty"] = (old or {}).get("dokumenty", [])
                 r["_docs_raw"] = None
             else:
                 try:
+                    log(f"    dokumenty: {r['numer']} ({r['status']})")
                     r["_docs_raw"] = _fetch_docs(page, base, r)
                 except Exception as e:
                     log(f"    {r['numer']}: błąd dokumentów: {e!r}")
@@ -110,32 +126,20 @@ def _fetch_docs(page, base, r):
             continue
         label = norm(tds[2].get_text(" ")).replace("Pokaż załączniki do pobrania", "").strip()
         data_akt = norm(tds[1].get_text())
-        # kreator pobierania: strona z listą plików (radio) i przyciskiem „Dalej”
-        page.goto(base + a["href"].replace("../pst/", ""), wait_until="networkidle", timeout=90000)
-        radios = page.locator("input[name='FFFRXX@list']")
-        nrad = max(radios.count(), 1)
+        # kreator pobierania: wybór pliku (radio) -> „Dalej” -> generacja -> link „pobierz plik” (?download=1)
+        url = base + a["href"].replace("../pst/", "")
+        page.goto(url, wait_until="networkidle", timeout=60000)
+        nrad = max(page.locator("input[name='FFFRXX@list']").count(), 1)
         for i in range(nrad):
+            if i:
+                page.goto(url, wait_until="networkidle", timeout=60000)
+            radios = page.locator("input[name='FFFRXX@list']")
             if radios.count():
                 radios.nth(i).check()
-                fname = norm(page.locator(f"label[for='FFFRXX@list{i}']").first.inner_text()) if page.locator(f"label[for='FFFRXX@list{i}']").count() else ""
-            else:
-                fname = ""
-            got = None
-            for _ in range(3):
-                try:
-                    with page.expect_download(timeout=60000) as dl:
-                        btn = page.locator("input[name='BUTX_NEXT'], input[value^='Pobierz'], input[value^='Dalej']").first
-                        btn.click()
-                    d = dl.value
-                    got = (d.path(), d.suggested_filename)
-                    break
-                except Exception:
-                    # kolejny krok kreatora (np. generowanie dokumentu) – spróbuj jeszcze raz
-                    page.wait_for_timeout(2000)
-            if got:
-                data = open(got[0], "rb").read()
+            page.locator("input[name='BUTX_NEXT']").first.click()
+            page.locator("a[href*='download=1']").first.wait_for(timeout=60000)
+            res = page.evaluate(DL_JS)
+            if res and res.get("b64"):
                 docs.append({"nazwa": f"{label} ({data_akt})" + (f" {i+1}" if nrad > 1 else ""),
-                             "b64": base64.b64encode(data).decode(), "filename": got[1] or fname})
-            if radios.count() and i + 1 < nrad:
-                page.goto(base + a["href"].replace("../pst/", ""), wait_until="networkidle", timeout=90000)
+                             "b64": res["b64"], "filename": res.get("fn", "")})
     return docs

@@ -1,5 +1,6 @@
 """Adapter portalu Kamsoft „Portal Publiczny” (CLO_WO, ASP.NET WebForms)."""
-import re
+import re, time
+DEADLINE = [float("inf")]
 from bs4 import BeautifulSoup
 from common import norm, LEK_RE
 
@@ -104,14 +105,19 @@ def scrape(page, portal, years, known, log):
         for r in all_rows:
             r["rok"] = year
             old = known.get(r["numer"])
-            need = (old is None or old.get("status") != r["status"] or not old.get("dokumenty")
+            if time.time() > DEADLINE[0]:
+                need = False
+            else:
+                need = None
+            need = need if need is False else (old is None or old.get("status") != r["status"] or not old.get("dokumenty")
                     or (r["status"].lower().startswith("rozstrzyg") and not old.get("wynik_pobrany")))
             if not need:
-                r["dokumenty"] = old.get("dokumenty", [])
+                r["dokumenty"] = (old or {}).get("dokumenty", [])
                 r["_docs_raw"] = None
                 results.append(r)
                 continue
             try:
+                log(f"    dokumenty: {r['numer']} ({r['status']})")
                 r["_docs_raw"] = _fetch_docs(page, r)
             except Exception as e:
                 log(f"    {r['numer']}: błąd pobierania dokumentów: {e!r}")

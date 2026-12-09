@@ -11,6 +11,7 @@ from common import DATA, load_json, save_json, save_doc, find_winners, b64, norm
 import kamsoft, appubpst
 
 TZ = ZoneInfo("Europe/Warsaw")
+LOGF = DATA / "logs" / "ostatni_przebieg.txt"
 ADAPTERS = {"kamsoft": kamsoft, "ap-pubpst": appubpst}
 
 
@@ -40,11 +41,17 @@ def process_portal(pw_browser, portal, now):
     prev = load_json(path, {"records": []})
     known = {r["numer"]: r for r in prev.get("records", [])}
     logs = []
-    log = lambda s: (logs.append(s), print(f"[OW{ow}] {s}", flush=True))
+    def log(s):
+        line = f"{dt.datetime.now(TZ):%H:%M:%S} [OW{ow}] {s}"
+        logs.append(line); print(line, flush=True)
+        LOGF.parent.mkdir(parents=True, exist_ok=True)
+        with open(LOGF, "a", encoding="utf-8") as fh:
+            fh.write(line + "\n")
     ctx = pw_browser.new_context(user_agent=UA, locale="pl-PL", accept_downloads=True)
     page = ctx.new_page()
-    page.set_default_timeout(90000)
+    page.set_default_timeout(45000)
     ok, err = True, None
+    ADAPTERS[portal["system"]].DEADLINE[0] = time.time() + 25 * 60   # max 25 min na dokumenty jednego OW
     try:
         rows = ADAPTERS[portal["system"]].scrape(page, portal, YEARS, known, log)
     except Exception as e:
@@ -136,6 +143,10 @@ def main():
         sel = a.ow.split(",")
         portals = [p for p in portals if p["ow"] in sel]
     now = dt.datetime.now(TZ)
+    global LOGF
+    LOGF = DATA / "logs" / f"ostatni_przebieg_{a.runner or 'reczny'}.txt"
+    LOGF.parent.mkdir(parents=True, exist_ok=True)
+    LOGF.write_text(f"Start {now:%Y-%m-%d %H:%M}\n", encoding="utf-8")
     summary = []
     with sync_playwright() as pw:
         br = pw.chromium.launch()
@@ -145,6 +156,8 @@ def main():
             summary.append(f"OW{ow} {p['woj']}: {'OK' if ok else 'BŁĄD'}, zmian {nch}, {time.time()-t:.0f}s")
         br.close()
     print("\n".join(summary))
+    with open(LOGF, "a", encoding="utf-8") as fh:
+        fh.write("\n".join(summary) + "\n")
     # indeks zbiorczy dla dashboardu
     build_index()
 
