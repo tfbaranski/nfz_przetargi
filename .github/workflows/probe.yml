@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     paths: ["probe/**", ".github/workflows/probe.yml"]
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -18,3 +20,11 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: probe-out, path: out/ }
+      - name: Zapis wyników na gałąź probe-results
+        if: always()
+        run: |
+          cd out
+          git init -q -b probe-results
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -qm "Wyniki testu ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" probe-results
