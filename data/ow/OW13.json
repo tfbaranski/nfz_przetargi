@@ -21,7 +21,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -41,7 +41,11 @@
      "rozmiar": 33184,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.183",
+   "program_kod_nfz": "03.0000.483.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-27-000017/SZP/03/5/03.0000.482.02/01",
@@ -55,7 +59,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -75,7 +79,11 @@
      "rozmiar": 34335,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.182",
+   "program_kod_nfz": "03.0000.482.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-27-000016/SZP/03/5/03.0000.481.02/01",
@@ -89,7 +97,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -109,7 +117,11 @@
      "rozmiar": 32654,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.181",
+   "program_kod_nfz": "03.0000.481.02",
+   "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-27-000015/SZP/03/5/03.0000.480.02/01",
@@ -123,7 +135,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNE’A",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -143,7 +155,11 @@
      "rozmiar": 33078,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.180",
+   "program_kod_nfz": "03.0000.480.02",
+   "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000096/SZP/03/5/03.0000.479.02/01",
@@ -157,7 +173,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -177,7 +193,11 @@
      "rozmiar": 32724,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.179",
+   "program_kod_nfz": "03.0000.479.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000080/SZP/03/5/03.0000.457.02/01",
@@ -191,7 +211,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH Z UOGÓLNIONĄ POSTACIĄ MIASTENII",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -219,7 +239,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|PORADNIA NEUROLOGICZNA 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|7665| 2|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|ODDZIAL NEUROLOGICZNY Z PODODZIAŁEM UDAROWYM 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|8403|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|PORADNIA NEUROLOGICZNA 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|7665| 2|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|ODDZIAL NEUROLOGICZNY Z PODODZIAŁEM UDAROWYM 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|8403|",
+   "program_nr": "B.157",
+   "program_kod_nfz": "03.0000.457.02",
+   "program_nazwa_mz": "Leczenie chorych z uogólnioną postacią miastenii",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000065/SZP/03/5/03.0000.457.02/01",
@@ -233,7 +257,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH Z UOGÓLNIONĄ POSTACIĄ MIASTENII",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -253,7 +277,11 @@
      "rozmiar": 32347,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.157",
+   "program_kod_nfz": "03.0000.457.02",
+   "program_nazwa_mz": "Leczenie chorych z uogólnioną postacią miastenii",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000050/SZP/03/5/03.0000.478.02/01",
@@ -267,7 +295,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -287,7 +315,11 @@
      "rozmiar": 33208,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000049/SZP/03/5/03.0000.473.02/01",
@@ -301,7 +333,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -321,7 +353,11 @@
      "rozmiar": 32742,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.173",
+   "program_kod_nfz": "03.0000.473.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000048/SZP/03/5/03.0000.375.02/01",
@@ -335,7 +371,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -363,7 +399,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. ŚW. RAFAŁA W CZERWONEJ GÓRZE|26-060 CHĘCINY ul. CZERWONA GÓRA 10|ODDZIAŁ III CHORÓB PŁUC I ONKOLOGII PULMONOLOGICZNEJ 26-060 CHĘCINY ul. CZERWONA GÓRA 10|8930| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. ŚW. RAFAŁA W CZERWONEJ GÓRZE|26-060 CHĘCINY ul. CZERWONA GÓRA 10|ODDZIAŁ II GRUŹLICY I CHORÓB PŁUC 26-060 CHĘCINY ul. CZERWONA GÓRA 10|9144| 3|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. ŚW. RAFAŁA W CZERWONEJ GÓRZE|26-060 CHĘCINY ul. CZERWONA GÓRA 10|ODDZIAŁ V CHORÓB WEWNĘTRZNYCH, REUMATOLOGII, IMMUNOLOGII KLINICZNEJ I ZABURZEŃ METABOLICZNYCH 26-060 CHĘCINY ul. CZERWONA GÓRA 10|25151|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. ŚW. RAFAŁA W CZERWONEJ GÓRZE|26-060 CHĘCINY ul. CZERWONA GÓRA 10|ODDZIAŁ III CHORÓB PŁUC I ONKOLOGII PULMONOLOGICZNEJ 26-060 CHĘCINY ul. CZERWONA GÓRA 10|8930| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. ŚW. RAFAŁA W CZERWONEJ GÓRZE|26-060 CHĘCINY ul. CZERWONA GÓRA 10|ODDZIAŁ II GRUŹLICY I CHORÓB PŁUC 26-060 CHĘCINY ul. CZERWONA GÓRA 10|9144| 3|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. ŚW. RAFAŁA W CZERWONEJ GÓRZE|26-060 CHĘCINY ul. CZERWONA GÓRA 10|ODDZIAŁ V CHORÓB WEWNĘTRZNYCH, REUMATOLOGII, IMMUNOLOGII KLINICZNEJ I ZABURZEŃ METABOLICZNYCH 26-060 CHĘCINY ul. CZERWONA GÓRA 10|25151|",
+   "program_nr": "B.75",
+   "program_kod_nfz": "03.0000.375.02",
+   "program_nazwa_mz": "Leczenie pacjentów z układowymi zapaleniami naczyń",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000022/SZP/03/5/03.0000.477.02/01",
@@ -377,7 +417,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -397,7 +437,11 @@
      "rozmiar": 34120,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000021/SZP/03/5/03.0000.476.02/01",
@@ -411,7 +455,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -439,7 +483,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|PORADNIA NEUROLOGICZNA 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|7665| 2|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|ODDZIAL NEUROLOGICZNY Z PODODZIAŁEM UDAROWYM 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|8403|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|PORADNIA NEUROLOGICZNA 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|7665| 2|ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŃSKICH|26-200 KOŃSKIE ul. GIMNAZJALNA 41B|ODDZIAL NEUROLOGICZNY Z PODODZIAŁEM UDAROWYM 26-200 KOŃSKIE ul. GIMNAZJALNA 41B|8403|",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000020/SZP/03/5/03.0000.476.02/01",
@@ -453,7 +501,7 @@
    "opis": "",
    "ow": "13",
    "woj": "świętokrzyskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
@@ -481,7 +529,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL SPECJALISTYCZNY DUCHA ŚWIĘTEGO W SANDOMIERZU|27-600 SANDOMIERZ ul. DR. ZYGMUNTA SCHINZLA 13|KLINIKA NEUROLOGII - ODDZIAŁ NEUROLOGICZNY 27-600 SANDOMIERZ ul. SCHINZLA 13|8000| 2|SZPITAL SPECJALISTYCZNY DUCHA ŚWIĘTEGO W SANDOMIERZU|27-600 SANDOMIERZ ul. DR. ZYGMUNTA SCHINZLA 13|PORADNIA NEUROLOGICZNA 27-600 SANDOMIERZ ul. SCHINZLA 13|9984|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL SPECJALISTYCZNY DUCHA ŚWIĘTEGO W SANDOMIERZU|27-600 SANDOMIERZ ul. DR. ZYGMUNTA SCHINZLA 13|KLINIKA NEUROLOGII - ODDZIAŁ NEUROLOGICZNY 27-600 SANDOMIERZ ul. SCHINZLA 13|8000| 2|SZPITAL SPECJALISTYCZNY DUCHA ŚWIĘTEGO W SANDOMIERZU|27-600 SANDOMIERZ ul. DR. ZYGMUNTA SCHINZLA 13|PORADNIA NEUROLOGICZNA 27-600 SANDOMIERZ ul. SCHINZLA 13|9984|",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w numerze"
   }
  ]
 }

@@ -21,7 +21,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -41,7 +41,11 @@
      "rozmiar": 33521,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.179",
+   "program_kod_nfz": "03.0000.479.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "10-26-000094/SZP/03/5/03.0000.465.02/01",
@@ -55,7 +59,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH Z OBJAWAMI KOSTNYMI W PRZEBIEGU HIPOFOSFATAZJI (HPP)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -83,7 +87,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|KLINIKA PEDIATRII REUMATOLOGII IMMUNOLOGII I CHORÓB METABOLICZNYCH KOŚCI 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6127| 2|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|PORADNIA METABOLICZNA 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6834|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|KLINIKA PEDIATRII REUMATOLOGII IMMUNOLOGII I CHORÓB METABOLICZNYCH KOŚCI 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6127| 2|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|PORADNIA METABOLICZNA 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6834|",
+   "program_nr": "B.165",
+   "program_kod_nfz": "03.0000.465.02",
+   "program_nazwa_mz": "Leczenie chorych z objawami kostnymi w przebiegu hipofosfatazji (HPP)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "10-26-000093/SZP/03/5/03.0000.438.02/01",
@@ -97,7 +105,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -125,7 +133,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|PORADNIA NEUROLOGICZNA 15-276 BIAŁYSTOK ul. WASZYNGTONA 15A|6888| 2|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|KLINIKA NEUROLOGII 15-276 BIAŁYSTOK ul. M.C.SKŁODOWSKIEJ 24A|7054|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|PORADNIA NEUROLOGICZNA 15-276 BIAŁYSTOK ul. WASZYNGTONA 15A|6888| 2|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|KLINIKA NEUROLOGII 15-276 BIAŁYSTOK ul. M.C.SKŁODOWSKIEJ 24A|7054|",
+   "program_nr": "B.138.FM",
+   "program_kod_nfz": "03.0000.438.02",
+   "program_nazwa_mz": "Leczenie pacjentów ze spektrum zapalenia nerwów wzrokowych i rdzenia kręgowego (NMOSD)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "10-26-000092/SZP/03/5/03.0000.409.02/01",
@@ -139,7 +151,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE UZUPEŁNIAJĄCE L-KARNITYNĄ W WYBRANYCH CHOROBACH METABOLICZNYCH",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -167,7 +179,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|KLINIKA PEDIATRII REUMATOLOGII IMMUNOLOGII I CHORÓB METABOLICZNYCH KOŚCI 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6127| 2|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|PORADNIA METABOLICZNA 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6834|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|KLINIKA PEDIATRII REUMATOLOGII IMMUNOLOGII I CHORÓB METABOLICZNYCH KOŚCI 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6127| 2|UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU|15-274 BIAŁYSTOK ul. J. WASZYNGTONA 17|PORADNIA METABOLICZNA 15-274 BIAŁYSTOK ul. WASZYNGTONA 17|6834|",
+   "program_nr": "B.109",
+   "program_kod_nfz": "03.0000.409.02",
+   "program_nazwa_mz": "Leczenie uzupełniające L-karnityną w wybranych chorobach metabolicznych",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "10-26-000038/SZP/03/5/03.0000.478.02/01",
@@ -181,7 +197,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -201,7 +217,11 @@
      "rozmiar": 32930,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "10-26-000037/SZP/03/5/03.0000.402.02/01",
@@ -215,7 +235,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -235,7 +255,11 @@
      "rozmiar": 33112,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.102.FM",
+   "program_kod_nfz": "03.0000.402.02",
+   "program_nazwa_mz": "Leczenie chorych na rdzeniowy zanik mięśni",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "10-26-000016/SZP/03/5/03.0000.477.02/01",
@@ -249,7 +273,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -269,7 +293,11 @@
      "rozmiar": 34301,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "10-26-000015/SZP/03/5/03.0000.476.02/01",
@@ -283,7 +311,7 @@
    "opis": "",
    "ow": "10",
    "woj": "podlaskie",
-   "program": "",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [],
@@ -311,7 +339,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|PORADNIA NEUROLOGICZNA 15-276 BIAŁYSTOK ul. WASZYNGTONA 15A|6888| 2|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|KLINIKA NEUROLOGII 15-276 BIAŁYSTOK ul. M.C.SKŁODOWSKIEJ 24A|7054|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|PORADNIA NEUROLOGICZNA 15-276 BIAŁYSTOK ul. WASZYNGTONA 15A|6888| 2|UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU|15-276 BIAŁYSTOK ul. SKŁODOWSKIEJ-CURIE 24A|KLINIKA NEUROLOGII 15-276 BIAŁYSTOK ul. M.C.SKŁODOWSKIEJ 24A|7054|",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w numerze"
   }
  ]
 }

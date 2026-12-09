@@ -190,6 +190,14 @@ def main():
     print("\n".join(summary))
     with open(LOGF, "a", encoding="utf-8") as fh:
         fh.write("\n".join(summary) + "\n")
+    # numery programów (B.xx) wg słownika z przeglądarki programów lekowych
+    try:
+        import programs
+        programs.refresh_dictionary()
+        u = programs.annotate_all()
+        print(f"Programy bez numeru: {len(u)} (data/slowniki/niedopasowane.json)")
+    except Exception as e:
+        print("Numery programów: błąd", e)
     # indeks zbiorczy dla dashboardu
     build_index()
 

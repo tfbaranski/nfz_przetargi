@@ -1,0 +1,1169 @@
+{
+ "zrodlo": "programylekowe.info.pl/przegladarka (repo tfbaranski/przegladarka-programow-lekowych, przegladarka/data/index.json)",
+ "stan": {
+  "obwieszczenie": "Obwieszczenie MZ – stan na 1.10.2026 (pakiet „Programy lekowe 2026-10”)",
+  "zarzadzenie": "Zarządzenie nr 75/2026/DGL Prezesa NFZ z 23.07.2026 r. ze zmianą wprowadzoną zarządzeniem nr 110/2026/DGL z 6.11.2026 r."
+ },
+ "programy": [
+  {
+   "code": "B.1",
+   "name": "Leczenie chorych na przewlekłe wirusowe zapalenia wątroby typu B",
+   "title": "LECZENIE CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIA WĄTROBY TYPU B (ICD-10: B18.1)",
+   "kod": "03.0000.301.02",
+   "icd": "B 18.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.4",
+   "name": "Leczenie chorych na raka jelita grubego",
+   "title": "LECZENIE CHORYCH NA RAKA JELITA GRUBEGO (ICD-10: C18 – C20)",
+   "kod": "03.0000.304.02",
+   "icd": "C 18, C 19, C 20",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.5",
+   "name": "Leczenie chorych na raka wątrobowokomórkowego lub raka dróg żółciowych",
+   "title": "LECZENIE CHORYCH NA RAKA WĄTROBOWOKOMÓRKOWEGO (ICD-10: C22.0) LUB RAKA DRÓG ŻÓŁCIOWYCH (ICD-10: C22.1, C23, C24.0, C24.1, C24.8, C24.9)",
+   "kod": "03.0000.305.02",
+   "icd": "C 22.0, C22.1, C23, C24.0, C24.1, C24.8, C24.9",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.6",
+   "name": "Leczenie chorych na raka płuca oraz międzybłoniaka opłucnej",
+   "title": "LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)",
+   "kod": "03.0000.306.02",
+   "icd": "C 34, C 45",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.9.FM",
+   "name": "Leczenie chorych na raka piersi",
+   "title": "LECZENIE CHORYCH NA RAKA PIERSI (ICD-10: C50)",
+   "kod": "03.0000.309.02",
+   "icd": "C 50",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.10",
+   "name": "Leczenie pacjentów z rakiem nerki",
+   "title": "LECZENIE PACJENTÓW Z RAKIEM NERKI (ICD-10: C64)",
+   "kod": "03.0000.310.02",
+   "icd": "C 64",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.12.FM",
+   "name": "Leczenie chorych na chłoniaki B - komórkowe",
+   "title": "LECZENIE CHORYCH NA CHŁONIAKI B-KOMÓRKOWE (ICD-10: C82, C83, C85)",
+   "kod": "03.0000.312.02",
+   "icd": "C82, C83, C85",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.14",
+   "name": "Leczenie chorych na przewlekłą białaczkę szpikową",
+   "title": "LECZENIE CHORYCH NA PRZEWLEKŁĄ BIAŁACZKĘ SZPIKOWĄ (ICD-10: C92.1)",
+   "kod": "03.0000.314.02",
+   "icd": "C 92.1",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.15",
+   "name": "Zapobieganie krwawieniom u dzieci z hemofilią A i B",
+   "title": "ZAPOBIEGANIE KRWAWIENIOM U DZIECI Z HEMOFILIĄ A I B (ICD-10: D66, D67)",
+   "kod": "03.0000.315.02",
+   "icd": "D 66, D 67",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.17",
+   "name": "Leczenie pierwotnych niedoborów odporności u dzieci",
+   "title": "LECZENIE PIERWOTNYCH NIEDOBORÓW ODPORNOŚCI  U DZIECI (ICD-10  D80, W TYM: D80.0, D80.1, D80.3, D80.4, D80.5, D80.6, D80.8, D80.9; D81 W CAŁOŚCI; D82, W TYM: D82.0, D82.1, D82.3, D82.8, D82.9; D83, W TYM: D83.0, D83.1, D83.3, D83.8, D83.9; D89)",
+   "kod": "03.0000.317.02",
+   "icd": "D 80, W TYM: D 80.0, D 80.1, D 80.3, D 80.4, D 80.5, D 80.6, D 80.8, D 80.9, D 81 W CAŁOŚCI, D 82, W TYM: D 82.0, D 82.1, D 82.3, D 82.8, D 82.9, D 83, W TYM: D 83.0, D 83.1, D 83.3, D 83.8, D 83.9, D 89",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.18",
+   "name": "Leczenie przedwczesnego dojrzewania płciowego u dzieci lub zagrażającej patologicznej niskorosłości na skutek szybko postępującego dojrzewania płciowego",
+   "title": "LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI  (ICD-10  E 22.8) LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI NA SKUTEK SZYBKO POSTĘPUJĄCEGO DOJRZEWANIA PŁCIOWEGO \n(ICD-10 E 30.9)",
+   "kod": "03.0000.318.02",
+   "icd": "E 22.8, E 30.9",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.19",
+   "name": "Leczenie niskorosłych osób z somatotropinową niedoczynnością przysadki w okresie wzrastania",
+   "title": "LECZENIE NISKOROSŁYCH OSÓB Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI W OKRESIE WZRASTANIA (ICD-10: E23)",
+   "kod": "03.0000.319.02",
+   "icd": "E 23",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.20",
+   "name": "Leczenie niskorosłych dzieci z ciężkim pierwotnym niedoborem IGF-1",
+   "title": "LECZENIE NISKOROSŁYCH DZIECI Z CIĘŻKIM PIERWOTNYM NIEDOBOREM  IGF-1  (ICD-10  E 34.3)",
+   "kod": "03.0000.320.02",
+   "icd": "E 34.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.21",
+   "name": "Leczenie ciężkich wrodzonych hiperhomocysteinemii",
+   "title": "LECZENIE CIĘŻKICH WRODZONYCH HIPERHOMOCYSTEINEMII  (ICD-10  E 72.1)",
+   "kod": "03.0000.321.02",
+   "icd": "E 72.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.22",
+   "name": "Leczenie pacjentów z chorobą Pompego",
+   "title": "LECZENIE PACJENTÓW Z CHOROBĄ POMPEGO (ICD-10: E74.0)",
+   "kod": "03.0000.322.02",
+   "icd": "E 74.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.23",
+   "name": "Leczenie pacjentów z chorobą Gauchera typu I oraz typu III",
+   "title": "LECZENIE PACJENTÓW Z CHOROBĄ GAUCHERA TYPU I ORAZ TYPU III (ICD-10 E 75.2)",
+   "kod": "03.0000.323.02",
+   "icd": "E 75.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.24",
+   "name": "Leczenie choroby Hurler",
+   "title": "LECZENIE CHOROBY HURLER  (ICD-10 E 76.0)",
+   "kod": "03.0000.324.02",
+   "icd": "E 76.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.25",
+   "name": "Leczenie pacjentów z mukopolisacharydozą typu II (zespół Huntera)",
+   "title": "LECZENIE PACJENTÓW Z MUKOPOLISACHARYDOZĄ TYPU II (ZESPÓŁ HUNTERA) (ICD-10 E 76.1)",
+   "kod": "03.0000.325.02",
+   "icd": "E 76.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.27",
+   "name": "Leczenie przewlekłych zakażeń płuc u świadczeniobiorców z mukowiscydozą",
+   "title": "LECZENIE PRZEWLEKŁYCH ZAKAŻEŃ PŁUC U ŚWIADCZENIOBIORCÓW Z MUKOWISCYDOZĄ (ICD-10: E84)",
+   "kod": "03.0000.327.02",
+   "icd": "E 84",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.28",
+   "name": "Leczenie dystonii ogniskowych i połowiczego kurczu twarzy",
+   "title": "LECZENIE DYSTONII OGNISKOWYCH I POŁOWICZEGO KURCZU TWARZY (ICD-10 G 24.3, G 24.4, G 24.5, G 24.8, G 51.3)",
+   "kod": "03.0000.328.02",
+   "icd": "G 24.3, G 24.4, G 24.5, G 51.3, G 24.8",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.29",
+   "name": "Leczenie chorych na stwardnienie rozsiane",
+   "title": "LECZENIE CHORYCH NA STWARDNIENIE ROZSIANE (ICD-10: G35)",
+   "kod": "03.0000.329.02",
+   "icd": "G 35",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.30",
+   "name": "Leczenie pacjentów pediatrycznych ze spastycznością kończyn z użyciem toksyny botulinowej typu A",
+   "title": "LECZENIE PACJENTÓW PEDIATRYCZNYCH ZE SPASTYCZNOŚCIĄ KOŃCZYN Z UŻYCIEM TOKSYNY BOTULINOWEJ TYPU A (ICD–10: I61, I63, I69, G35, G80, G82, G83, T90, T91)",
+   "kod": "03.0000.330.02",
+   "icd": "I61, I63, I69, G35, G80, G82, G83, T90, T91",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.31",
+   "name": "Leczenie tętniczego nadciśnienia płucnego (TNP)",
+   "title": "LECZENIE TĘTNICZEGO NADCIŚNIENIA PŁUCNEGO (TNP) (ICD-10 I27, I27.0)",
+   "kod": "03.0000.331.02",
+   "icd": "I 27, I 27.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.32",
+   "name": "Leczenie pacjentów z chorobą Leśniowskiego-Crohna",
+   "title": "LECZENIE PACJENTÓW Z CHOROBĄ LEŚNIOWSKIEGO – CROHNA (ICD-10: K50)",
+   "kod": "03.0000.332.02",
+   "icd": "K 50",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.33",
+   "name": "Leczenie chorych z aktywną postacią reumatoidalnego zapalenia stawów i młodzieńczego idiopatycznego zapalenia stawów",
+   "title": "LECZENIE CHORYCH Z AKTYWNĄ POSTACIĄ REUMATOIDALNEGO ZAPALENIA STAWÓW I MŁODZIEŃCZEGO IDIOPATYCZNEGO ZAPALENIA STAWÓW (ICD-10: M05, M06, M08)",
+   "kod": "03.0000.333.02",
+   "icd": "M 05, M 06, M 08",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.35",
+   "name": "Leczenie chorych z łuszczycowym zapaleniem stawów (ŁZS)",
+   "title": "LECZENIE CHORYCH Z ŁUSZCZYCOWYM ZAPALENIEM STAWÓW (ŁZS) (ICD-10: L40.5, M07.1, M07.2, M07.3)",
+   "kod": "03.0000.335.02",
+   "icd": "L 40.5, M 07.1, M 07.2, M 07.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.36",
+   "name": "Leczenie chorych z aktywną postacią zesztywniającego zapalenia stawów kręgosłupa (ZZSK)",
+   "title": "LECZENIE CHORYCH Z AKTYWNĄ POSTACIĄ ZESZTYWNIAJĄCEGO ZAPALENIA STAWÓW KRĘGOSŁUPA (ZZSK) (ICD-10: M45)",
+   "kod": "03.0000.336.02",
+   "icd": "M 45",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.37",
+   "name": "Leczenie niedokrwistości u chorych z przewlekłą niewydolnością nerek",
+   "title": "LECZENIE NIEDOKRWISTOŚCI U CHORYCH Z PRZEWLEKŁĄ NIEWYDOLNOŚCIĄ NEREK (ICD-10: N18)",
+   "kod": "03.0000.337.02",
+   "icd": "N 18",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.38",
+   "name": "Leczenie niskorosłych dzieci z przewlekłą chorobą nerek (PCHN)",
+   "title": "LECZENIE NISKOROSŁYCH DZIECI Z PRZEWLEKŁĄ CHOROBĄ NEREK (PCHN) (ICD-10: N 18)",
+   "kod": "03.0000.338.02",
+   "icd": "N 18",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.39",
+   "name": "Leczenie wtórnej nadczynności przytarczyc u pacjentów leczonych nerkozastępczo dializami",
+   "title": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI (ICD-10: N25.8)",
+   "kod": "03.0000.339.02",
+   "icd": "N 25.8",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.40",
+   "name": "Profilaktyka zakażeń wirusem RS",
+   "title": "PROFILAKTYKA ZAKAŻEŃ WIRUSEM RS (ICD-10: P07.2, P07.3, P27.1, P07.0, P07.1, Q20-Q24, G12.0, G12.1, E84.0)",
+   "kod": "03.0000.340.02",
+   "icd": "P 07.2, P 07.3, P 27.1, P07.0, P07.1, Q20-Q24, G12.0, G12.1, E84.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.41",
+   "name": "Leczenie zespołu Prader - Willi",
+   "title": "LECZENIE ZESPOŁU PRADER – WILLI (ICD10 Q87.1)",
+   "kod": "03.0000.341.02",
+   "icd": "Q 87.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.42",
+   "name": "Leczenie niskorosłych dzieci z Zespołem Turnera (ZT)",
+   "title": "LECZENIE NISKOROSŁYCH DZIECI Z ZESPOŁEM TURNERA (ZT)  (ICD-10  Q 96)",
+   "kod": "03.0000.342.02",
+   "icd": "Q 96",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.44",
+   "name": "Leczenie chorych z ciężką postacią astmy",
+   "title": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ASTMY (ICD-10: J45, J82)",
+   "kod": "03.0000.344.02",
+   "icd": "J 45, J 82",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.47",
+   "name": "Leczenie chorych z łuszczycą",
+   "title": "LECZENIE CHORYCH Z ŁUSZCZYCĄ (ICD-10: L40.0, L40.1)",
+   "kod": "03.0000.347.02",
+   "icd": "L 40.0, L 40.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.50",
+   "name": "Leczenie chorych na raka jajnika, raka jajowodu lub raka otrzewnej",
+   "title": "LECZENIE CHORYCH NA RAKA JAJNIKA, RAKA JAJOWODU LUB RAKA OTRZEWNEJ (ICD-10: C56, C57, C48)",
+   "kod": "03.0000.350.02",
+   "icd": "C 48, C 56, C 57",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.52",
+   "name": "Leczenie chorych z płaskonabłonkowym rakiem narządów głowy i szyi lub nowotworem złośliwym części nosowej gardła",
+   "title": "LECZENIE CHORYCH Z PŁASKONABŁONKOWYM RAKIEM NARZĄDÓW GŁOWY I SZYI (ICD-10 C01, C02, C03, C04, C05, C06, C09, C10, C12, C13, C14, C32) LUB NOWOTWOREM ZŁOŚLIWYM CZĘŚCI NOSOWEJ GARDŁA (ICD-10 C11)",
+   "kod": "03.0000.352.02",
+   "icd": "C01, C02, C03, C04, C05, C06, C09, C10, C11, C12, C13, C14, C32",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.54",
+   "name": "Leczenie chorych na szpiczaka plazmocytowego",
+   "title": "LECZENIE CHORYCH NA SZPICZAKA PLAZMOCYTOWEGO (ICD-10: C90.0)",
+   "kod": "03.0000.354.02",
+   "icd": "C 90.0",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.55",
+   "name": "Leczenie pacjentów z wrzodziejącym zapaleniem jelita grubego (WZJG)",
+   "title": "LECZENIE PACJENTÓW Z WRZODZIEJĄCYM ZAPALENIEM JELITA GRUBEGO (WZJG) (ICD-10: K51)",
+   "kod": "03.0000.355.02",
+   "icd": "K 51",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.56",
+   "name": "Leczenie chorych na raka gruczołu krokowego",
+   "title": "LECZENIE CHORYCH NA RAKA GRUCZOŁU KROKOWEGO (ICD-10: C61)",
+   "kod": "03.0000.356.02",
+   "icd": "C 61",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.57",
+   "name": "Leczenie pacjentów ze spastycznością kończyn z użyciem toksyny botulinowej typu A",
+   "title": "LECZENIE PACJENTÓW ZE SPASTYCZNOŚCIĄ KOŃCZYN Z UŻYCIEM TOKSYNY BOTULINOWEJ TYPU A\n(ICD–10: I61, I63, I69, G35, G80, G82, G83, T90, T91)",
+   "kod": "03.0000.357.02",
+   "icd": "I 61, I 63, I 69, G35, G80, G82, G83, T90, T91",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.58",
+   "name": "Leczenie chorych na raka przełyku, połączenia żołądkowo-przełykowego i żołądka",
+   "title": "LECZENIE CHORYCH NA RAKA PRZEŁYKU, POŁĄCZENIA ŻOŁĄDKOWO-PRZEŁYKOWEGO I ŻOŁĄDKA (ICD-10: C15-C16)",
+   "kod": "03.0000.358.02",
+   "icd": "C 15, C 16",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.59",
+   "name": "Leczenie chorych na czerniaka skóry lub błon śluzowych",
+   "title": "LECZENIE CHORYCH NA CZERNIAKA SKÓRY LUB BŁON ŚLUZOWYCH (ICD-10: C43)",
+   "kod": "03.0000.359.02",
+   "icd": "C 43",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.61",
+   "name": "Leczenie chorych na cystynozę nefropatyczną",
+   "title": "LECZENIE CHORYCH NA CYSTYNOZĘ NEFROPATYCZNĄ (ICD-10: E72.0)",
+   "kod": "03.0000.361.02",
+   "icd": "E72.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.62",
+   "name": "Leczenie pierwotnych niedoborów odporności (PNO) u pacjentów dorosłych",
+   "title": "LECZENIE PIERWOTNYCH NIEDOBORÓW ODPORNOŚCI (PNO) U PACJENTÓW DOROSŁYCH (ICD-10: D 80 w tym D 80.0, D 80.1, D 80.3, D 80.4, D 80.5, D 80.6, D 80.8, D 80.9; D81.9; D 82 w tym: D 82.0, D 82.1, D 82.3, D 82.8, D 82.9; D 83 w tym: D 83.0, D 83.1, D 83.8, D 83.9; D 89.9)",
+   "kod": "03.0000.362.02",
+   "icd": "D 80, w tym: D 80.0, D 80.1, D 80.3, D 80.4, D 80.5, D 80.6, D 80.8, D 80.9; D 81.9; D 82 w tym: D 82.0, D 82.1, D 82.3, D 82.8, D 82.9; D 83 w tym: D 83.0, D 83.1, D 83.8, D 83.9; D 89.9",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.64",
+   "name": "Leczenie hormonem wzrostu niskorosłych dzieci urodzonych jako zbyt małe w porównaniu do czasu trwania ciąży (SGA lub IUGR)",
+   "title": "LECZENIE HORMONEM WZROSTU NISKOROSŁYCH DZIECI URODZONYCH JAKO ZBYT MAŁE W PORÓWNANIU DO CZASU TRWANIA CIĄŻY (SGA lub IUGR) (ICD-10 R 62.9)",
+   "kod": "03.0000.364.02",
+   "icd": "R 62.9",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.65",
+   "name": "Leczenie chorych na ostrą białaczkę limfoblastyczną",
+   "title": "LECZENIE CHORYCH NA OSTRĄ BIAŁACZKĘ LIMFOBLASTYCZNĄ (ICD-10: C91.0)",
+   "kod": "03.0000.365.02",
+   "icd": "C 91.0",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.66",
+   "name": "Leczenie chorych na chłoniaki T – komórkowe 1",
+   "title": "LECZENIE CHORYCH NA CHŁONIAKI T-KOMÓRKOWE (ICD-10: C84)",
+   "kod": "03.0000.366.02",
+   "icd": "C 84",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.67",
+   "name": "Leczenie immunoglobulinami chorób neurologicznych",
+   "title": "LECZENIE IMMUNOGLOBULINAMI CHORÓB NEUROLOGICZNYCH (ICD-10: G61.8, G62.8, G63.1, G70, G04.8, G73.1, G73.2, G72.4, G61.0, G36.0, G25.82, M33.0, M33.1, M33.2)",
+   "kod": "03.0000.367.02",
+   "icd": "G 61.8, G 62.8, G 63.1, G 70, G 04.8, G 73.1, G 73.2, G 72.4, G 61.0, G 36.0, G25.8, M 33.0, M 33.1, M 33.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.70",
+   "name": "Leczenie pacjentów z chorobami siatkówki",
+   "title": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI (ICD-10: H34, H35.3, H36.0)",
+   "kod": "03.0000.370.02",
+   "icd": "H34, H35.3, H36.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.71",
+   "name": "Leczenie terapią bezinterferonową chorych na przewlekłe wirusowe zapalenie wątroby typu C",
+   "title": "LECZENIE TERAPIĄ BEZINTERFERONOWĄ CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIE WĄTROBY TYPU C (ICD-10: B18.2)",
+   "kod": "03.0000.371.02",
+   "icd": "B 18.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.73",
+   "name": "Leczenie pacjentów z neurogenną nadreaktywnością wypieracza",
+   "title": "LECZENIE PACJENTÓW Z NEUROGENNĄ NADREAKTYWNOŚCIĄ WYPIERACZA (ICD-10: N31)",
+   "kod": "03.0000.373.02",
+   "icd": "N 31",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.74",
+   "name": "Leczenie przewlekłego zakrzepowo-zatorowego nadciśnienia płucnego (CTEPH)",
+   "title": "LECZENIE PRZEWLEKŁEGO ZAKRZEPOWO-ZATOROWEGO NADCIŚNIENIA PŁUCNEGO (CTEPH) (ICD-10 I27, I27.0 i/lub I26)",
+   "kod": "03.0000.374.02",
+   "icd": "I 27, I 27.0 i/lub I 26",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.75",
+   "name": "Leczenie pacjentów z układowymi zapaleniami naczyń",
+   "title": "LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ (ICD-10: M30.1, M31.3, M31.5, M31.6, M31.7, M31.8)",
+   "kod": "03.0000.375.02",
+   "icd": "M30.1, M31.3, M31.5, M31.6, M31.7, M31.8",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.76",
+   "name": "Leczenie tyrozynemii typu 1(HT-1)",
+   "title": "LECZENIE TYROZYNEMII TYPU 1 (HT-1) ICD-10 E70.2",
+   "kod": "03.0000.376.02",
+   "icd": "E 70.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.77",
+   "name": "Leczenie chorych na klasycznego chłoniaka Hodgkina",
+   "title": "LECZENIE CHORYCH NA KLASYCZNEGO CHŁONIAKA HODGKINA (ICD-10: C81)",
+   "kod": "03.0000.377.02",
+   "icd": "C 81",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.79",
+   "name": "Leczenie chorych na przewlekłą białaczkę limfocytową",
+   "title": "LECZENIE CHORYCH NA PRZEWLEKŁĄ BIAŁACZKĘ LIMFOCYTOWĄ (ICD-10: C91.1)",
+   "kod": "03.0000.379.02",
+   "icd": "C 91.1",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.81",
+   "name": "Leczenie chorych na nowotwory mieloproliferacyjne Ph (-)",
+   "title": "LECZENIE CHORYCH NA NOWOTWORY MIELOPROLIFERACYJNE Ph (-) (ICD-10: D45, D47.1)",
+   "kod": "03.0000.381.02",
+   "icd": "D 45, D 47.1",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.82",
+   "name": "Leczenie pacjentów z aktywną postacią spondyloartropatii (SpA) bez zmian radiograficznych charakterystycznych dla ZZSK",
+   "title": "LECZENIE PACJENTÓW Z AKTYWNĄ POSTACIĄ SPONDYLOARTROPATII (SpA) BEZ ZMIAN RADIOGRAFICZNYCH CHARAKTERYSTYCZNYCH DLA ZZSK (ICD-10: M46.8)",
+   "kod": "03.0000.382.02",
+   "icd": "M 46.8",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.85",
+   "name": "Leczenie pacjentów z gruczolakorakiem trzustki",
+   "title": "LECZENIE PACJENTÓW Z GRUCZOLAKORAKIEM TRZUSTKI (ICD-10: C25.0, C25.1, C25.2, C25.3, C25.5, C25.6, C25.7, C25.8, C25.9)",
+   "kod": "03.0000.385.02",
+   "icd": "C 25.0, C 25.1, C 25.2, C 25.3, C 25.5, C 25.6, C 25.7, C 25.8, C 25.9",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.86",
+   "name": "Leczenie pacjentów z wrodzonymi zespołami autozapalnymi",
+   "title": "LECZENIE PACJENTÓW Z WRODZONYMI ZESPOŁAMI AUTOZAPALNYMI (ICD-10: E85, R50.9, D89.8, D89.9)",
+   "kod": "03.0000.386.02",
+   "icd": "E 85, R 50.9, D 89.8, D 89.9",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.87",
+   "name": "Leczenie idiopatycznego włóknienia płuc",
+   "title": "LECZENIE IDIOPATYCZNEGO WŁÓKNIENIA PŁUC (ICD-10 J84.1)",
+   "kod": "03.0000.387.02",
+   "icd": "J 84.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.88",
+   "name": "Leczenie pacjentów chorych na raka podstawnokomórkowego skóry",
+   "title": "LECZENIE PACJENTÓW CHORYCH NA RAKA PODSTAWNOKOMÓRKOWEGO SKÓRY (ICD-10: C44)",
+   "kod": "03.0000.388.02",
+   "icd": "C 44",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.90",
+   "name": "Leczenie zaburzeń motorycznych w przebiegu zaawansowanej choroby Parkinsona",
+   "title": "LECZENIE ZABURZEŃ MOTORYCZNYCH W PRZEBIEGU ZAAWANSOWANEJ CHOROBY PARKINSONA (ICD-10: G.20)",
+   "kod": "03.0000.390.02",
+   "icd": "G 20",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.95",
+   "name": "Leczenie chorych z atypowym zespołem hemolityczno-mocznicowym (aHUS)",
+   "title": "LECZENIE CHORYCH Z ATYPOWYM ZESPOŁEM HEMOLITYCZNO-MOCZNICOWYM (aHUS) (ICD-10: D59.3)",
+   "kod": "03.0000.395.02",
+   "icd": "D 59.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.96",
+   "name": "Leczenie chorych z nocną napadową hemoglobinurią (PNH)",
+   "title": "LECZENIE CHORYCH Z NOCNĄ NAPADOWĄ HEMOGLOBINURIĄ (PNH) (ICD-10 D59.5)",
+   "kod": "03.0000.396.02",
+   "icd": "D 59.5",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.97",
+   "name": "Leczenie dorosłych chorych na pierwotną małopłytkowość immunologiczną",
+   "title": "LECZENIE DOROSŁYCH CHORYCH NA PIERWOTNĄ MAŁOPŁYTKOWOŚĆ IMMUNOLOGICZNĄ (ICD-10: D69.3)",
+   "kod": "03.0000.397.02",
+   "icd": "D 69.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.98",
+   "name": "Leczenie pediatrycznych chorych na pierwotną małopłytkowość immunologiczną",
+   "title": "LECZENIE PEDIATRYCZNYCH CHORYCH NA PIERWOTNĄ MAŁOPŁYTKOWOŚĆ IMMUNOLOGICZNĄ (ICD-10: D69.3)",
+   "kod": "03.0000.398.02",
+   "icd": "D 69.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.99",
+   "name": "Leczenie akromegalii",
+   "title": "LECZENIE AKROMEGALII (ICD-10 E22.0)",
+   "kod": "03.0000.399.02",
+   "icd": "E 22.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.101",
+   "name": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "title": "LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI (ICD-10: E78.01, I21, I22, I25)",
+   "kod": "03.0000.401.02",
+   "icd": "E 78.0, I21, I22, I25",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.102.FM",
+   "name": "Leczenie chorych na rdzeniowy zanik mięśni",
+   "title": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI (ICD-10: G12.0, G12.1)",
+   "kod": "03.0000.402.02",
+   "icd": "G 12.0, G 12.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.104",
+   "name": "Leczenie choroby Fabry’ego",
+   "title": "LECZENIE CHOROBY FABRY’EGO (ICD 10 E.75.2)",
+   "kod": "03.0000.404.02",
+   "icd": "E 75.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.105",
+   "name": "Leczenie chorych na zapalenie błony naczyniowej oka (ZBN)",
+   "title": "LECZENIE CHORYCH NA ZAPALENIE BŁONY NACZYNIOWEJ OKA (ZBN) (ICD-10: H20.0, H30.0)",
+   "kod": "03.0000.405.02",
+   "icd": "H 20.0, H 30.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.106",
+   "name": "Profilaktyka reaktywacji wirusowego zapalenia wątroby typu b u świadczeniobiorców po przeszczepach lub u świadczeniobiorców otrzymujących leczenie związane z ryzykiem reaktywacji HBV",
+   "title": "PROFILAKTYKA REAKTYWACJI WIRUSOWEGO ZAPALENIA WĄTROBY TYPU B U ŚWIADCZENIOBIORCÓW PO PRZESZCZEPACH LUB U ŚWIADCZENIOBIORCÓW OTRZYMUJĄCYCH LECZENIE ZWIĄZANE Z RYZYKIEM REAKTYWACJI HBV (ICD-10 B 18.0, B 18.1, B 18.9, B 19.0, B 19.9, C 22.0, C 82, C 83, C 85, C 90.0, C 91, C 92, D 45, D 47, D 75, Z 94)",
+   "kod": "03.0000.406.02",
+   "icd": "B 18.0, B 18.1, B 18.9, B 19.0, B 19.9, C 22.0, C 82, C 83, C 85, C 90.0, C 91, C 92, D 45, D 47, D 75, Z 94",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.107",
+   "name": "Leczenie chorych z przewlekłą pokrzywką spontaniczną",
+   "title": "LECZENIE CHORYCH Z PRZEWLEKŁĄ POKRZYWKĄ SPONTANICZNĄ (ICD-10: L50.1)",
+   "kod": "03.0000.407.02",
+   "icd": "L 50.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.108.FM",
+   "name": "Leczenie pacjentów z rakiem rdzeniastym tarczycy",
+   "title": "LECZENIE PACJENTÓW Z RAKIEM RDZENIASTYM TARCZYCY (ICD-10: C73)",
+   "kod": "03.0000.408.02",
+   "icd": "C 73",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.109",
+   "name": "Leczenie uzupełniające L-karnityną w wybranych chorobach metabolicznych",
+   "title": "LECZENIE UZUPEŁNIAJĄCE L-KARNITYNĄ W WYBRANYCH CHOROBACH METABOLICZNYCH (E 71.1, E 71.3, E 72.3)",
+   "kod": "03.0000.409.02",
+   "icd": "E 71.1, E 71.3, E 72.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.110",
+   "name": "Leczenie dinutuksymabem beta pacjentów z nerwiakiem zarodkowym współczulnym",
+   "title": "LECZENIE DINUTUKSYMABEM BETA PACJENTÓW Z NERWIAKIEM ZARODKOWYM WSPÓŁCZULNYM (ICD-10: C47)",
+   "kod": "03.0000.410.02",
+   "icd": "C47",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.111",
+   "name": "Leczenie ciężkiego niedoboru hormonu wzrostu u pacjentów dorosłych oraz u młodzieży po zakończeniu procesu wzrastania",
+   "title": "LECZENIE CIĘŻKIEGO NIEDOBORU HORMONU WZROSTU U PACJENTÓW DOROSŁYCH ORAZ U MŁODZIEŻY PO ZAKOŃCZENIU PROCESU WZRASTANIA (ICD-10 E23.0)",
+   "kod": "03.0000.411.02",
+   "icd": "E23.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.112",
+   "name": "Leczenie chorych na mukowiscydozę",
+   "title": "LECZENIE CHORYCH NA MUKOWISCYDOZĘ (ICD-10: E84)",
+   "kod": "03.0000.412.02",
+   "icd": "E84",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.113",
+   "name": "Leczenie pacjentów z chorobami nerek",
+   "title": "LECZENIE PACJENTÓW Z CHOROBAMI NEREK (ICD-10: N18)",
+   "kod": "03.0000.413.02",
+   "icd": "N18",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.114",
+   "name": "Leczenie chorych na ostrą białaczkę szpikową",
+   "title": "LECZENIE CHORYCH NA OSTRĄ BIAŁACZKĘ SZPIKOWĄ (ICD-10: C92.0)",
+   "kod": "03.0000.414.02",
+   "icd": "C92.0",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.115",
+   "name": "Leczenie chorych na zaawansowane postacie mastocytozy układowej",
+   "title": "LECZENIE CHORYCH NA ZAAWANSOWANE POSTACIE MASTOCYTOZY UKŁADOWEJ (ICD-10: C96.2, C94.3, D47.0)",
+   "kod": "03.0000.415.02",
+   "icd": "C96.2, C94.3, D47.0",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.117",
+   "name": "Leczenie raka z komórek Merkla awelumabem",
+   "title": "LECZENIE RAKA Z KOMÓREK MERKLA AWELUMABEM (ICD-10 C44)",
+   "kod": "03.0000.417.02",
+   "icd": "C44",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.119",
+   "name": "Leczenie pacjentów ze zróżnicowanym rakiem tarczycy",
+   "title": "LECZENIE PACJENTÓW ZE ZRÓŻNICOWANYM RAKIEM TARCZYCY (ICD-10: C 73)",
+   "kod": "03.0000.419.02",
+   "icd": "C73",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.121",
+   "name": "Leczenie amifamprydyną pacjentów z zespołem miastenicznym Lamberta-Eatona",
+   "title": "LECZENIE AMIFAMPRYDYNĄ PACJENTÓW Z ZESPOŁEM MIASTENICZNYM LAMBERTA-EATONA (ICD-10: G73.1)",
+   "kod": "03.0000.421.02",
+   "icd": "G73.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.122",
+   "name": "Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu",
+   "title": "LECZENIE ZAPOBIEGAWCZE CHORYCH Z NAWRACAJĄCYMI NAPADAMI DZIEDZICZNEGO OBRZĘKU NACZYNIORUCHOWEGO O CIĘŻKIM PRZEBIEGU (ICD-10: D 84.1)",
+   "kod": "03.0000.422.02",
+   "icd": "D84.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.123",
+   "name": "Leczenie pacjentów z chorobą Wilsona",
+   "title": "LECZENIE PACJENTÓW Z CHOROBĄ WILSONA (ICD-10: E83.0)",
+   "kod": "03.0000.423.02",
+   "icd": "E83.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.124",
+   "name": "Leczenie chorych z atopowym zapaleniem skóry",
+   "title": "LECZENIE CHORYCH Z ATOPOWYM ZAPALENIEM SKÓRY (ICD-10: L20)",
+   "kod": "03.0000.424.02",
+   "icd": "L20",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.125",
+   "name": "Leczenie pacjentów chorych na kolczystokomórkowego raka skóry",
+   "title": "LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY (ICD-10: C44.12, C44.22, C44.32, C44.42, C44.52, C44.62, C44.72, C44.82, C44.92)",
+   "kod": "03.0000.425.02",
+   "icd": "C44.1, C44.2, C44.3, C44.4, C44.5, C44.6, C44.7, C44.8, C44.9",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.126",
+   "name": "Leczenie pacjentów z autosomalnie dominującą postacią zwyrodnienia wielotorbielowatego nerek",
+   "title": "LECZENIE PACJENTÓW Z AUTOSOMALNIE DOMINUJĄCĄ POSTACIĄ ZWYRODNIENIA WIELOTORBIELOWATEGO NEREK (ICD-10: Q61.2)",
+   "kod": "03.0000.426.02",
+   "icd": "Q61.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.127",
+   "name": "Leczenie dorosłych chorych na ciężką anemię aplastyczną",
+   "title": "LECZENIE DOROSŁYCH CHORYCH NA CIĘŻKĄ ANEMIĘ APLASTYCZNĄ (ICD-10: D61)",
+   "kod": "03.0000.427.02",
+   "icd": "D61",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.128",
+   "name": "Leczenie chorych na ostrą porfirię wątrobową (AHP) u dorosłych i młodzieży w wieku od 12 lat",
+   "title": "LECZENIE CHORYCH NA OSTRĄ PORFIRIĘ WĄTROBOWĄ (AHP) U DOROSŁYCH I MŁODZIEŻY W WIEKU OD 12 LAT (ICD-10: E80.2)",
+   "kod": "03.0000.428.02",
+   "icd": "E80.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.129",
+   "name": "Leczenie chorych na pierwotną hiperoksalurię typu 1",
+   "title": "LECZENIE CHORYCH NA PIERWOTNĄ HIPEROKSALURIĘ TYPU 1 (ICD-10: E74.8)",
+   "kod": "03.0000.429.02",
+   "icd": "E74.8",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.131",
+   "name": "Leczenie pacjentów z idiopatyczną wieloogniskową chorobą Castlemana",
+   "title": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA (ICD-10: D47.7)",
+   "kod": "03.0000.431.02",
+   "icd": "D.47.7",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.132",
+   "name": "Zapobieganie reaktywacji cytomegalowirusa (CMV) i rozwojowi choroby u seropozytywnych względem CMV pacjentów, którzy byli poddani zabiegowi przeszczepienia allogenicznych krwiotwórczych komórek macierzystych",
+   "title": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH (ICD-10: C81, C82, C83, C84, C85, C88, C90, C91, C92, C93, C94, C95, C96, C45, D46, D47, D56, D57, D58, D61, D75, D80, D81, D82, D84)",
+   "kod": "03.0000.432.02",
+   "icd": "C81, C82, C83, C84, C85, C88, C90, C91, C92, C93, C94, C95, C96, C45, D46, D47, D56, D57, D58, D61, D75, D80, D81, D82, D84",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.133",
+   "name": "Profilaktyczne leczenie chorych na migrenę przewlekłą",
+   "title": "PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ (ICD-10: G43)",
+   "kod": "03.0000.433.02",
+   "icd": "G43",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.135",
+   "name": "Leczenie pacjentów z chorobą śródmiąższową płuc",
+   "title": "LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC (ICD-10: D86, J67.0-J67.9, J84.1, J84.8, J84.9, J99.0, J99.1, M34)",
+   "kod": "03.0000.435.02",
+   "icd": "D86, J67.0-J67.9, J84.1, J84.8, J84.9, J99.0, M34, J.99.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.136.FM",
+   "name": "Leczenie chorych na gruźlicę lekooporną (MDR/XDR)",
+   "title": "LECZENIE CHORYCH NA GRUŹLICĘ LEKOOPORNĄ (MDR/XDR) (ICD-10: A15)",
+   "kod": "03.0000.436.02",
+   "icd": "A15",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.138.FM",
+   "name": "Leczenie pacjentów ze spektrum zapalenia nerwów wzrokowych i rdzenia kręgowego (NMOSD)",
+   "title": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD) (ICD-10: G36.0)",
+   "kod": "03.0000.438.02",
+   "icd": "G36.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.139",
+   "name": "Leczenie pacjentów z nowotworami neuroendokrynnymi układu pokarmowego z zastosowaniem radiofarmaceutyków",
+   "title": "LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTYKÓW (ICD-10: C25.4, C17.0-C17.9, C18.0-C18.4)",
+   "kod": "03.0000.439.02",
+   "icd": "C25.4, C17.0-C17.9, C18.0-C18.4",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.140",
+   "name": "Leczenie wspomagające zaburzeń cyklu mocznikowego",
+   "title": "LECZENIE WSPOMAGAJĄCE ZABURZEŃ CYKLU MOCZNIKOWEGO (ICD-10: E72.2)",
+   "kod": "03.0000.440.02",
+   "icd": "E72.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.141.FM",
+   "name": "Leczenie pacjentów z rakiem urotelialnym",
+   "title": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM (ICD-10: C61, C65, C66, C67, C68)",
+   "kod": "03.0000.441.02",
+   "icd": "C61, C65, C66, C67, C68",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.142",
+   "name": "Leczenie dorosłych pacjentów z zespołami mielodysplastycznymi z towarzyszącą niedokrwistością zależną od transfuzji",
+   "title": "LECZENIE DOROSŁYCH PACJENTÓW Z ZESPOŁAMI MIELODYSPLASTYCZNYMI Z TOWARZYSZĄCĄ NIEDOKRWISTOŚCIĄ ZALEŻNĄ OD TRANSFUZJI (ICD-10: D46.0, D46.1)",
+   "kod": "03.0000.442.02",
+   "icd": "D46.0, D46.1",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.143",
+   "name": "Leczenie kwasem kargluminowym chorych z acyduriami organicznymi: propionową, metylomalonową i izowalerianową",
+   "title": "LECZENIE KWASEM KARGLUMINOWYM CHORYCH Z ACYDURIAMI ORGANICZNYMI: PROPIONOWĄ, METYLOMALONOWĄ I IZOWALERIANOWĄ (ICD-10: E71.1)",
+   "kod": "03.0000.443.02",
+   "icd": "E71.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.144",
+   "name": "Leczenie pacjentów z guzami litymi z fuzją genu receptorowej kinazy tyrozynowej dla neurotrofin (NTRK)",
+   "title": "LECZENIE PACJENTÓW Z GUZAMI LITYMI Z FUZJĄ GENU RECEPTOROWEJ KINAZY TYROZYNOWEJ DLA NEUROTROFIN (NTRK)",
+   "kod": "03.0000.444.02",
+   "icd": "Zgodnie z kryteriami kwalifikacji określonymi w opisie programu lekowego",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.145",
+   "name": "Leczenie chorych na układową amyloidozę łańcuchów lekkich (AL)",
+   "title": "LECZENIE CHORYCH NA UKŁADOWĄ AMYLOIDOZĘ ŁAŃCUCHÓW LEKKICH (AL) (ICD-10: E85.8)",
+   "kod": "03.0000.445.02",
+   "icd": "E85.8",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.146",
+   "name": "Leczenie chorych na makroglobulinemię Waldenströma",
+   "title": "LECZENIE CHORYCH NA MAKROGLOBULINEMIĘ WALDENSTRÖMA (ICD-10: C88.0)",
+   "kod": "03.0000.446.02",
+   "icd": "C88.0",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.147",
+   "name": "Leczenie chorych na depresję lekooporną",
+   "title": "LECZENIE CHORYCH NA DEPRESJĘ LEKOOPORNĄ (ICD-10: F33.1, F33.2)",
+   "kod": "03.0000.447.02",
+   "icd": "F33.1, F33.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.148",
+   "name": "Leczenie chorych na raka endometrium",
+   "title": "LECZENIE CHORYCH NA RAKA ENDOMETRIUM (ICD-10: C54)",
+   "kod": "03.0000.448.02",
+   "icd": "C54",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.149",
+   "name": "Leczenie pacjentów z chorobą przeszczep przeciwko gospodarzowi",
+   "title": "LECZENIE PACJENTÓW Z CHOROBĄ PRZESZCZEP PRZECIWKO GOSPODARZOWI (ICD-10: T86.0)",
+   "kod": "03.0000.449.02",
+   "icd": "T86.0",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.150",
+   "name": "Leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE)",
+   "title": "LECZENIE CHORYCH Z TOCZNIEM RUMIENIOWATYM UKŁADOWYM (TRU, SLE) (ICD-10: M32)",
+   "kod": "03.0000.450.02",
+   "icd": "M32",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.151",
+   "name": "Leczenie chorych na hipofosfatemię sprzężoną z chromosomem X (XLH)",
+   "title": "LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH) (ICD-10: E.83.3)",
+   "kod": "03.0000.451.02",
+   "icd": "E.83.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.152.FM",
+   "name": "Leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC)",
+   "title": "LECZENIE PACJENTÓW Z POSTĘPUJĄCĄ RODZINNĄ CHOLESTAZĄ WEWNĄTRZWĄTROBOWĄ (PFIC) (ICD-10: K76.8)",
+   "kod": "03.0000.452.02",
+   "icd": "K76.8",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.153",
+   "name": "Leczenie pacjentów z napadami padaczkowymi w przebiegu zespołu stwardnienia guzowatego",
+   "title": "LECZENIE PACJENTÓW Z NAPADAMI PADACZKOWYMI W PRZEBIEGU ZESPOŁU STWARDNIENIA GUZOWATEGO (ICD-10: G40)",
+   "kod": "03.0000.453.02",
+   "icd": "G40",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.154.FM",
+   "name": "Leczenie pacjentów z zespołem Lennoxa-Gastauta lub z zespołem Dravet",
+   "title": "LECZENIE PACJENTÓW Z ZESPOŁEM LENNOXA-GASTAUTA LUB Z ZESPOŁEM DRAVET (ICD-10: G40.4)",
+   "kod": "03.0000.454.02",
+   "icd": "G40.4",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.155",
+   "name": "Leczenie chorych z nerwiakowłókniakami splotowatymi w przebiegu neurofibromatozy typu 1 (NF1)",
+   "title": "LECZENIE CHORYCH Z NERWIAKOWŁÓKNIAKAMI SPLOTOWATYMI W PRZEBIEGU NEUROFIBROMATOZY TYPU 1 (NF1) (ICD-10: Q85.0)",
+   "kod": "03.0000.455.02",
+   "icd": "Q85.0",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.156",
+   "name": "Leczenie chorych z zapaleniem nosa i zatok przynosowych z polipami nosa",
+   "title": "LECZENIE CHORYCH Z ZAPALENIEM NOSA I ZATOK PRZYNOSOWYCH Z POLIPAMI NOSA (ICD-10: J32, J33)",
+   "kod": "03.0000.456.02",
+   "icd": "J32, J33",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.157",
+   "name": "Leczenie chorych z uogólnioną postacią miastenii",
+   "title": "LECZENIE CHORYCH Z UOGÓLNIONĄ POSTACIĄ MIASTENII (G.70.0)",
+   "kod": "03.0000.457.02",
+   "icd": "G70.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.158.FM",
+   "name": "Leczenie chorych z niedoborem kwaśnej sfingomielinazy (ASMD) typu A/B i B",
+   "title": "LECZENIE CHORYCH Z NIEDOBOREM KWAŚNEJ SFINGOMIELINAZY (ASMD) TYPU A/B i B (ICD-10: E75.241, E75.244)",
+   "kod": "03.0000.458.02",
+   "icd": "E75.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.159",
+   "name": "Leczenie chorych na raka szyjki macicy",
+   "title": "LECZENIE CHORYCH NA RAKA SZYJKI MACICY (ICD-10: C53)",
+   "kod": "03.0000.459.02",
+   "icd": "C53",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.160",
+   "name": "Leczenie pacjentek z ciężką postacią osteoporozy pomenopauzalnej",
+   "title": "LECZENIE PACJENTEK Z CIĘŻKĄ POSTACIĄ OSTEOPOROZY POMENOPAUZALNEJ (ICD-10: M80.0)",
+   "kod": "03.0000.460.02",
+   "icd": "M80.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.161",
+   "name": "Leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS)",
+   "title": "LECZENIE CHORYCH Z ROPNYM ZAPALENIEM APOKRYNOWYCH GRUCZOŁÓW POTOWYCH (HS) (ICD-10: L 73.2)",
+   "kod": "03.0000.461.02",
+   "icd": "L73.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.162",
+   "name": "Leczenie pacjentów z kardiomiopatią",
+   "title": "LECZENIE PACJENTÓW Z KARDIOMIOPATIĄ (ICD-10: E85, I42.1)",
+   "kod": "03.0000.462.02",
+   "icd": "E85, I42.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.163.FM",
+   "name": "Leczenie chorych na czerniaka błony naczyniowej oka",
+   "title": "LECZENIE CHORYCH NA CZERNIAKA BŁONY NACZYNIOWEJ OKA (ICD-10: C69, C69.3, C69.4)",
+   "kod": "03.0000.463.02",
+   "icd": "C69, C69.3, C69.4",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.164",
+   "name": "Leczenie pacjentów z zakrzepową plamicą małopłytkową",
+   "title": "LECZENIE PACJENTÓW Z ZAKRZEPOWĄ PLAMICĄ MAŁOPŁYTKOWĄ (ICD-10: M31.1)",
+   "kod": "03.0000.464.02",
+   "icd": "M31.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.165",
+   "name": "Leczenie chorych z objawami kostnymi w przebiegu hipofosfatazji (HPP)",
+   "title": "LECZENIE CHORYCH Z OBJAWAMI KOSTNYMI W PRZEBIEGU HIPOFOSFATAZJI (HPP) (ICD-10 E83.3)",
+   "kod": "03.0000.465.02",
+   "icd": "E83.3",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.166",
+   "name": "Leczenie pacjentów z achondroplazją",
+   "title": "LECZENIE PACJENTÓW Z ACHONDROPLAZJĄ (ICD-10: Q77.4)",
+   "kod": "03.0000.466.02",
+   "icd": "Q77.4",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.167",
+   "name": "Leczenie chorych na wrodzoną ślepotę Lebera (LCA) z bialleliczną mutacją genu RPE65",
+   "title": "LECZENIE CHORYCH NA WRODZONĄ ŚLEPOTĘ LEBERA (LCA) Z BIALLELICZNĄ MUTACJĄ GENU RPE65 (ICD-10: H35.5)",
+   "kod": "03.0000.467.02",
+   "icd": "H35.5",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.168",
+   "name": "Leczenie pacjentów z niereagującym lub opornym na leczenie zakażeniem wirusem cytomegalii (CMV)",
+   "title": "LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV) (ICD-10: B25.0, B25.1, B25.2, B25.8, B25.9)",
+   "kod": "03.0000.468.02",
+   "icd": "B25.0, B25.1, B25.2, B25.8, B25.9",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.169",
+   "name": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "title": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES) (ICD-10: D72.11)",
+   "kod": "03.0000.469.02",
+   "icd": "D72.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.170",
+   "name": "Leczenie dorosłych pacjentów z polineuropatią w I lub II stadium zaawansowania w przebiegu dziedzicznej amyloidozy transtyretynowej",
+   "title": "LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA \nW PRZEBIEGU DZIEDZICZNEJ AMYLOIDOZY TRANSTYRETYNOWEJ (ICD-10: E85.1)",
+   "kod": "03.0000.470.02",
+   "icd": "E85.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.171",
+   "name": "Leczenie pacjentów z pierwotną nefropatią IgA",
+   "title": "LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IgA (ICD-10: N02.8)",
+   "kod": "03.0000.471.02",
+   "icd": "N02.8",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.172",
+   "name": "Leczenie chorych z zaawansowanym nowotworem podścieliskowym przewodu pokarmowego (GIST)",
+   "title": "LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST) (ICD-10: C15, C16, C17, C18, C20, C48)",
+   "kod": "03.0000.472.02",
+   "icd": "C15, C16, C17, C18, C20, C48",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.173",
+   "name": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "title": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO (ICD-10: L63)",
+   "kod": "03.0000.473.02",
+   "icd": "L63",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.174",
+   "name": "Leczenie chorych na ataksję Friedreicha",
+   "title": "LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA (ICD-10: G11.1)",
+   "kod": "03.0000.474.02",
+   "icd": "G11.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.175",
+   "name": "Leczenie chorych z zespołem Alagille’a",
+   "title": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLE’A (ICD-10 Q44.7)",
+   "kod": "03.0000.475.02",
+   "icd": "Q44.7",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.176",
+   "name": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "title": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE (ICD-10: G12.2)",
+   "kod": "03.0000.476.02",
+   "icd": "G12.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.177",
+   "name": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "title": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA (ICD-10: C71)",
+   "kod": "03.0000.477.02",
+   "icd": "C71",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.178",
+   "name": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "title": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO (ICD-10: N30.1)",
+   "kod": "03.0000.478.02",
+   "icd": "N30.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.179",
+   "name": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
+   "title": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA (ICD-10: H19.2)",
+   "kod": "03.0000.479.02",
+   "icd": "H19.2",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.180",
+   "name": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
+   "title": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNE’A (DMD) (ICD-10: G71.0)",
+   "kod": "03.0000.480.02",
+   "icd": "G71.0",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.181",
+   "name": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
+   "title": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI (ICD-10: T45.1)",
+   "kod": "03.0000.481.02",
+   "icd": "T45.1",
+   "cat": "nieonkologiczne"
+  },
+  {
+   "code": "B.182",
+   "name": "Leczenie pacjentów z chorobą von Hippel-Lindau",
+   "title": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU (ICD-10: Q85.8)",
+   "kod": "03.0000.482.02",
+   "icd": "Q85.8",
+   "cat": "onkologiczne"
+  },
+  {
+   "code": "B.183",
+   "name": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
+   "title": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC) (ICD-10: K74.3)",
+   "kod": "03.0000.483.02",
+   "icd": "K74.3",
+   "cat": "nieonkologiczne"
+  }
+ ]
+}

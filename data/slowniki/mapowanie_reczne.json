@@ -1,0 +1,4 @@
+{
+ "_opis": "Ręczne przypisania nazw z postępowań NFZ do numerów programów (gdy kod zakresu i dopasowanie nazwy zawiodą). Klucz: nazwa programu z postępowania (wielkie litery bez znaczenia), wartość: numer B.xx.",
+ "przypisania": {}
+}
