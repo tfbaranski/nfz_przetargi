@@ -1,11 +1,12 @@
 name: email
-# Raport e-mail: po każdym przebiegu scrapera (tylko gdy są nowe zmiany)
-# oraz podsumowanie tygodnia w poniedziałek ok. 7:00 czasu polskiego.
+# Raport e-mail: raz dziennie, po porannym przebiegu scrape-cloud (ok. 6:30), zbiorczo ze zmianami
+# od ostatniej wysyłki, także z przebiegów scrape-pl (tylko gdy są zmiany). Aby mailować po każdym
+# przebiegu, dopisz scrape-pl do listy workflows poniżej. Oprócz tego podsumowanie tygodnia w poniedziałek ok. 7:00 czasu polskiego.
 # Ustawienia SMTP w sekretach repozytorium: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO.
 # Dopóki SMTP_HOST jest pusty, workflow tylko zapisuje podgląd raportu jako artefakt.
 on:
   workflow_run:
-    workflows: [scrape-cloud, scrape-pl]
+    workflows: [scrape-cloud]
     types: [completed]
   schedule:
     - cron: "0 6 * * 1"
