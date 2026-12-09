@@ -1,0 +1,27 @@
+name: probe-portals-pl
+# Test portali dostępnych tylko z polskiego IP (Bydgoszcz, Lublin, Białystok, Poznań)
+# na self-hosted runnerze z etykietą "pl".
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: [self-hosted, pl]
+    timeout-minutes: 30
+    env:
+      OW_FILTER: "02,03,10,15"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests playwright && python -m playwright install chromium
+      - run: python probe/probe.py
+      - name: Zapis wyników na gałąź probe-pl-results
+        if: always()
+        shell: bash
+        run: |
+          cd out && git init -q -b probe-pl-results
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -qm "Wyniki PL ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" probe-pl-results

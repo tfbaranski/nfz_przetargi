@@ -5,7 +5,10 @@ from playwright.sync_api import sync_playwright
 
 OUT = pathlib.Path("out"); OUT.mkdir(exist_ok=True)
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+import os
 portals = json.load(open(pathlib.Path(__file__).with_name("portals.json"), encoding="utf-8"))
+if os.environ.get("OW_FILTER"):
+    portals = [p for p in portals if p["ow"] in os.environ["OW_FILTER"].split(",")]
 
 def classify(html: str) -> str:
     if "_Incapsula_Resource" in html or "Incapsula incident" in html: return "incapsula"
