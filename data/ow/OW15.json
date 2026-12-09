@@ -162,7 +162,9 @@
    "program": "LECZENIE UZUPEŁNIAJĄCE L-KARNITYNĄ W WYBRANYCH CHOROBACH METABOLICZNYCH",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -208,7 +210,9 @@
    "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SZPITAL KLINICZNY IM. KAROLA JONSCHERA UNIWERSYTETU MEDYCZNEGO IM. KAROLA MARCINKOWSKIEGO W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -254,7 +258,11 @@
    "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W POZNANIU IM. PROF. LUDWIKA BIERKOWSKIEGO",
+    "SZPITAL WOJEWÓDZKI W POZNANIU",
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -300,7 +308,10 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ORTOPEDYCZNO-REHABILITACYJNY SZPITAL KLINICZNY IM. WIKTORA DEGI UNIWERSYTETU MEDYCZNEGO IM. KAROLA MARCINKOWSKIEGO W POZNANIU",
+    "WOJEWÓDZKI SPECJALISTYCZNY ZESPÓŁ ZAKŁADÓW OPIEKI ZDROWOTNEJ CHORÓB PŁUC I GRUŹLICY W WOLICY"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -394,7 +405,10 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SPEKTRUM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "ZESPÓŁ ZAKŁADÓW OPIEKI ZDROWOTNEJ OSTRÓW WIELKOPOLSKI"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -440,7 +454,9 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "LESZCZYŃSKIE CENTRUM MEDYCZNE \"VENTRICULUS\" SPÓŁKA Z O.O."
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -486,7 +502,9 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "LASER-LENS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -532,7 +550,14 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "JALMED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "MED - POLONIA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "REOPTIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ IMIENIA DOKTORA KAZIMIERZA HOŁOGI",
+    "SZPITAL W PUSZCZYKOWIE IM. PROF. S.T. DĄBROWSKIEGO SPÓŁKA AKCYJNA",
+    "TERMEDIA SP. Z O.O."
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -578,7 +603,10 @@
    "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "PLESZEWSKIE CENTRUM MEDYCZNE W PLESZEWIE SP. Z O.O.",
+    "WOJEWÓDZKI SZPITAL ZESPOLONY IM. LUDWIKA PERZYNY W KALISZU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -662,7 +690,9 @@
    "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL ZESPOLONY IM. DR ROMANA OSTRZYCKIEGO W KONINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -708,7 +738,11 @@
    "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "CENTRUM MEDYCZNE HCP SP.Z O.O.",
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU",
+    "WIELKOPOLSKIE CENTRUM ONKOLOGII IM.MARII SKŁODOWSKIEJ-CURIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -754,7 +788,10 @@
    "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ARS MEDICAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "SZPITAL SPECJALISTYCZNY W PILE IM. STANISŁAWA STASZICA"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -800,7 +837,9 @@
    "program": "LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTYKÓW",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -846,7 +885,11 @@
    "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY W PILE IM. STANISŁAWA STASZICA",
+    "SZPITAL WOJEWÓDZKI W POZNANIU",
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -892,7 +935,9 @@
    "program": "LECZENIE CHORYCH NA GRUŹLICĘ LEKOOPORNĄ (MDR/XDR)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "WIELKOPOLSKIE CENTRUM PULMONOLOGII I TORAKOCHIRURGII IM. EUGENII I JANUSZA ZEYLANDÓW"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -938,7 +983,13 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W KOŚCIANIE",
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU",
+    "WIELKOPOLSKI OŚRODEK REUMATOLOGICZNY IM. DR. WIESŁAWA ROMANOWSKIEGO W ŚREMIE",
+    "WIELKOPOLSKIE CENTRUM PULMONOLOGII I TORAKOCHIRURGII IM. EUGENII I JANUSZA ZEYLANDÓW",
+    "WIELOSPECJALISTYCZNY SZPITAL MIEJSKI IM.JÓZEFA STRUSIA Z ZAKŁADEM OPIEKUŃCZO-LECZNICZYM. SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Z SIEDZIBĄ W POZNANIU PRZY UL. SZWAJCARSKIEJ 3"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -984,7 +1035,15 @@
    "program": "PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ IMIENIA DOKTORA KAZIMIERZA HOŁOGI",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W POZNANIU IM. PROF. LUDWIKA BIERKOWSKIEGO",
+    "SZPITAL SPECJALISTYCZNY W PILE IM. STANISŁAWA STASZICA",
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU",
+    "WIELOSPECJALISTYCZNY SZPITAL MIEJSKI IM.JÓZEFA STRUSIA Z ZAKŁADEM OPIEKUŃCZO-LECZNICZYM. SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Z SIEDZIBĄ W POZNANIU PRZY UL. SZWAJCARSKIEJ 3",
+    "WOJEWÓDZKI SZPITAL WIELOSPECJALISTYCZNY IM. DR. JANA JONSTONA W LESZNIE",
+    "ZESPÓŁ ZAKŁADÓW OPIEKI ZDROWOTNEJ OSTRÓW WIELKOPOLSKI"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1030,7 +1089,9 @@
    "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1076,7 +1137,10 @@
    "program": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ARS MEDICAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1122,7 +1186,9 @@
    "program": "LECZENIE DOROSŁYCH CHORYCH NA CIĘŻKĄ ANEMIĘ APLASTYCZNĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ARS MEDICAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1168,7 +1234,10 @@
    "program": "LECZENIE PACJENTÓW Z AUTOSOMALNIE DOMINUJĄCĄ POSTACIĄ ZWYRODNIENIA WIELOTORBIELOWATEGO NEREK",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "FRESENIUS NEPHROCARE POLSKA SP. Z O.O.",
+    "SZPITAL WOJEWÓDZKI W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1214,7 +1283,9 @@
    "program": "LECZENIE CHORYCH NA ZAAWANSOWANE POSTACIE MASTOCYTOZY UKŁADOWEJ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ARS MEDICAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1260,7 +1331,11 @@
    "program": "LECZENIE CHORYCH NA OSTRĄ BIAŁACZKĘ SZPIKOWĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ARS MEDICAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "PLESZEWSKIE CENTRUM MEDYCZNE W PLESZEWIE SP. Z O.O.",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W POZNANIU IM. PROF. LUDWIKA BIERKOWSKIEGO"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1306,7 +1381,11 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI NEREK",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "FRESENIUS NEPHROCARE POLSKA SP. Z O.O.",
+    "SZPITAL SPECJALISTYCZNY W PILE IM. STANISŁAWA STASZICA",
+    "SZPITAL WOJEWÓDZKI W POZNANIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {

@@ -404,7 +404,9 @@
    "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -450,7 +452,11 @@
    "program": "LECZENIE PACJENTÓW ZE SPASTYCZNOŚCIĄ KOŃCZYN Z UŻYCIEM TOKSYNY BOTULINOWEJ TYPU A",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ALLMEDICA LUBLIN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PAWŁA II W ZAMOŚCIU",
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -496,7 +502,11 @@
    "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "DIAVERUM POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -542,7 +552,11 @@
    "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "DIAVERUM POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -588,7 +602,10 @@
    "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -634,7 +651,10 @@
    "program": "PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ALLMEDICA LUBLIN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -680,7 +700,16 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "BALMED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "CENTRUM MEDYCZNE \"SANITAS\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "CENTRUM OKULISTYCZNE EYEMED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "GABINETY OKULISTYCZNE SP. Z O.O.",
+    "NOWOCZESNE CENTRUM MEDYCZNE OKOKLINIK SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA JAWNA",
+    "OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI",
+    "OPHTHAL SP. ZO.O.",
+    "OŚRODEK CHIRURGII OKA PROF. ZAGÓRSKIEGO W NAŁĘCZOWIE SPÓŁKA Z O.O."
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -726,7 +755,11 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "BOGUSŁAW WOJDA - NIEPUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ PORADNIE SPECJALISTYCZNE",
+    "CENTRUM OKULISTYKI OKO-MED. SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "OKULISTYKA S.C MIROSŁAWA DUDZIK-SZALEWSKA, PIOTR SZALEWSKI"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -772,7 +805,9 @@
    "program": "LECZENIE NIEDOKRWISTOŚCI U CHORYCH Z PRZEWLEKŁĄ NIEWYDOLNOŚCIĄ NEREK",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -818,7 +853,11 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W PUŁAWACH",
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -899,7 +938,9 @@
    "program": "LECZENIE CHORYCH NA MUKOWISCYDOZĘ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -945,7 +986,10 @@
    "program": "LECZENIE CHORYCH NA RAKA GRUCZOŁU KROKOWEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -991,7 +1035,10 @@
    "program": "LECZENIE PACJENTÓW Z WRZODZIEJĄCYM ZAPALENIEM JELITA GRUBEGO (WZJG)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W BIAŁEJ PODLASKIEJ",
+    "1 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1037,7 +1084,10 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBĄ LEŚNIOWSKIEGO-CROHNA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W BIAŁEJ PODLASKIEJ",
+    "1 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1083,7 +1133,10 @@
    "program": "LECZENIE PACJENTÓW Z CHOROBĄ POMPEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE",
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1129,7 +1182,10 @@
    "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI",
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1175,7 +1231,9 @@
    "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1259,7 +1317,10 @@
    "program": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI",
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1305,7 +1366,9 @@
    "program": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1389,7 +1452,9 @@
    "program": "LECZENIE DOROSŁYCH CHORYCH NA CIĘŻKĄ ANEMIĘ APLASTYCZNĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1435,7 +1500,9 @@
    "program": "LECZENIE CHORYCH NA ZAAWANSOWANE POSTACIE MASTOCYTOZY UKŁADOWEJ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1481,7 +1548,9 @@
    "program": "LECZENIE CHORYCH NA OSTRĄ BIAŁACZKĘ SZPIKOWĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1527,7 +1596,9 @@
    "program": "LECZENIE CHORYCH NA PRZEWLEKŁĄ BIAŁACZKĘ LIMFOCYTOWĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1573,7 +1644,10 @@
    "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY IM. STEFANA KARDYNAŁA WYSZYŃSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1695,7 +1769,10 @@
    "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "CENTRUM ONKOLOGII ZIEMI LUBELSKIEJ IM. ŚW. JANA Z DUKLI",
+    "UNIWERSYTECKI SZPITAL DZIECIĘCY W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1741,7 +1818,9 @@
    "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 4 W LUBLINIE"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -1787,7 +1866,9 @@
    "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PAWŁA II W ZAMOŚCIU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {

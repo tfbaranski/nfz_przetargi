@@ -24,7 +24,9 @@
    "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -70,7 +72,9 @@
    "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -116,7 +120,9 @@
    "program": "LECZENIE UZUPEŁNIAJĄCE L-KARNITYNĄ W WYBRANYCH CHOROBACH METABOLICZNYCH",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -162,7 +168,10 @@
    "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI NR 1 IM. DR. ANTONIEGO JURASZA W BYDGOSZCZY",
+    "WOJEWÓDZKI SZPITAL DZIECIĘCY IM. J. BRUDZIŃSKIEGO W BYDGOSZCZY"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -208,7 +217,11 @@
    "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY WIELOSPECJALISTYCZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W BYDGOSZCZY",
+    "WOJEWÓDZKI SZPITAL ZESPOLONY IM. L. RYDYGIERA W TORUNIU",
+    "10 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {

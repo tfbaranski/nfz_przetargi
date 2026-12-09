@@ -62,7 +62,9 @@
    "program": "LECZENIE CHORYCH Z OBJAWAMI KOSTNYMI W PRZEBIEGU HIPOFOSFATAZJI (HPP)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -108,7 +110,9 @@
    "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -154,7 +158,9 @@
    "program": "LECZENIE UZUPEŁNIAJĄCE L-KARNITYNĄ W WYBRANYCH CHOROBACH METABOLICZNYCH",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI DZIECIĘCY SZPITAL KLINICZNY IM. L. ZAMENHOFA W BIAŁYMSTOKU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
@@ -314,7 +320,9 @@
    "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W BIAŁYMSTOKU"
+   ],
    "wynik_pobrany": true,
    "dokumenty": [
     {
