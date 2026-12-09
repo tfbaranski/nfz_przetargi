@@ -2,6 +2,7 @@
 
 Tryby:
   python scripts/email_report.py zmiany     – zmiany od ostatniej wysyłki; gdy ich brak, nic nie wysyła
+  (harmonogram w .github/workflows/email.yml: codziennie 7:30 UTC, w poniedziałek tryb tydzien)
   python scripts/email_report.py tydzien    – podsumowanie ostatnich 7 dni (wysyłane zawsze)
 Opcje:
   --podglad [KATALOG]  – nie wysyła, zapisuje raport.html i kafelki.png (domyślnie _email)
@@ -244,9 +245,9 @@ def main():
         msg.get_payload()[1].add_related(png.read_bytes(), "image", "png", cid="<kafelki>", filename="kafelki.png")
     send(msg)
     print(f"Wysłano do {len(to)} adresów: {msg['Subject']}")
-    if mode == "zmiany":
-        STATE.parent.mkdir(parents=True, exist_ok=True)
-        STATE.write_text(json.dumps({"ostatnia_wysylka": now.isoformat(timespec="seconds")}, ensure_ascii=False), encoding="utf-8")
+    # stan zapisujemy też po podsumowaniu tygodnia, żeby wtorkowy mail nie powtarzał zmian
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps({"ostatnia_wysylka": now.isoformat(timespec="seconds")}, ensure_ascii=False), encoding="utf-8")
 
 
 if __name__ == "__main__":

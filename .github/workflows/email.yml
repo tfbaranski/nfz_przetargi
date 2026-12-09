@@ -1,15 +1,12 @@
 name: email
-# Raport e-mail: raz dziennie, po porannym przebiegu scrape-cloud (ok. 6:30), zbiorczo ze zmianami
-# od ostatniej wysyłki, także z przebiegów scrape-pl (tylko gdy są zmiany). Aby mailować po każdym
-# przebiegu, dopisz scrape-pl do listy workflows poniżej. Oprócz tego podsumowanie tygodnia w poniedziałek ok. 7:00 czasu polskiego.
+# Raport e-mail raz dziennie o 7:30 UTC (8:30 czasu polskiego zimą, 9:30 latem): po porannym scrape-cloud (5:30 UTC),
+# po przebiegach scrape-pl (co 3 h) i po przebudowie serwisu programylekowe.info.pl (7:00 UTC).
+# Wtorek–niedziela: zmiany od ostatniej wysyłki (tylko gdy są). Poniedziałek: podsumowanie tygodnia (zawsze).
 # Ustawienia SMTP w sekretach repozytorium: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO.
 # Dopóki SMTP_HOST jest pusty, workflow tylko zapisuje podgląd raportu jako artefakt.
 on:
-  workflow_run:
-    workflows: [scrape-cloud]
-    types: [completed]
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "30 7 * * *"
   workflow_dispatch:
     inputs:
       tryb:
@@ -40,7 +37,9 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
           TRYB="${{ github.event.inputs.tryb }}"
-          if [ "${{ github.event_name }}" = "schedule" ]; then TRYB=tydzien; fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$(date -u +%u)" = "1" ]; then TRYB=tydzien; else TRYB=zmiany; fi
+          fi
           python scripts/email_report.py "${TRYB:-zmiany}"
       - name: Podgląd raportu
         if: always()
