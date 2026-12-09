@@ -78,6 +78,36 @@ ENTITY_RE = re.compile(
     re.I)
 
 
+def winners_from_pdf(data: bytes) -> list:
+    """Kolumna „Nazwa oferenta” z tabeli w PDF rozstrzygnięcia (Kamsoft)."""
+    import pdfplumber
+    out = []
+    with pdfplumber.open(io.BytesIO(data)) as pdf:
+        for pg in pdf.pages:
+            for tb in pg.extract_tables() or []:
+                hdr_i, col = None, None
+                for i, row in enumerate(tb[:4]):
+                    for j, c in enumerate(row or []):
+                        if c and re.search(r"Nazwa\s+(oferenta|świadczeniodawcy)", c, re.I):
+                            hdr_i, col = i, j
+                if col is None:
+                    continue
+                for row in tb[hdr_i + 1:]:
+                    v = norm((row[col] if col < len(row) else "") or "")
+                    if v and v not in out and not re.match(r"^\d+$", v):
+                        out.append(v)
+    return out
+
+
+def result_block(text: str) -> str:
+    """Fragment tekstu z listą wybranych oferentów (między „wybrano” a „KOMISJA”/„Pouczenie”)."""
+    m = re.search(r"(wybran\w*.{0,60}?oferent\w*:?)(.*?)(KOMISJA|Pouczenie|Data umieszczenia|$)", text or "", re.S | re.I)
+    if not m:
+        m = re.search(r"(uniewa[żz]ni\w*.*?)(Pouczenie|KOMISJA|$)", text or "", re.S | re.I)
+        return norm(m.group(1))[:1500] if m else ""
+    return norm(m.group(2))[:3000]
+
+
 def find_winners(text: str) -> list:
     """Heurystyka: wiersze z nazwami podmiotów leczniczych w dokumencie rozstrzygnięcia."""
     if not text:

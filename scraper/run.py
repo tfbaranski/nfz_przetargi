@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 from playwright.sync_api import sync_playwright
 
 from config import PORTALS, YEARS, UA
-from common import DATA, load_json, save_json, save_doc, find_winners, b64, norm
+from common import DATA, ROOT, load_json, save_json, save_doc, find_winners, winners_from_pdf, result_block, b64, norm
 import kamsoft, appubpst
 
 TZ = ZoneInfo("Europe/Warsaw")
@@ -84,13 +84,20 @@ def process_portal(pw_browser, portal, now):
             rec["dokumenty"] = docs
             res_docs = [d for d in docs if re.search(r"rozstrzyg|wynik|zako[ńn]cz", d["nazwa"], re.I)]
             if res_docs:
-                from common import ROOT
                 txt = ""
                 for d in res_docs:
                     p = (ROOT / "docs" / d["plik"]).with_suffix(".txt")
                     if p.exists():
                         txt += p.read_text(encoding="utf-8") + "\n"
-                rec["wynik"] = find_winners(txt)
+                win = []
+                for d in res_docs:
+                    if d["typ"] == "pdf":
+                        try:
+                            win += [w for w in winners_from_pdf((ROOT / "docs" / d["plik"]).read_bytes()) if w not in win]
+                        except Exception as e:
+                            log(f"    tabela PDF: {e!r}")
+                rec["wynik"] = win or find_winners(result_block(txt))
+                rec["wynik_tekst"] = result_block(txt)
                 rec["wynik_pobrany"] = True
             old_docs = {d["nazwa"] for d in (old or {}).get("dokumenty", [])}
             for d in docs:

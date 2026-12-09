@@ -91,7 +91,12 @@ def scrape(page, portal, years, known, log):
             nxt = pageno + 1
             if nxt not in targets:
                 break
+            first = page.locator("a[id*=lbNumer]").first.inner_text()
             page.evaluate(f"__doPostBack('{targets[nxt]}','Page${nxt}')")
+            # siatka jest w UpdatePanel (AJAX) – czekamy, aż zmieni się pierwszy wiersz
+            page.wait_for_function(
+                "f => { const a = document.querySelector('a[id*=lbNumer]'); return a && a.textContent.trim() !== f; }",
+                arg=first.strip(), timeout=60000)
             _wait(page)
             html = page.content()
             rows, _ = _parse_rows(html)
@@ -99,7 +104,10 @@ def scrape(page, portal, years, known, log):
                 break
             all_rows += rows
             pageno = nxt
-        all_rows = [r for r in all_rows if LEK_RE.search(r["numer"] + " " + r["opis"] + " " + r["przedmiot"])]
+        uniq = {}
+        for r in all_rows:
+            uniq.setdefault(r["numer"], r)
+        all_rows = [r for r in uniq.values() if LEK_RE.search(r["numer"] + " " + r["opis"] + " " + r["przedmiot"])]
         log(f"  {year}: {len(all_rows)} postępowań (portal podaje {total}), stron {pageno}")
         # szczegóły (dokumenty) – tylko dla nowych lub zmienionych postępowań
         for r in all_rows:

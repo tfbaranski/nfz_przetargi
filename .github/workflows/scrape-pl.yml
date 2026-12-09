@@ -29,5 +29,4 @@ jobs:
         run: python scraper/run.py --runner pl
       - name: Zapis danych do repozytorium
         if: always()
-        shell: bash
-        run: bash scripts/commit_data.sh "Dane OW (pl) $(date -u +%F_%H%M)"
+        run: python scripts/commit_data.py "Dane OW (pl)"

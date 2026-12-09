@@ -27,4 +27,4 @@ jobs:
           if [ -n "${{ github.event.inputs.ow }}" ]; then python scraper/run.py --ow "${{ github.event.inputs.ow }}"; else python scraper/run.py --runner cloud; fi
       - name: Zapis danych do repozytorium
         if: always()
-        run: bash scripts/commit_data.sh "Dane OW (cloud) $(date -u +%F_%H%M)"
+        run: python scripts/commit_data.py "Dane OW (cloud)"
