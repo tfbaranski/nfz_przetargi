@@ -1,0 +1,1103 @@
+{
+ "ow": "14",
+ "woj": "warmińsko-mazurskie",
+ "system": "ap-pubpst",
+ "url": "https://sds.nfz-olsztyn.pl/ap-pubpst/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 27,
+ "records": [
+  {
+   "numer": "14-27-000008/SZP/03/5/03.0000.482.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-25",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2027-01-07 - 2030-06-30",
+   "rok": 2027,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-27-000008/SZP/03/5/03.0000.482.02/01 (2026-11-25)",
+     "plik": "pliki/OW14/14_27_000008_SZP_03_5_03_0000_482_02_01/Ogoszenie_postepowania_nr_14_27_000008_SZP_03_5_03_0000_482_.rtf",
+     "sha1": "ac3b21149f2367c55a4c48444c13373e3423a0a0",
+     "rozmiar": 60929,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-27-000008/SZP/03/5/03.0000.482.02/01 (2026-11-25)",
+     "plik": "pliki/OW14/14_27_000008_SZP_03_5_03_0000_482_02_01/Plik_zpo_do_postepowania_nr_14_27_000008_SZP_03_5_03_0000_48.zip",
+     "sha1": "5e449b3b1f88b3496b3c1df8f18dfaedfb0a7f69",
+     "rozmiar": 35677,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000254/SZP/03/5/03.0000.454.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-17",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-10-01 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z ZESPOŁEM LENNOXA-GASTAUTA LUB Z ZESPOŁEM DRAVET",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000254/SZP/03/5/03.0000.454.02/01 (2026-08-17)",
+     "plik": "pliki/OW14/14_26_000254_SZP_03_5_03_0000_454_02_01/Ogoszenie_postepowania_nr_14_26_000254_SZP_03_5_03_0000_454_.rtf",
+     "sha1": "dc7c70b2743c5efc009158bd85d23421d9e53055",
+     "rozmiar": 61562,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000254/SZP/03/5/03.0000.454.02/01 (2026-08-17)",
+     "plik": "pliki/OW14/14_26_000254_SZP_03_5_03_0000_454_02_01/Plik_zpo_do_postepowania_nr_14_26_000254_SZP_03_5_03_0000_45.zip",
+     "sha1": "d05253c650d87c75ba3112cf88a052ad4c9971eb",
+     "rozmiar": 34296,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000254/SZP/03/5/03.0000.454.02/01 (2026-09-10)",
+     "plik": "pliki/OW14/14_26_000254_SZP_03_5_03_0000_454_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000254_SZP_03_5_03.rtf",
+     "sha1": "43c152c267cacf5cf463a2b7304f9fe93b39fd25",
+     "rozmiar": 51443,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+  },
+  {
+   "numer": "14-26-000253/SZP/03/5/03.0000.453.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-17",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-10-01 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z NAPADAMI PADACZKOWYMI W PRZEBIEGU ZESPOŁU STWARDNIENIA GUZOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000253/SZP/03/5/03.0000.453.02/01 (2026-08-17)",
+     "plik": "pliki/OW14/14_26_000253_SZP_03_5_03_0000_453_02_01/Ogoszenie_postepowania_nr_14_26_000253_SZP_03_5_03_0000_453_.rtf",
+     "sha1": "1df33248ecfa01dc0e5f270372cc63b994c1a876",
+     "rozmiar": 61595,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000253/SZP/03/5/03.0000.453.02/01 (2026-08-17)",
+     "plik": "pliki/OW14/14_26_000253_SZP_03_5_03_0000_453_02_01/Plik_zpo_do_postepowania_nr_14_26_000253_SZP_03_5_03_0000_45.zip",
+     "sha1": "54ade902e0b0b7cf580d00d470fea6bc6dc28e31",
+     "rozmiar": 34740,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000253/SZP/03/5/03.0000.453.02/01 (2026-09-10)",
+     "plik": "pliki/OW14/14_26_000253_SZP_03_5_03_0000_453_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000253_SZP_03_5_03.rtf",
+     "sha1": "975f0c86d6f129bad297c0365d8a2ea60860c93d",
+     "rozmiar": 51479,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+  },
+  {
+   "numer": "14-26-000248/SZP/03/5/03.0000.451.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-03",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-09-16 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000248/SZP/03/5/03.0000.451.02/01 (2026-08-03)",
+     "plik": "pliki/OW14/14_26_000248_SZP_03_5_03_0000_451_02_01/Ogoszenie_postepowania_nr_14_26_000248_SZP_03_5_03_0000_451_.rtf",
+     "sha1": "23796fd8295b271e4278438a01037869e818899a",
+     "rozmiar": 62219,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000248/SZP/03/5/03.0000.451.02/01 (2026-08-03)",
+     "plik": "pliki/OW14/14_26_000248_SZP_03_5_03_0000_451_02_01/Plik_zpo_do_postepowania_nr_14_26_000248_SZP_03_5_03_0000_45.zip",
+     "sha1": "528632f14d431811f41ac488dcc5eb5fab8cc513",
+     "rozmiar": 33646,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000248/SZP/03/5/03.0000.451.02/01 (2026-08-26)",
+     "plik": "pliki/OW14/14_26_000248_SZP_03_5_03_0000_451_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000248_SZP_03_5_03.rtf",
+     "sha1": "480b94d94d414da2f2effe2a570826d0d6dd0ca1",
+     "rozmiar": 51443,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY ENDOKRYNOLOGICZNY I CHORÓB METABOLICZNYCH 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11236| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA ENDOKRYNOLOGICZNA 10-561 OLSZTYN ul. ŻOŁNIERSKA 16B|20137|"
+  },
+  {
+   "numer": "14-26-000244/SZP/03/5/03.0000.469.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-06-02",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-07-15 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000244/SZP/03/5/03.0000.469.02/01 (2026-06-02)",
+     "plik": "pliki/OW14/14_26_000244_SZP_03_5_03_0000_469_02_01/Plik_zpo_do_postepowania_nr_14_26_000244_SZP_03_5_03_0000_46.zip",
+     "sha1": "515122fd39af004722dd69c187348dedf4eb9b97",
+     "rozmiar": 34537,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000244/SZP/03/5/03.0000.469.02/01 (2026-06-02)",
+     "plik": "pliki/OW14/14_26_000244_SZP_03_5_03_0000_469_02_01/Ogoszenie_postepowania_nr_14_26_000244_SZP_03_5_03_0000_469_.rtf",
+     "sha1": "63558655e06e6ac55eae42251a98bf282b608e3c",
+     "rozmiar": 62260,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000244/SZP/03/5/03.0000.469.02/01 (2026-06-30)",
+     "plik": "pliki/OW14/14_26_000244_SZP_03_5_03_0000_469_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000244_SZP_03_5_03.rtf",
+     "sha1": "fc81b350fca7768994d115599ec71a0fe70e4156",
+     "rozmiar": 50402,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE|10-357 OLSZTYN ul. JAGIELLOŃSKA 78|ODDZIAŁ ALERGOLOGICZNO-PULMONOLOGICZNY 10-357 OLSZTYN ul. JAGIELLOŃSKA 78|11983|"
+  },
+  {
+   "numer": "14-26-000081/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-13",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-04-01 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000081/SZP/03/5/03.0000.478.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000081_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_14_26_000081_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "a4704c2a8f76d2916051e8f1d1158e93056a07f9",
+     "rozmiar": 62303,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000081/SZP/03/5/03.0000.478.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000081_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_14_26_000081_SZP_03_5_03_0000_47.zip",
+     "sha1": "df23d6c3df0fc8124a818354cba2810048ed87d5",
+     "rozmiar": 34235,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000080/SZP/03/5/03.0000.477.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-02-13",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-04-01 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WOJEWÓDZKI SPECJALISTYCZNY SZPITAL DZIECIĘCY IM. PROF. DR STANISŁAWA POPOWSKIEGO W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000080/SZP/03/5/03.0000.477.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000080_SZP_03_5_03_0000_477_02_01/Ogoszenie_postepowania_nr_14_26_000080_SZP_03_5_03_0000_477_.rtf",
+     "sha1": "2519da67d8fae23b153a6a871523fe1c084ac542",
+     "rozmiar": 62264,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000080/SZP/03/5/03.0000.477.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000080_SZP_03_5_03_0000_477_02_01/Plik_zpo_do_postepowania_nr_14_26_000080_SZP_03_5_03_0000_47.zip",
+     "sha1": "d5f139fb97bb4f072c323bc84dd2cb561206dd15",
+     "rozmiar": 35176,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000080/SZP/03/5/03.0000.477.02/01 (2026-03-17)",
+     "plik": "pliki/OW14/14_26_000080_SZP_03_5_03_0000_477_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000080_SZP_03_5_03.rtf",
+     "sha1": "72dcf5224fb0267b8fc3a372a0c8a1cb6a6a1da7",
+     "rozmiar": 52039,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SPECJALISTYCZNY SZPITAL DZIECIĘCY IM. PROF. DR STANISŁAWA POPOWSKIEGO W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|ODDZIAŁ KLINICZNY ONKOLOGII I HEMATOLOGII DZIECIĘCEJ 10-561 OLSZTYN ul. ŻOŁNIERSKA 18 A|28921| 2|WOJEWÓDZKI SPECJALISTYCZNY SZPITAL DZIECIĘCY IM. PROF. DR STANISŁAWA POPOWSKIEGO W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|PORADNIA ONKOLOGII I HEMATOLOGII DZIECIĘCEJ 10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|41576|"
+  },
+  {
+   "numer": "14-26-000079/SZP/03/5/03.0000.475.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-13",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-04-01 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000079/SZP/03/5/03.0000.475.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000079_SZP_03_5_03_0000_475_02_01/Ogoszenie_postepowania_nr_14_26_000079_SZP_03_5_03_0000_475_.rtf",
+     "sha1": "496092aa249d8414f7cbb289ac4129d4c96f54cb",
+     "rozmiar": 62240,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000079/SZP/03/5/03.0000.475.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000079_SZP_03_5_03_0000_475_02_01/Plik_zpo_do_postepowania_nr_14_26_000079_SZP_03_5_03_0000_47.zip",
+     "sha1": "9cbf49a3fc15f5b994fdf6fa29861e0e970b603f",
+     "rozmiar": 33710,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000078/SZP/03/5/03.0000.375.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-02-13",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-04-01 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "MIEJSKI SZPITAL ZESPOLONY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000078/SZP/03/5/03.0000.375.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000078_SZP_03_5_03_0000_375_02_01/Ogoszenie_postepowania_nr_14_26_000078_SZP_03_5_03_0000_375_.rtf",
+     "sha1": "659a7b02163806ce2ed6d05a5dcfc53d061bf089",
+     "rozmiar": 62251,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000078/SZP/03/5/03.0000.375.02/01 (2026-02-13)",
+     "plik": "pliki/OW14/14_26_000078_SZP_03_5_03_0000_375_02_01/Plik_zpo_do_postepowania_nr_14_26_000078_SZP_03_5_03_0000_37.zip",
+     "sha1": "4bf26e35cc2d78b404d8f4671c6e61ebebc65a49",
+     "rozmiar": 34511,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000078/SZP/03/5/03.0000.375.02/01 (2026-03-17)",
+     "plik": "pliki/OW14/14_26_000078_SZP_03_5_03_0000_375_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000078_SZP_03_5_03.rtf",
+     "sha1": "50a78c1cc1d0eb26f77976086377015be56a3473",
+     "rozmiar": 50905,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|MIEJSKI SZPITAL ZESPOLONY W OLSZTYNIE|10-045 OLSZTYN ul. NIEPODLEGŁOŚCI 44|KLINIKA REUMATOLOGII 10-229 OLSZTYN ul. AL. WOJSKA POLSKIEGO 30|16784|"
+  },
+  {
+   "numer": "14-26-000059/SZP/03/5/03.0000.477.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000059/SZP/03/5/03.0000.477.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000059_SZP_03_5_03_0000_477_02_01/Plik_zpo_do_postepowania_nr_14_26_000059_SZP_03_5_03_0000_47.zip",
+     "sha1": "f5690c7d0bf05c462fa4333c942772165cafc2b4",
+     "rozmiar": 35178,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000059/SZP/03/5/03.0000.477.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000059_SZP_03_5_03_0000_477_02_01/Ogoszenie_postepowania_nr_14_26_000059_SZP_03_5_03_0000_477_.rtf",
+     "sha1": "bc084c640ad07329957d3ac1a7ce9f06f46c61cd",
+     "rozmiar": 62264,
+     "typ": "rtf"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000058/SZP/03/5/03.0000.476.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000058/SZP/03/5/03.0000.476.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000058_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_14_26_000058_SZP_03_5_03_0000_47.zip",
+     "sha1": "fd3b10cc869ee56600d66baed3eacd86086e265f",
+     "rozmiar": 34423,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000058/SZP/03/5/03.0000.476.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000058_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_14_26_000058_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "b6d7705c53a2f945bcdfc48e9aaadb294e51d719",
+     "rozmiar": 62262,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000058/SZP/03/5/03.0000.476.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000058_SZP_03_5_03_0000_476_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000058_SZP_03_5_03.rtf",
+     "sha1": "c811d55537213eaba091f2625bf1c2960f1dc026",
+     "rozmiar": 51923,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+  },
+  {
+   "numer": "14-26-000057/SZP/03/5/03.0000.475.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000057/SZP/03/5/03.0000.475.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000057_SZP_03_5_03_0000_475_02_01/Plik_zpo_do_postepowania_nr_14_26_000057_SZP_03_5_03_0000_47.zip",
+     "sha1": "8fd705088101ed5b311dd8e764fe24cc16077061",
+     "rozmiar": 33709,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000057/SZP/03/5/03.0000.475.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000057_SZP_03_5_03_0000_475_02_01/Ogoszenie_postepowania_nr_14_26_000057_SZP_03_5_03_0000_475_.rtf",
+     "sha1": "ca6b27d41b9d7e2d2c9b84b793735f5e53979d37",
+     "rozmiar": 62240,
+     "typ": "rtf"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000056/SZP/03/5/03.0000.474.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000056/SZP/03/5/03.0000.474.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000056_SZP_03_5_03_0000_474_02_01/Plik_zpo_do_postepowania_nr_14_26_000056_SZP_03_5_03_0000_47.zip",
+     "sha1": "fa5555107376add5dbaea24e2da46d2fe5e7c8e1",
+     "rozmiar": 34638,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000056/SZP/03/5/03.0000.474.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000056_SZP_03_5_03_0000_474_02_01/Ogoszenie_postepowania_nr_14_26_000056_SZP_03_5_03_0000_474_.rtf",
+     "sha1": "2c4ddececb71c30e87e663fbf7479ceb2759a622",
+     "rozmiar": 62230,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000056/SZP/03/5/03.0000.474.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000056_SZP_03_5_03_0000_474_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000056_SZP_03_5_03.rtf",
+     "sha1": "82f7a2e26ae32a7010c83bedb8ddd3c00065db81",
+     "rozmiar": 51905,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+  },
+  {
+   "numer": "14-26-000055/SZP/03/5/03.0000.473.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000055/SZP/03/5/03.0000.473.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000055_SZP_03_5_03_0000_473_02_01/Plik_zpo_do_postepowania_nr_14_26_000055_SZP_03_5_03_0000_47.zip",
+     "sha1": "8e69f75540229c4f31237248761c7d18e780c56d",
+     "rozmiar": 34634,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000055/SZP/03/5/03.0000.473.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000055_SZP_03_5_03_0000_473_02_01/Ogoszenie_postepowania_nr_14_26_000055_SZP_03_5_03_0000_473_.rtf",
+     "sha1": "3b7304841d6589f08d74eb20acba3b5840235e87",
+     "rozmiar": 62277,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000055/SZP/03/5/03.0000.473.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000055_SZP_03_5_03_0000_473_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000055_SZP_03_5_03.rtf",
+     "sha1": "c08f14fb0fa4b18c96635016eedd91548af6e166",
+     "rozmiar": 51906,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ DERMATOLOGICZNY 82-300 ELBLĄG ul. KRÓLEWIECKA 146|11742| 2|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PRZYSZPITALNA PORADNIA DERMATOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44689|"
+  },
+  {
+   "numer": "14-26-000054/SZP/03/5/03.0000.472.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE",
+    "WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000054/SZP/03/5/03.0000.472.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000054_SZP_03_5_03_0000_472_02_01/Plik_zpo_do_postepowania_nr_14_26_000054_SZP_03_5_03_0000_47.zip",
+     "sha1": "bcfa438b4df0a2f034ff4bcffeb2fa008567aad9",
+     "rozmiar": 35361,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000054/SZP/03/5/03.0000.472.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000054_SZP_03_5_03_0000_472_02_01/Ogoszenie_postepowania_nr_14_26_000054_SZP_03_5_03_0000_472_.rtf",
+     "sha1": "2dabfef6254d39789c568735868e051c07eeaa5c",
+     "rozmiar": 62340,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000054/SZP/03/5/03.0000.472.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000054_SZP_03_5_03_0000_472_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000054_SZP_03_5_03.rtf",
+     "sha1": "b0f8587784df8fb980e6768b6563bcb75c172aac",
+     "rozmiar": 54133,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA ONKOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10138| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|KLINIKA ONKOLOGII I IMMUNOONKOLOGII 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10977| 3|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ ONKOLOGICZNY Z PODODDZIAŁEM CHEMIOTERAPII 82-300 ELBLĄG ul. KRÓLEWIECKA 146|17326| 4|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PORADNIA ONKOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44104|"
+  },
+  {
+   "numer": "14-26-000053/SZP/03/5/03.0000.471.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000053/SZP/03/5/03.0000.471.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000053_SZP_03_5_03_0000_471_02_01/Plik_zpo_do_postepowania_nr_14_26_000053_SZP_03_5_03_0000_47.zip",
+     "sha1": "007355b7a180348f293784ce0511e27e51d35939",
+     "rozmiar": 34603,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000053/SZP/03/5/03.0000.471.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000053_SZP_03_5_03_0000_471_02_01/Ogoszenie_postepowania_nr_14_26_000053_SZP_03_5_03_0000_471_.rtf",
+     "sha1": "2c3d64ed4138e2f7e197a23aca6909daab03bf6f",
+     "rozmiar": 62256,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000053/SZP/03/5/03.0000.471.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000053_SZP_03_5_03_0000_471_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000053_SZP_03_5_03.rtf",
+     "sha1": "a1b8a6b98c9f75af93ba41d24478aa795296d6b4",
+     "rozmiar": 51889,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY NEFROLOGICZNY 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11233| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA NEFROLOGICZNA 10-561 OLSZTYN ul. ŻOŁNIERSKA 16B|49927|"
+  },
+  {
+   "numer": "14-26-000052/SZP/03/5/03.0000.470.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA W PRZEBIEGU DZIEDZICZNEJ AMYLOIDOZY TRANSTYRETYNOWEJ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000052/SZP/03/5/03.0000.470.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000052_SZP_03_5_03_0000_470_02_01/Plik_zpo_do_postepowania_nr_14_26_000052_SZP_03_5_03_0000_47.zip",
+     "sha1": "cd10aad635d38cd0c14dfc8105a80a800f39537d",
+     "rozmiar": 33742,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000052/SZP/03/5/03.0000.470.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000052_SZP_03_5_03_0000_470_02_01/Ogoszenie_postepowania_nr_14_26_000052_SZP_03_5_03_0000_470_.rtf",
+     "sha1": "5db7d9b4573be9b58516c185e077102b91f73ef3",
+     "rozmiar": 62428,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000052/SZP/03/5/03.0000.470.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000052_SZP_03_5_03_0000_470_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000052_SZP_03_5_03.rtf",
+     "sha1": "84b6c145fa9b10ae0ec9a44f78fee6313d8062c3",
+     "rozmiar": 52237,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA NEUROLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10107| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10975|"
+  },
+  {
+   "numer": "14-26-000051/SZP/03/5/03.0000.469.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000051/SZP/03/5/03.0000.469.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000051_SZP_03_5_03_0000_469_02_01/Plik_zpo_do_postepowania_nr_14_26_000051_SZP_03_5_03_0000_46.zip",
+     "sha1": "fff9910c027dc51ac7c8632151232334afec51a8",
+     "rozmiar": 34642,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000051/SZP/03/5/03.0000.469.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000051_SZP_03_5_03_0000_469_02_01/Ogoszenie_postepowania_nr_14_26_000051_SZP_03_5_03_0000_469_.rtf",
+     "sha1": "bdfb4cefe9aa325aff155d8953a1c7721a1ca7cc",
+     "rozmiar": 62270,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000051/SZP/03/5/03.0000.469.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000051_SZP_03_5_03_0000_469_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000051_SZP_03_5_03.rtf",
+     "sha1": "59cdfbdd0afaa2461f6ef997d336eb8c197759f1",
+     "rozmiar": 52123,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960|"
+  },
+  {
+   "numer": "14-26-000050/SZP/03/5/03.0000.468.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000050/SZP/03/5/03.0000.468.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000050_SZP_03_5_03_0000_468_02_01/Plik_zpo_do_postepowania_nr_14_26_000050_SZP_03_5_03_0000_46.zip",
+     "sha1": "ee5ab17b5c23f2248eb4a6f3412ec9dd43a6ab09",
+     "rozmiar": 34720,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000050/SZP/03/5/03.0000.468.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000050_SZP_03_5_03_0000_468_02_01/Ogoszenie_postepowania_nr_14_26_000050_SZP_03_5_03_0000_468_.rtf",
+     "sha1": "8f81cb5ab3c0c216ef9394904085abbbad979689",
+     "rozmiar": 62356,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000050/SZP/03/5/03.0000.468.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000050_SZP_03_5_03_0000_468_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000050_SZP_03_5_03.rtf",
+     "sha1": "e5888e5e1195c73f4d0faa744c2ed602ffdfd52a",
+     "rozmiar": 54204,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960| 3|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY NEFROLOGICZNY 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11233| 4|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA TRANSPLANTACJI NEREK 10-561 OLSZTYN ul. ŻOŁNIERSKA 16A|28857|"
+  },
+  {
+   "numer": "14-26-000049/SZP/03/5/03.0000.459.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat ELBLĄG",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA RAKA SZYJKI MACICY",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000049/SZP/03/5/03.0000.459.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000049_SZP_03_5_03_0000_459_02_01/Plik_zpo_do_postepowania_nr_14_26_000049_SZP_03_5_03_0000_45.zip",
+     "sha1": "e92472ced05be4fc6fcc619828003f94340536d5",
+     "rozmiar": 34893,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000049/SZP/03/5/03.0000.459.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000049_SZP_03_5_03_0000_459_02_01/Ogoszenie_postepowania_nr_14_26_000049_SZP_03_5_03_0000_459_.rtf",
+     "sha1": "9f2f176f3b426fdf14bb9f1bc25a13ba63fcf455",
+     "rozmiar": 62227,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000049/SZP/03/5/03.0000.459.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000049_SZP_03_5_03_0000_459_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000049_SZP_03_5_03.rtf",
+     "sha1": "326f249d56676c98c21297175ce4b2f7a75bb03b",
+     "rozmiar": 51879,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ ONKOLOGICZNY Z PODODDZIAŁEM CHEMIOTERAPII 82-300 ELBLĄG ul. KRÓLEWIECKA 146|17326| 2|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PORADNIA ONKOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44104|"
+  },
+  {
+   "numer": "14-26-000048/SZP/03/5/03.0000.436.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA GRUŹLICĘ LEKOOPORNĄ (MDR/XDR)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000048/SZP/03/5/03.0000.436.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000048_SZP_03_5_03_0000_436_02_01/Plik_zpo_do_postepowania_nr_14_26_000048_SZP_03_5_03_0000_43.zip",
+     "sha1": "213515ebe33fe8d33f727eb400ca17211825f0f0",
+     "rozmiar": 34691,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000048/SZP/03/5/03.0000.436.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000048_SZP_03_5_03_0000_436_02_01/Ogoszenie_postepowania_nr_14_26_000048_SZP_03_5_03_0000_436_.rtf",
+     "sha1": "8c45930b1fb55bf7cba8930b30d789f6f144144c",
+     "rozmiar": 62419,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000048/SZP/03/5/03.0000.436.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000048_SZP_03_5_03_0000_436_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000048_SZP_03_5_03.rtf",
+     "sha1": "5440a7627a0fdc646bf176b0c1411ac48b017344",
+     "rozmiar": 51023,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE|10-357 OLSZTYN ul. JAGIELLOŃSKA 78|ODDZIAŁ PULMONOLOGICZNY Z PODODDZIAŁEM GRUŹLICY 10-357 OLSZTYN ul. JAGIELLOŃSKA 78|12403|"
+  },
+  {
+   "numer": "14-26-000047/SZP/03/5/03.0000.432.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000047/SZP/03/5/03.0000.432.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000047_SZP_03_5_03_0000_432_02_01/Plik_zpo_do_postepowania_nr_14_26_000047_SZP_03_5_03_0000_43.zip",
+     "sha1": "83cf4dea71a56359cb73278caec3eca4fab4c354",
+     "rozmiar": 35524,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000047/SZP/03/5/03.0000.432.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000047_SZP_03_5_03_0000_432_02_01/Ogoszenie_postepowania_nr_14_26_000047_SZP_03_5_03_0000_432_.rtf",
+     "sha1": "0dc0a3c00270a9eb0bc0546f05d5d765e5b7d1f1",
+     "rozmiar": 62565,
+     "typ": "rtf"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000046/SZP/03/5/03.0000.402.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000046/SZP/03/5/03.0000.402.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000046_SZP_03_5_03_0000_402_02_01/Plik_zpo_do_postepowania_nr_14_26_000046_SZP_03_5_03_0000_40.zip",
+     "sha1": "85548878375f481b83347c1fb2c52c9e07e5001b",
+     "rozmiar": 34315,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000046/SZP/03/5/03.0000.402.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000046_SZP_03_5_03_0000_402_02_01/Ogoszenie_postepowania_nr_14_26_000046_SZP_03_5_03_0000_402_.rtf",
+     "sha1": "b5b4fc2a28015f2bed43a9b174e62e0d8821d440",
+     "rozmiar": 62236,
+     "typ": "rtf"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000045/SZP/03/5/03.0000.396.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z NOCNĄ NAPADOWĄ HEMOGLOBINURIĄ (PNH)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000045/SZP/03/5/03.0000.396.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000045_SZP_03_5_03_0000_396_02_01/Plik_zpo_do_postepowania_nr_14_26_000045_SZP_03_5_03_0000_39.zip",
+     "sha1": "526dc41aee7f3ac9e21fec59a7969f46205b4fdf",
+     "rozmiar": 33555,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000045/SZP/03/5/03.0000.396.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000045_SZP_03_5_03_0000_396_02_01/Ogoszenie_postepowania_nr_14_26_000045_SZP_03_5_03_0000_396_.rtf",
+     "sha1": "428092d27ed95440cc173d4e7bb2989f2a050e19",
+     "rozmiar": 62260,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 14-26-000045/SZP/03/5/03.0000.396.02/01 (2026-02-19)",
+     "plik": "pliki/OW14/14_26_000045_SZP_03_5_03_0000_396_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_14_26_000045_SZP_03_5_03.rtf",
+     "sha1": "9ff6132d092ecd6e99f83bd972a2ac00563ed96d",
+     "rozmiar": 52118,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960|"
+  },
+  {
+   "numer": "14-26-000044/SZP/03/5/03.0000.385.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat EŁCKI",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z GRUCZOLAKORAKIEM TRZUSTKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000044/SZP/03/5/03.0000.385.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000044_SZP_03_5_03_0000_385_02_01/Plik_zpo_do_postepowania_nr_14_26_000044_SZP_03_5_03_0000_38.zip",
+     "sha1": "5781e7dccce4e96d40c51becd588907075e03b47",
+     "rozmiar": 35321,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000044/SZP/03/5/03.0000.385.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000044_SZP_03_5_03_0000_385_02_01/Ogoszenie_postepowania_nr_14_26_000044_SZP_03_5_03_0000_385_.rtf",
+     "sha1": "f9ee3731eb42e6be37eb4f6ac0a6763e0c55b991",
+     "rozmiar": 62242,
+     "typ": "rtf"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000043/SZP/03/5/03.0000.375.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-01-16",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat OLSZTYN",
+   "okres": "2026-03-12 - 2030-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000043/SZP/03/5/03.0000.375.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000043_SZP_03_5_03_0000_375_02_01/Plik_zpo_do_postepowania_nr_14_26_000043_SZP_03_5_03_0000_37.zip",
+     "sha1": "014532140dd5252d9a6170a1d27816aaad497010",
+     "rozmiar": 34524,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000043/SZP/03/5/03.0000.375.02/01 (2026-01-16)",
+     "plik": "pliki/OW14/14_26_000043_SZP_03_5_03_0000_375_02_01/Ogoszenie_postepowania_nr_14_26_000043_SZP_03_5_03_0000_375_.rtf",
+     "sha1": "2fef190860d830ece0a1c31131620de88f69defa",
+     "rozmiar": 62251,
+     "typ": "rtf"
+    }
+   ]
+  },
+  {
+   "numer": "14-26-000017/SZP/03/5/03.0000.402.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2025-12-01",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo WARMIŃSKO-MAZURSKIE",
+   "okres": "2026-02-10 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Plik zpo do postępowania nr 14-26-000017/SZP/03/5/03.0000.402.02/01 (2025-12-01)",
+     "plik": "pliki/OW14/14_26_000017_SZP_03_5_03_0000_402_02_01/Plik_zpo_do_postepowania_nr_14_26_000017_SZP_03_5_03_0000_40.zip",
+     "sha1": "55643fcd39706b4891e861cce0e86d65d29b9ee8",
+     "rozmiar": 34365,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie postępowania nr 14-26-000017/SZP/03/5/03.0000.402.02/01 (2025-12-01)",
+     "plik": "pliki/OW14/14_26_000017_SZP_03_5_03_0000_402_02_01/Ogoszenie_postepowania_nr_14_26_000017_SZP_03_5_03_0000_402_.rtf",
+     "sha1": "538f48c6e8de60da263a233e0530ac6ebaf26095",
+     "rozmiar": 62213,
+     "typ": "rtf"
+    }
+   ]
+  }
+ ]
+}

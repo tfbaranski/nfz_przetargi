@@ -1,0 +1,294 @@
+{
+ "ow": "11",
+ "woj": "pomorskie",
+ "system": "kamsoft",
+ "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 10,
+ "records": [
+  {
+   "numer": "11-27-000017/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkursk ofert - programy lekowe na okres 22.01.2027r.-31.12.2031r.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.01.2027 - 31.12.2031",
+   "rok": 2027,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 22.01.2027r.-31.12.2031r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_27_000017_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "280cb74d969e3f02267df3ac13400166ecbf6388",
+     "rozmiar": 252676,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "11-27-000016/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkursk ofert - programy lekowe na okres 22.01.2027r.-31.12.2031r.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.01.2027 - 31.12.2031",
+   "rok": 2027,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 22.01.2027r.-31.12.2031r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_27_000016_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "7bf8c817278301ac966cfcfd0692d30f13abce71",
+     "rozmiar": 252760,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "11-27-000015/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkursk ofert - programy lekowe na okres 22.01.2027r.-31.12.2031r.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.01.2027 - 31.12.2031",
+   "rok": 2027,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 22.01.2027r.-31.12.2031r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_27_000015_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "4a73f917f58b8866cf6df48e77b70523da350d92",
+     "rozmiar": 252639,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "11-27-000014/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkursk ofert - programy lekowe na okres 22.01.2027r.-31.12.2031r.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.01.2027 - 31.12.2031",
+   "rok": 2027,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 22.01.2027r.-31.12.2031r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_27_000014_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "50c644371054f71fb55705bcbac317e8f2d464ff",
+     "rozmiar": 252753,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "11-27-000013/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkursk ofert - programy lekowe na okres 22.01.2027r.-31.12.2031r.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "22.01.2027 - 31.12.2031",
+   "rok": 2027,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 22.01.2027r.-31.12.2031r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_27_000013_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c20cac8f6bf69566ac4406456d91b629a19c9168",
+     "rozmiar": 252714,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "11-26-000267/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert - programy lekowe na okres 29.09.2026 r. - 31.12.2027 r.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "29.09.2026 - 31.12.2027",
+   "rok": 2026,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 29.09.2026 r. - 31.12.2027 r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_26_000267_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c55a76caed329b915292d628a9686e4972444996",
+     "rozmiar": 253492,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "11-26-000266/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert - programy lekowe na okres 29.09.2026 r. - 31.12.2027 r.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "29.09.2026 - 31.12.2027",
+   "rok": 2026,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 29.09.2026 r. - 31.12.2027 r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersyteckie Centrum Kliniczne, 000005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_26_000266_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "275b969a980a7fa87fad328384e0e8b8ead35114",
+     "rozmiar": 253513,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW11/11_26_000266_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "13b8a297db5afdeffc732d66703deaa3a1972f38",
+     "rozmiar": 241389,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA OKULISTYCZNA 1600-334 Gdańsk ul. Mariana Smoluchowskiego 17"
+  },
+  {
+   "numer": "11-26-000245/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert - programy lekowe na okres 04.05.2026-31.12.2027",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "04.05.2026 - 31.12.2027",
+   "rok": 2026,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 04.05.2026-31.12.2027",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_26_000245_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "425abee21d6bca835fdfbdc8138d858f875d8f3b",
+     "rozmiar": 253079,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "11-26-000210/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert programy lekowe na okres 06.02.2025 - 31.12.2027",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "06.02.2026 - 31.12.2027",
+   "rok": 2026,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 06.02.2025 - 31.12.2027",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "COPERNICUS Podmiot Leczniczy Spółka z ograniczoną odpowiedzialnością, 000085",
+    "Uniwersyteckie Centrum Kliniczne, 000005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_26_000210_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "92a1eacbb8a33f0af9b496a372afbf2b2814c484",
+     "rozmiar": 252783,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW11/11_26_000210_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "a22961a50b06e50b816594c788613eebeeac9d3a",
+     "rozmiar": 245657,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 Kliniczny Oddział Neurologiczny 4220-170 odpowiedzialnością, 000085 Gdańskiego Uniwersytetu Medycznego Gdańsk Aleja Jana Pawła II 50 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA NEUROLOGICZNA 1220-318 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Neurologii Dorosłych Gdańsk 4220-113 ul. Mariana Smoluchowskiego 17 4 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 PORADNIA NEUROLOGICZNA 1220-190 odpowiedzialnością, 000085 Gdańsk Aleja Jana Pawła II 50"
+  },
+  {
+   "numer": "11-26-000209/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert programy lekowe na okres 06.02.2025 - 31.12.2027",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "06.02.2026 - 31.12.2027",
+   "rok": 2026,
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 06.02.2025 - 31.12.2027",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersyteckie Centrum Kliniczne, 000005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW11/11_26_000209_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "0bfdcb00606629b464af5327450e838f1895a651",
+     "rozmiar": 252799,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW11/11_26_000209_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "ceca23acd71fb9a064f5425d683d5554d6a24fa0",
+     "rozmiar": 245478,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGICZNA 1240-321 Gdańsk ul. Mariana Smoluchowskiego 17 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Onkologii i Radioterapii 4240-130 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGII 1241-349 DZIECIĘCEJ GDAŃSK ul. Dębinki 7 4 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Pediatrii, Hematologii, 4401-126 Onkologii i Immunologii GDAŃSK ul. Dębinki 7"
+  }
+ ]
+}

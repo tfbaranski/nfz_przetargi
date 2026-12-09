@@ -1,0 +1,508 @@
+{
+ "ow": "04",
+ "woj": "lubuskie",
+ "system": "kamsoft",
+ "url": "https://portal.nfz-zielonagora.pl/CLO_WO/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 15,
+ "records": [
+  {
+   "numer": "04-26-000092/LSZ/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "opis": "PL - LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "24.08.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000092_LSZ_03_5_03_0000_478_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f3e99750f14af8cd75a0bd60e87df7be81881501",
+     "rozmiar": 251172,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "04-26-000091/LSZ/03/5/03.0000.477.02/01",
+   "status": "Unieważnione",
+   "opis": "PL- LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "24.08.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL- LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000091_LSZ_03_5_03_0000_477_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "995632fefa776b14b1a69b7e54bc26a437279358",
+     "rozmiar": 251104,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "04-26-000090/LSZ/03/5/03.0000.455.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE CHORYCH Z NERWIAKOWŁÓKNIAKAMI SPLOTOWATYMI W PRZEBIEGU NEUROFIBROMATOZY TYPU 1 (NF1)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "24.08.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH Z NERWIAKOWŁÓKNIAKAMI SPLOTOWATYMI W PRZEBIEGU NEUROFIBROMATOZY TYPU 1 (NF1)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI IMIENIA KAROLA MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000090_LSZ_03_5_03_0000_455_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "608bdb9b1e38058ab30181a344654f51a9adea68",
+     "rozmiar": 251246,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000090_LSZ_03_5_03_0000_455_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "c849a57e107981b5b8fb213a90cd1b0763ca7f4e",
+     "rozmiar": 243177,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Kliniczny Oddział Pediatrii z 4401-018 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Pododdziałami: Endokrynologii, OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 Diabetologii, Nefrologii, Onkologii i Hematologii Dziecięcej Zielona Góra ul. Ludwika Waryńskiego 2 2 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Poradnia Onkologii i Hematologii 1249-180 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Dziecięcej Zielona Góra ul. Ludwika OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2"
+  },
+  {
+   "numer": "04-26-000089/LSZ/03/5/03.0000.390.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL- LECZENIE ZABURZEŃ MOTORYCZNYCH W PRZEBIEGU ZAAWANSOWANEJ CHOROBY PARKINSONA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "24.08.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL- LECZENIE ZABURZEŃ MOTORYCZNYCH W PRZEBIEGU ZAAWANSOWANEJ CHOROBY PARKINSONA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI IMIENIA KAROLA MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000089_LSZ_03_5_03_0000_390_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1f900f519f827a62530249985e600938e65dd120",
+     "rozmiar": 251174,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000089_LSZ_03_5_03_0000_390_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "3c99f6f47eda856388509880f1308359405c6ab1",
+     "rozmiar": 242886,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Poradnia Neurologiczna Zielona 1220-052 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Góra ul. Zyty 26 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ 4220-096 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z NEUROLOGII Z PODODDZIAŁEM OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 UDAROWYM Zielona Góra ul. Zyty 26"
+  },
+  {
+   "numer": "04-26-000059/LSZ/03/5/03.0000.473.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "25.03.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "105 KRESOWY SZPITAL WOJSKOWY Z PRZYCHODNIĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W ŻARACH, 020293"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000059_LSZ_03_5_03_0000_473_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "3893a1d6d028fd79e5a93ab8e620a6a21ca4d900",
+     "rozmiar": 251163,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000059_LSZ_03_5_03_0000_473_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "b1e7d3c557a06d9dac24e7a742819428b2ad29eb",
+     "rozmiar": 242980,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 105 KRESOWY SZPITAL WOJSKOWY Z PRZYCHODNIĄ Żary Domańskiego 2 Oddział Dermatologiczny Żary ul. 4200-007 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Domańskiego 2 W ŻARACH, 020293 2 105 KRESOWY SZPITAL WOJSKOWY Z PRZYCHODNIĄ Żary Domańskiego 2 PORADNIA DERMATOLOGICZNA 1200-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Żary ul. Domańskiego 2 W ŻARACH, 020293"
+  },
+  {
+   "numer": "04-26-000049/LSZ/03/5/03.0000.474.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Opieki Zdrowotnej w Nowej Soli, 040316"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000049_LSZ_03_5_03_0000_474_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "3e698ff0cc998d64bf62800ddb7bd0cf44df9bd4",
+     "rozmiar": 250084,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000049_LSZ_03_5_03_0000_474_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "b8a26a1a0d4df80958ccac0d8a31bb8e37d1efe5",
+     "rozmiar": 242939,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Nowa Sól Chałubińskiego 7 ODDZIAŁ NEUROLOGII 4221-077 Opieki Zdrowotnej w Nowej Soli, 040316 DZIECIĘCEJ Nowa Sól ul. Chałubińskiego 7 2 Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Nowa Sól Chałubińskiego 7 PORADNIA NEUROLOGII 1221-041 Opieki Zdrowotnej w Nowej Soli, 040316 DZIECIĘCEJ Nowa Sól ul. Chałubińskiego 1"
+  },
+  {
+   "numer": "04-26-000048/LSZ/03/5/03.0000.473.02/01",
+   "status": "Unieważnione",
+   "opis": "PL - LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000048_LSZ_03_5_03_0000_473_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "a99ae3e7c441c5b8b9a1d1bf13e37383fc100fea",
+     "rozmiar": 250159,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "04-26-000047/LSZ/03/5/03.0000.472.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000047_LSZ_03_5_03_0000_472_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "02aa8e00ceddfacaa37a9b4350cd9d3538c6b01d",
+     "rozmiar": 250512,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000047_LSZ_03_5_03_0000_472_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "436ce93763599399385b7ca9a543e1134511f491",
+     "rozmiar": 243195,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ ONKOLOGII 4240-021 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Ludwika ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA ONKOLOGICZNA 1240-025 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Ludwika ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2"
+  },
+  {
+   "numer": "04-26-000046/LSZ/03/5/03.0000.472.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wielkopolskim Sp. z o.o., 020400"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000046_LSZ_03_5_03_0000_472_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1c6b6fee304000bf21b167ad7d12d6287683890d",
+     "rozmiar": 250462,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000046_LSZ_03_5_03_0000_472_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "373b2cafd3a85694e718a5ae72f72088ef437066",
+     "rozmiar": 243311,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1240-189 Wielkopolskim Sp. z o.o., 020400 ONKOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1"
+  },
+  {
+   "numer": "04-26-000044/LSZ/03/5/03.0000.471.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000044_LSZ_03_5_03_0000_471_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "4ff139ecc737b3286562f4a7b18b081b55275591",
+     "rozmiar": 250354,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000044_LSZ_03_5_03_0000_471_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "a9af0f8252f4f77920b6bc2e59aadae5a0d8978d",
+     "rozmiar": 242981,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA NEFROLOGICZNA 1130-048 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ NEFROLOGII 4130-012 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300"
+  },
+  {
+   "numer": "04-26-000043/LSZ/03/5/03.0000.471.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wielkopolskim Sp. z o.o., 020400"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000043_LSZ_03_5_03_0000_471_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "4a81267f7620f73033359fb8c059c2589ff833bd",
+     "rozmiar": 250300,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000043_LSZ_03_5_03_0000_471_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "beec8a2e299c036c2363eece94f658816eab10cf",
+     "rozmiar": 243153,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 PORADNIA NEFROLOGICZNA 1130-206 Wielkopolskim Sp. z o.o., 020400 DLA DOROSŁYCH Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 Zakład Leczenia Chorób 4000-223 Wielkopolskim Sp. z o.o., 020400 Wewnętrznych, Płuc, Przewlekłych, Nadciśnienia Tętniczego, Endokrynologii i Gastroenterologii Gorzów Wielkopolski ul. Jana Dekerta 1"
+  },
+  {
+   "numer": "04-26-000042/LSZ/03/5/03.0000.469.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000042_LSZ_03_5_03_0000_469_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "03f6ece2361472e95e4deb86aa3c3ba5933615e7",
+     "rozmiar": 250391,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000042_LSZ_03_5_03_0000_469_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "b7570f99ed1c2dc652d571560e31bce6cfd90228",
+     "rozmiar": 243032,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ CHORÓB 4272-017 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ PŁUC Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA GRUŹLICY I CHORÓB 1270-058 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ PŁUC Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300"
+  },
+  {
+   "numer": "04-26-000041/LSZ/03/5/03.0000.469.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wielkopolskim Sp. z o.o., 020400"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000041_LSZ_03_5_03_0000_469_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1f4b757846dbcf7b9ffccf2700b63b552562cf22",
+     "rozmiar": 250337,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000041_LSZ_03_5_03_0000_469_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0eebfefb8820136c4b5e23396fad6cd850bd8b2a",
+     "rozmiar": 243189,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1070-120 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1"
+  },
+  {
+   "numer": "04-26-000040/LSZ/03/5/03.0000.468.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000040_LSZ_03_5_03_0000_468_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d6e06113b01160a8dbf339896b4cfe1aad122f76",
+     "rozmiar": 250543,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000040_LSZ_03_5_03_0000_468_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "3c99adbbf80b8eabc1934ef84a1b01870f1522c8",
+     "rozmiar": 243186,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA HEMATOLOGICZNA 1070-046 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ 4070-099 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ HEMATOLOGII Zielona Góra ul. ODPOWIEDZIALNOŚCIĄ, 020300 Zyty 26"
+  },
+  {
+   "numer": "04-26-000039/LSZ/03/5/03.0000.468.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PL - LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "02.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "04",
+   "woj": "lubuskie",
+   "program": "PL - LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wielkopolskim Sp. z o.o., 020400"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW04/04_26_000039_LSZ_03_5_03_0000_468_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ca76bec600945773a95eac08757a5e6fa9f39a84",
+     "rozmiar": 250493,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW04/04_26_000039_LSZ_03_5_03_0000_468_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "f3a1c77c2d48b9094ceab95c6b6879bc1d5810aa",
+     "rozmiar": 243359,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1070-120 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1"
+  }
+ ]
+}

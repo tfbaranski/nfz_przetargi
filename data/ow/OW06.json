@@ -1,0 +1,2113 @@
+{
+ "ow": "06",
+ "woj": "małopolskie",
+ "system": "kamsoft",
+ "url": "https://portal.nfz-krakow.pl/CLO_WO/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 62,
+ "records": [
+  {
+   "numer": "06-26-000832/LSZ/03/5/03.0000.357.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert - program B.57 Leczenie pacjentów ze spastycznością kończyn z użyciem toksyny botulinowej",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "Konkurs ofert - program B.57 Leczenie pacjentów ze spastycznością kończyn z użyciem toksyny botulinowej",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "ZESPÓŁ OPIEKI ZDROWOTNEJ W SUCHEJ BESKIDZKIEJ, 064/100021"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000832_LSZ_03_5_03_0000_357_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "bf5549208da94c39ddf926fcab076bc8d36666c9",
+     "rozmiar": 248988,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000832_LSZ_03_5_03_0000_357_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "56ad084e0c6d4537180b92f78c4581edf6a3237f",
+     "rozmiar": 243218,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 ZESPÓŁ OPIEKI ZDROWOTNEJ W SUCHEJ BESKIDZKIEJ, Sucha Beskidzka Szpitalna 22 Poradnia Neurologiczna dla 1220-033 064/100021 Dorosłych Sucha Beskidzka ul. Szpitalna 22 2 ZESPÓŁ OPIEKI ZDROWOTNEJ W SUCHEJ BESKIDZKIEJ, Sucha Beskidzka Szpitalna 22 Oddział Neurologiczny Sucha 4220-003 064/100021 Beskidzka ul. Szpitalna 22"
+  },
+  {
+   "numer": "06-26-000758/LSZ/03/5/03.0000.424.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert - program lekowy B.124.Leczenie chorych z atopowym zapaleniem skóry - Rabka-Zdrój",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.124.Leczenie chorych z atopowym zapaleniem skóry - Rabka-Zdrój",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rudników w Rabce Zdroju, 064/100036"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000758_LSZ_03_5_03_0000_424_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1ac91049a1b366fbb7237d7ed47bec5b970158de",
+     "rozmiar": 248886,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000758_LSZ_03_5_03_0000_424_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "39a411915a5ff32d5268f3123717ddef8e3ea5c5",
+     "rozmiar": 243238,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b PORADNIA ALERGOLOGICZNA 1011-056 Rudników w Rabce Zdroju, 064/100036 Rabka-Zdrój ul. Profesora Rudnika 3B 2 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B"
+  },
+  {
+   "numer": "06-26-000743/LSZ/03/5/03.0000.478.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert B.178. LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO (ICD-10: N30.1)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "15.05.2026 - 31.12.2030",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "Konkurs ofert B.178. LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO (ICD-10: N30.1)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, 061/100009"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000743_LSZ_03_5_03_0000_478_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "08c082b2fb3d1b3fba63db85bd3a057e7ed5684f",
+     "rozmiar": 248903,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000743_LSZ_03_5_03_0000_478_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "9d3c5c42ae28e265b2f105746140f9fd3edb2ffd",
+     "rozmiar": 241969,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA UROLOGICZNA 1640-022 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37"
+  },
+  {
+   "numer": "06-26-000693/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.66.Leczenie chorych na chłoniaki T-komórkowe -Nowy Sącz",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.66.Leczenie chorych na chłoniaki T-komórkowe -Nowy Sącz",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO W NOWYM SĄCZU, 063/100009"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000693_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "99d1b13f407d6a736af5a67c1d08cd0042f6b914",
+     "rozmiar": 248834,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000693_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "c908d52289bdf5f7f91a4c3d4a84b2381d9d8a61",
+     "rozmiar": 244155,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ HEMATOLOGICZNY 4070-097 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA HEMATOLOGICZNA 1070-032 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5"
+  },
+  {
+   "numer": "06-26-000692/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.107.Leczenie przewlekłej pokrzywki spontanicznej -Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.107.Leczenie przewlekłej pokrzywki spontanicznej -Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019",
+    "SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W KRAKOWIE, 061/100128"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000692_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "2e54b9e7ceb7149f8bbbd0c88339c0cc53ec7ca7",
+     "rozmiar": 248873,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000692_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "aeb88fbcd62101365654145b18c6c4bbdfcdfffb",
+     "rozmiar": 245932,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA ALERGOLOGICZNA 1010-217 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ CHORÓB 4000-157 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 WEWNĘTRZNYCH, ZAKAŹNYCH I ALERGOLOGII Kraków-Krowodrza ul. Wrocławska 1-3 3 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA ALERGOLOGICZNA 1010-039 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków ul. os. Na Skarpie 67 W KRAKOWIE, 061/100128"
+  },
+  {
+   "numer": "06-26-000691/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.66.Leczenie chorych na chłoniaki T-komórkowe-gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.66.Leczenie chorych na chłoniaki T-komórkowe-gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000691_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "fcff6db3743ab0896882ac16fb3a1440cd86beb1",
+     "rozmiar": 248827,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000691_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "48a904235a3682a2b910df59818af08bdcba9075",
+     "rozmiar": 244226,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000690/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.36.Leczenie chorych z aktywną postacią ZZSK-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.36.Leczenie chorych z aktywną postacią ZZSK-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000690_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "81973379485762ae5b697bb2f7e4807dd277c919",
+     "rozmiar": 249961,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000690_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "2990084084eb79d111565434f00a5b2b304f968b",
+     "rozmiar": 244731,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000689/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.4.Leczenie chorych na raka jelita grubego-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.4.Leczenie chorych na raka jelita grubego-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000689_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "402600e36ec6c2e8ca8bb4310e56552d12095cf5",
+     "rozmiar": 248806,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000689_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "a2ead38bff8183683c9278feca1d196b2e8423fd",
+     "rozmiar": 244323,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000688/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.6.Leczenie chorych na raka płuca oraz międzybłoniaka opłucnej-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.6.Leczenie chorych na raka płuca oraz międzybłoniaka opłucnej-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000688_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d30ea1a7dfdc21e9ce7dc709ef5d099e0cfd6170",
+     "rozmiar": 248919,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000687/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.82.Leczenie pacjentów z postacią spondyloartropatii (SpA)-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.82.Leczenie pacjentów z postacią spondyloartropatii (SpA)-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000687_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "967421ffc6900cb1df1e4a2ea3bf4f634907c19b",
+     "rozmiar": 250118,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000686/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.35.Leczenie chorych z łuszczycowym zapaleniem stawów (ŁZS)-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.35.Leczenie chorych z łuszczycowym zapaleniem stawów (ŁZS)-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000686_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "111f0184023281e015d438dd4282d7408a2750f1",
+     "rozmiar": 249785,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000685/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.33.Leczenie aktywnej postaci RZS i MIZS-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.33.Leczenie aktywnej postaci RZS i MIZS-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000685_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "11a216377ef37398a460ffcfe665e64aeae9d2be",
+     "rozmiar": 250101,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000684/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.44.Leczenie chorych z ciężką postacią astmy-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.44.Leczenie chorych z ciężką postacią astmy-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "\"CENTERMED\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 065/200009"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000684_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d302d5a144817a57746a8d1a29f26ce43c8278fb",
+     "rozmiar": 248830,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000684_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "de9865bf4759a257e2cd78b53c0aa118c3550539",
+     "rozmiar": 242163,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 \"CENTERMED\" SPÓŁKA Z OGRANICZONĄ Tarnów Wojciecha Bandrowskiego Poradnia alergologiczna Tarnów ul. 1010-116 ODPOWIEDZIALNOŚCIĄ, 065/200009 16a Wojciecha Bandrowskiego 16a"
+  },
+  {
+   "numer": "06-26-000683/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.113.Leczenie pacjentów z chorobami nerek-MAŁOPOLSKIE",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.113.Leczenie pacjentów z chorobami nerek-MAŁOPOLSKIE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000683_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "60299c0e5fd923885600539ca4613bd7b5cbda2d",
+     "rozmiar": 248798,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000683_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "39a96eb274c3fed16c9901f6c1bd8f6577d14f37",
+     "rozmiar": 245538,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Nowy Targ 1130-048 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 14 2 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Proszowice 1130-197 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 9 3 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Kraków 1130-072 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 Osiedle Złotej Jesieni 1"
+  },
+  {
+   "numer": "06-26-000682/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.59.Leczenie chorych na czerniaka skóry lub błon śluzowych-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.59.Leczenie chorych na czerniaka skóry lub błon śluzowych-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000682_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1179c4d84776b60343a87346503186c0bcd9e209",
+     "rozmiar": 248886,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000682_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "335e458516e08d120421e3232745df4a02daf1f6",
+     "rozmiar": 244383,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000681/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.131.Leczenie pacjentów z chorobą Castlemana-MAŁOPOLSKIE",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.131.Leczenie pacjentów z chorobą Castlemana-MAŁOPOLSKIE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014",
+    "SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO W NOWYM SĄCZU, 063/100009",
+    "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka z ograniczoną odpowiedzialnością, 061/200324"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000681_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "5ab2220dd9c0a2ae79671b0ca3badf4f5aa43c0b",
+     "rozmiar": 248935,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000681_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "935c5fb8cafdde513f8321bbcaffa507467399fb",
+     "rozmiar": 250331,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Hematologii i 4070-865 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ HEMATOLOGICZNY 4070-097 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 3 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA HEMATOLOGICZNA 1070-032 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 4 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Hematologiczna Kraków 1070-869 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia hematologiczna Kraków 1070-024 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Hematologii i Chorób 4070-007 z ograniczoną odpowiedzialnością, 061/200324 Wewnętrznych z Pododdziałem Dziennym Kraków Osiedle Złotej Jesieni 1"
+  },
+  {
+   "numer": "06-26-000680/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.10.Leczenie pacjentów z rakiem nerki-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.10.Leczenie pacjentów z rakiem nerki-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000680_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "92b36360119dc30e920ccdde72026b6d750de8ec",
+     "rozmiar": 248794,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000680_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "811aa9708292c18b0f29f047b50a48611847d99a",
+     "rozmiar": 244311,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000679/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.29.Leczenie chorych na stwardnienie rozsiane-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.29.Leczenie chorych na stwardnienie rozsiane-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W KRAKOWIE, 061/100064",
+    "KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA PAWŁA II, 061/100010"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000679_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "cc25c2b9fcd531ed56b4c60363e68d3303a226ce",
+     "rozmiar": 248803,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000679_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "057468db9e06eb48075c2208a4bd4ddfa1402017",
+     "rozmiar": 247345,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 ODDZIAŁ NEUROLOGICZNY 4220-005 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 2 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 PORADNIA NEUROLOGICZNA 1220-045 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80"
+  },
+  {
+   "numer": "06-26-000678/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.10.Leczenie pacjentów z rakiem nerki-Nowy Sącz",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.10.Leczenie pacjentów z rakiem nerki-Nowy Sącz",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO W NOWYM SĄCZU, 063/100009"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000678_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "8d40006a1cc155ef986d44276e749c91c6d35947",
+     "rozmiar": 248799,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000678_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "df72796dba09a47a6c541343c336c434a91c35fa",
+     "rozmiar": 244124,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-098 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA ONKOLOGICZNA 1240-039 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5"
+  },
+  {
+   "numer": "06-26-000677/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.101.Leczenie pacjentów z zaburzeniami lipidowymi-Nowy Sącz",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.101.Leczenie pacjentów z zaburzeniami lipidowymi-Nowy Sącz",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "INTERCARD SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 061/200734"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000677_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "6afeb8bdd6d24c8790a206d1d0b759bc9aa61278",
+     "rozmiar": 248818,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000677_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "8efccb777d24878be54a9bd4d8028811044ce797",
+     "rozmiar": 244264,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 INTERCARD SPÓŁKA Z OGRANICZONĄ Kraków Aleja płk. Władysława Oddział Kliniczny Kardiologiczny 4100-070 ODPOWIEDZIALNOŚCIĄ, 061/200734 Beliny-Prażmowskiego 60 Nowy Sącz ul. Jana Kilińskiego 68 2 INTERCARD SPÓŁKA Z OGRANICZONĄ Kraków Aleja płk. Władysława Poradnia Kardiologiczna Nowy Sącz 1100-006 ODPOWIEDZIALNOŚCIĄ, 061/200734 Beliny-Prażmowskiego 60 ul. Jana Kilińskiego 68"
+  },
+  {
+   "numer": "06-26-000676/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.28.Leczenie dystonii ogniskowych i poł. kurczu twarzy-MAŁOPOLSKIE",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.28.Leczenie dystonii ogniskowych i poł. kurczu twarzy-MAŁOPOLSKIE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019",
+    "SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W KRAKOWIE, 061/100128",
+    "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka z ograniczoną odpowiedzialnością, 061/200324",
+    "PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA PAWŁA II W NOWYM TARGU, 064/100005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000676_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "b193c2cb3cd14e70fb4867ea3644f5b88108e712",
+     "rozmiar": 248897,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000676_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "09fd2b190d4c41b5b31abd1345a14e72d4933435",
+     "rozmiar": 253529,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 3 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 4 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 6 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Oddział Neurologiczny z 4220-009 PAWŁA II W NOWYM TARGU, 064/100005 Pododdziałem Leczenia Udarów Nowy Targ ul. Szpitalna 14 7 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Poradnia Neurologiczna Nowy Targ 1220-031 PAWŁA II W NOWYM TARGU, 064/100005 ul. Szpitalna 14 8 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 ODDZIAŁ NEUROLOGICZNY 4220-081 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66"
+  },
+  {
+   "numer": "06-26-000675/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.145.Leczenie chorych na układową amyloidozę łańcuchów-gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.145.Leczenie chorych na układową amyloidozę łańcuchów-gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000675_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "58d297b44125fe8a29c4db580a5682d463920255",
+     "rozmiar": 248948,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000675_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "a657788689d74f4871b64a386966e5a4d3fb2cdc",
+     "rozmiar": 244306,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000674/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.82.Leczenie pacjentów z postacią spondyloartropatii (SpA)-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.82.Leczenie pacjentów z postacią spondyloartropatii (SpA)-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000674_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "5d80ba6e897e4ca725db1205b45351950cc76a79",
+     "rozmiar": 250121,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000674_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "87eb9abfe97669fb5c20c60a334e8451910188ec",
+     "rozmiar": 244824,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000673/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.77.Leczenie chorych na klasycznego chłoniaka Hodgkina-gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.77.Leczenie chorych na klasycznego chłoniaka Hodgkina-gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000673_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "aae8cb2ff804ac1649443beb35eaa22a88d4bbf5",
+     "rozmiar": 248850,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000673_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0c25adaa7f452a4ad1dc8b85f936673b8b398f0c",
+     "rozmiar": 244228,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000672/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.29.Leczenie chorych na stwardnienie rozsiane-nowotarski",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.29.Leczenie chorych na stwardnienie rozsiane-nowotarski",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA PAWŁA II W NOWYM TARGU, 064/100005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000672_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "982c7a82bd1cca5e801c4dd677669f6943fa9dfc",
+     "rozmiar": 248804,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000672_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "01a2789295ce8e655179e208ae59a9e7346a082d",
+     "rozmiar": 244181,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Oddział Neurologiczny z 4220-009 PAWŁA II W NOWYM TARGU, 064/100005 Pododdziałem Leczenia Udarów Nowy Targ ul. Szpitalna 14 2 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Poradnia Neurologiczna Nowy Targ 1220-031 PAWŁA II W NOWYM TARGU, 064/100005 ul. Szpitalna 14"
+  },
+  {
+   "numer": "06-26-000671/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.36.Leczenie chorych z aktywną postacią ZZSK-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.36.Leczenie chorych z aktywną postacią ZZSK-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000671_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "129b20a15659b96d56ed50e921ac628eaa613b54",
+     "rozmiar": 249958,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000670/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.56.Leczenie chorych na raka gruczołu krokowego-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.56.Leczenie chorych na raka gruczołu krokowego-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000670_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d297a3e5854e5bb23c16fcccd1ec68bf76da1317",
+     "rozmiar": 248819,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000670_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "ff1a36ca2e7a94ee2459d8b22fbf0d45a302c8e2",
+     "rozmiar": 244337,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000669/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.10.Leczenie pacjentów z rakiem nerki-oświęcimski",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.10.Leczenie pacjentów z rakiem nerki-oświęcimski",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000669_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "72416162683bf529543a932785b28986de2df654",
+     "rozmiar": 248798,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000668/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.9.FM Leczenie chorych na raka piersi-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.9.FM Leczenie chorych na raka piersi-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000668_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "a6da24874c194c757df9b072acf964f248ad77ba",
+     "rozmiar": 248795,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000668_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "77f05ef2286d3f8ab1612323d35cb9c9e559de6c",
+     "rozmiar": 244301,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000667/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.33.Leczenie aktywnej postaci RZS i MIZS-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.33.Leczenie aktywnej postaci RZS i MIZS-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000667_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1c7205ee9e86de61049bf3ccfd408205dbcd47a7",
+     "rozmiar": 250104,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000667_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "d150e0bd91828e2cbdc6b4c70cd77f1d49e50345",
+     "rozmiar": 244827,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000666/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.79.Leczenie chorych na przewlekłą białaczkę limfocytową-gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.79.Leczenie chorych na przewlekłą białaczkę limfocytową-gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000666_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "6bfda3f2e2aa0558c57224107202a1198366a563",
+     "rozmiar": 248881,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000666_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0a22779cdc96fae82b22758f22936a6a2617a37d",
+     "rozmiar": 244256,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000665/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.54.Leczenie chorych na szpiczaka plazmocytowego-gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.54.Leczenie chorych na szpiczaka plazmocytowego-gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000665_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "78306633630cbf0499fafaf541aa4cab0319ee46",
+     "rozmiar": 248808,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000665_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "44e7c427a6a9229add867f783621cdec53037247",
+     "rozmiar": 244204,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000664/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.75.Leczenie pacjentów z układowymi zapaleniami naczyń-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.75.Leczenie pacjentów z układowymi zapaleniami naczyń-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000664_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "b9e3e64653697bf27506858eafe917c78a7f6717",
+     "rozmiar": 248860,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000663/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.132. Zapobieganie reaktywacji cytomegalowirusa (CMV) -Małopolskie",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.132. Zapobieganie reaktywacji cytomegalowirusa (CMV) -Małopolskie",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000663_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "9c4867367c62d293c28f437fb8a805f20a26e7e3",
+     "rozmiar": 249989,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000663_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "4f25a2c9cfdce302d6d48ab49b6cb923af315ac2",
+     "rozmiar": 244757,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Hematologii i 4070-865 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Hematologiczna Kraków 1070-869 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2"
+  },
+  {
+   "numer": "06-26-000662/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.4.Leczenie chorych na raka jelita grubego-oświęcimski",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.4.Leczenie chorych na raka jelita grubego-oświęcimski",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000662_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "90f62a64a0e9b07e8bcff4dbb3b89145a3ddca4a",
+     "rozmiar": 248807,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000661/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.58.Leczenie chorych na raka przełyku -Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.58.Leczenie chorych na raka przełyku -Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000661_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "3587ba2f21cf2c5dc7d6a48a3768681ab697da3a",
+     "rozmiar": 249003,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000661_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "130b30c5c868681f1a436893fb19c478a5588227",
+     "rozmiar": 244493,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000660/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.12.Leczenie chorych na chłoniaki B-komórkowe-gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.12.Leczenie chorych na chłoniaki B-komórkowe-gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000660_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "219a27742692f9e2d52a153b9dca2433cfca3c56",
+     "rozmiar": 248828,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000660_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "29dc5aeb99b33062ef10ff97385fd3aad44e18c9",
+     "rozmiar": 244226,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000659/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.146.Leczenie chorych na makroglobulinemię Waldenströma -gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.146.Leczenie chorych na makroglobulinemię Waldenströma -gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000659_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "93ca24702740065e65ceef5f8f3ccdc6903cffb8",
+     "rozmiar": 248850,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000659_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "a2d3e2e53e95b07eba917955867d49013aa98444",
+     "rozmiar": 244228,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000658/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.133.Profilaktyczne leczenie chorych na migrenę przewlekłą -MAŁOPOLSK",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.133.Profilaktyczne leczenie chorych na migrenę przewlekłą -MAŁOPOLSK",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, 061/100009",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014",
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019",
+    "SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W KRAKOWIE, 061/100128",
+    "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka z ograniczoną odpowiedzialnością, 061/200324",
+    "SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W PROSZOWICACH, 061/100025",
+    "VITAMEDICUM ITW SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 061/200975",
+    "ALLMEDICA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200160"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000658_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "b67518dfd218e4f2030a5bc2eb7ce638388ae4fa",
+     "rozmiar": 248882,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000658_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "9f98af71e9c6eb6f4168948c9130b62bbd64d34e",
+     "rozmiar": 262507,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Neurologii Kraków 4220-738 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 3 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 4 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 5 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 7 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 8 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 9 VITAMEDICUM ITW SPÓŁKA Z OGRANICZONĄ Kraków Wiktora Heltmana 58/LU4 Poradnia Neurologiczna Kraków ul. 1220-018 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, Wiktora Heltmana 58/LU4 061/200975 10 ALLMEDICA SPÓŁKA Z OGRANICZONĄ Warszawa Franciszka Klimczaka Poradnia Neurologiczna NOWY 1220-006 ODPOWIEDZIALNOŚCIĄ, 060/200160 17/80 TARG ul. Kolejowa 31 11 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA NEUROLOGICZNA 1220-036 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W Proszowice ul. Mikołaja Kopernika 13 PROSZOWICACH, 061/100025 12 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37 13 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 PORADNIA NEUROLOGICZNA 1220-054 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Kraków-Śródmieście ul. ul. Botaniczna 3 14 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 ODDZIAŁ NEUROLOGICZNY 4220-081 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66"
+  },
+  {
+   "numer": "06-26-000657/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.9.FM Leczenie chorych na raka piersi-oświęcimski",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.9.FM Leczenie chorych na raka piersi-oświęcimski",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000657_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "457c2541e8e0a6c8366aae04fb9c170dd628e546",
+     "rozmiar": 248788,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000656/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.135.Leczenie pacjentów z chorobą śródmiąższową płuc-MAŁOPOLSKIE",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.135.Leczenie pacjentów z chorobą śródmiąższową płuc-MAŁOPOLSKIE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, 061/100005",
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014",
+    "KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA PAWŁA II, 061/100010"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000656_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "572e2b508de5e93af5fda9f7d31ef08424f62544",
+     "rozmiar": 248904,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000656_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "3476fd4127765e6722d317e994757bd4a105d267",
+     "rozmiar": 260721,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA REUMATOLOGICZNA 1280-028 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA CHORÓB PŁUC I 1270-230 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 GRUŹLICY Kraków-Krowodrza ul. Wrocławska 1-3 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Pulmonologii, 4272-688 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Alergologii i Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Gabinet Pulmonologiczny 1272-044 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 5 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Reumatologii, 4280-696 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Immunologii i Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 6 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Oddział Chorób Śródmiąższowych 4272-232 PAWŁA II, 061/100010 Płuc i Transplantologii Kraków-Krowodrza ul. Prądnicka 80 7 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ CHORÓB PŁUC Z 4270-002 PAWŁA II, 061/100010 PODODDZIAŁEM ONKOLOGICZNYM Kraków-Krowodrza ul. Prądnicka 80 8 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ GRUŹLICY, 4270-120 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 CHORÓB PŁUC, ALERGOLOGII I CHORÓB WEWNĘTRZNYCH Kraków-Krowodrza ul. Wrocławska 1-3 9 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ REUMATOLOGII 4280-026 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 10 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Pulmonologiczna Kraków 1272-691 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 11 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 KLINIKA REUMATOLOGII I 4280-006 061/100005 IMMUNOLOGII Kraków-Śródmieście ul. Skarbowa 1 12 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Reumatologiczna Kraków 1280-698 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 13 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA REUMATOLOGICZNA 1280-021 061/100005 Kraków-Śródmieście ul. Stefana Batorego 3"
+  },
+  {
+   "numer": "06-26-000655/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.29.Leczenie chorych na stwardnienie rozsiane-Proszowice",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.29.Leczenie chorych na stwardnienie rozsiane-Proszowice",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W PROSZOWICACH, 061/100025"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000655_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "81569fa849e25bbbac506cb0bf469a202367e9e4",
+     "rozmiar": 248807,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000655_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "b24895e534e903be03d63e127ff5ffcab825e422",
+     "rozmiar": 244337,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 2 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA NEUROLOGICZNA 1220-036 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W Proszowice ul. Mikołaja Kopernika 13 PROSZOWICACH, 061/100025"
+  },
+  {
+   "numer": "06-26-000654/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.75.Leczenie pacjentów z układowymi zapaleniami naczyń-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.75.Leczenie pacjentów z układowymi zapaleniami naczyń-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000654_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "3bbe93b2cc3c46ee3ea8512a0d620cba384b0fde",
+     "rozmiar": 248860,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000653/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.126.Leczenie pacjentów z dominującą postacią zwyrodnienia nerek-MAŁO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.126.Leczenie pacjentów z dominującą postacią zwyrodnienia nerek-MAŁO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000653_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "0afe66b64d06650e701b81b619d575c8f5b00647",
+     "rozmiar": 248997,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000653_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "eaff3ba8c7e5e43032ff273d6867a538a0f8c107",
+     "rozmiar": 245739,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Proszowice 1130-197 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 9 2 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Kraków 1130-072 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 Osiedle Złotej Jesieni 1 3 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Limanowa 1130-076 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Józefa Piłsudskiego 61"
+  },
+  {
+   "numer": "06-26-000652/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.101.Leczenie pacjentów z zaburzeniami lipidowymi-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.101.Leczenie pacjentów z zaburzeniami lipidowymi-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000652_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "5e5020b26e8d880a66b20b27ab9663b964ede4d6",
+     "rozmiar": 248809,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW06/06_26_000652_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "83e3c81b146dcb6bc29f6873ac35a0d47ed24070",
+     "rozmiar": 240610,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000651/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.44.Leczenie chorych z ciężką postacią astmy-Rabka-Zdrój",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.44.Leczenie chorych z ciężką postacią astmy-Rabka-Zdrój",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rudników w Rabce Zdroju, 064/100036"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000651_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "95bfd3193a365a5561ddd34f8b102250a636eb18",
+     "rozmiar": 248838,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000651_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "d79d4bdbafb70503f10fd011c7617afa15a4a968",
+     "rozmiar": 242207,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B"
+  },
+  {
+   "numer": "06-26-000650/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert- program lekowy B.124.Leczenie chorych z atopowym zapaleniem skóry-Rabka-Zdrój",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.124.Leczenie chorych z atopowym zapaleniem skóry-Rabka-Zdrój",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000650_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "624f3e5e075d6c2305b4f41d264359dd4fb0b8ad",
+     "rozmiar": 248826,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW06/06_26_000650_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "3f4003110e41c5516a7182dab07733b6efa1c4ee",
+     "rozmiar": 240584,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "06-26-000649/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.101.Leczenie pacjentów z zaburzeniami lipidowymi-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.101.Leczenie pacjentów z zaburzeniami lipidowymi-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000649_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "edd47d6e0decbe460609d31e508b24c95ff977f7",
+     "rozmiar": 248812,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000649_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "d1e22092eb999967853ea18c5b2e4b6537b8aca7",
+     "rozmiar": 244337,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA KARDIOLOGICZNA 1100-224 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINIKA KARDIOLOGII I CHORÓB 4100-103 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 WEWNĘTRZNYCH Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000648/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.163.FMLeczenie chorych na czerniaka błony naczyniowej oka -gorlicki",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.163.FMLeczenie chorych na czerniaka błony naczyniowej oka -gorlicki",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA W GORLICACH, 063/100008"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000648_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "0871f47cbbbab729831ec9c16d2728fd70ad3b03",
+     "rozmiar": 248872,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000648_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "416bb950545d378f6d15c2b810aa75299615d7fa",
+     "rozmiar": 244248,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+  },
+  {
+   "numer": "06-26-000647/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.148.Leczenie chorych na raka endometrium-TARNÓW",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.148.Leczenie chorych na raka endometrium-TARNÓW",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL WOJEWÓDZKI IM.ŚW.ŁUKASZA SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W TARNOWIE, 065/100186"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000647_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c33471527f78c263ffc171ce74116a6c8c6eb960",
+     "rozmiar": 248790,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000647_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "bea594f942513c4a29bda03402c49194e9d248d2",
+     "rozmiar": 244311,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL WOJEWÓDZKI IM.ŚW.ŁUKASZA SAMODZIELNY Tarnów Lwowska 178a SPECJALISTYCZNA PORADNIA 1240-055 PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W TARNOWIE, ONKOLOGICZNA Tarnów ul. 065/100186 Lwowska 178a 2 SZPITAL WOJEWÓDZKI IM.ŚW.ŁUKASZA SAMODZIELNY Tarnów Lwowska 178a ODDZIAŁ ONKOLOGII KLINICZNEJ 4240-017 PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W TARNOWIE, Z PODODDZIAŁEM 065/100186 CHEMIOTERAPII Tarnów ul. Lwowska 178a"
+  },
+  {
+   "numer": "06-26-000646/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.57.Leczenie pacjentów ze spastycznością kończyn-Małopolskie",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.57.Leczenie pacjentów ze spastycznością kończyn-Małopolskie",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W KRAKOWIE, 061/100064",
+    "Wojewódzki Szpital Rehabilitacyjny im.dr S. Jasińskiego w Zakopanem, 064/100024",
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019",
+    "SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W KRAKOWIE, 061/100128",
+    "Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, 061/100009",
+    "SCANMED SPÓŁKA AKCYJNA, 061/200028",
+    "ZESPÓŁ OPIEKI ZDROWOTNEJ W OŚWIĘCIMIU, 061/100213",
+    "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka z ograniczoną odpowiedzialnością, 061/200324",
+    "SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W PROSZOWICACH, 061/100025",
+    "SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, 061/100005",
+    "PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA PAWŁA II W NOWYM TARGU, 064/100005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000646_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "985fe9d1b7bba1640e197d53b0bc4dbdd4b9683b",
+     "rozmiar": 249000,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000646_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "ff3efadb5e6ea42932dc13e2f965428c7de211b3",
+     "rozmiar": 281482,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 ODDZIAŁ REHABILITACJI 4300-060 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 OGÓLNOUSTROJOWEJ STACJONARNEJ Kraków-Krowodrza al. Modrzewiowa 22 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 ODDZIAŁ NEUROLOGICZNY 4220-005 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 3 Wojewódzki Szpital Rehabilitacyjny im.dr S. Jasińskiego w Zakopane Ciągłówka 9 Oddział rehabilitacji neurologicznej 4306-016 Zakopanem, 064/100024 ZAKOPANE ul. Ciągłówka 9 4 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 5 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 6 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 7 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 GABINETY REHABILITACYJNE 2300-021 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 Kraków-Krowodrza al. Modrzewiowa 22 8 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 PODODDZIAŁ REHABILITACJI 4306-016 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 NEUROLOGICZNEJ Kraków-Krowodrza al. Modrzewiowa 22 9 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 10 SCANMED SPÓŁKA AKCYJNA, 061/200028 Warszawa Stefana Okrzei 1a Oddział kliniczny rehabilitacji 4306-256 neurologicznej Kraków-Podgórze ul. Adama Bochenka 12 11 ZESPÓŁ OPIEKI ZDROWOTNEJ W OŚWIĘCIMIU, 061/100213 Oświęcim Wysokie Brzegi 4 PORADNIA REHABILITACYJNA 1300-037 Oświęcim ul. Wysokie Brzegi 4 12 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 13 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 14 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 15 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 PORADNIA NEUROLOGICZNA "
+  },
+  {
+   "numer": "06-26-000645/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.101.Leczenie pacjentów z zaburzeniami lipidowymi-oświęcimski",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.101.Leczenie pacjentów z zaburzeniami lipidowymi-oświęcimski",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "G.V.M. CARINT SPÓŁKA Z OGRANICZONA ODPOWIEDZIALNOŚCIĄ, 061/200284"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000645_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "7e5065f52f5587332389016ba84d23b656571e06",
+     "rozmiar": 248820,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000645_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "ee54a834cbaa01427a9aececed33292130dbc587",
+     "rozmiar": 244224,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 G.V.M. CARINT SPÓŁKA Z OGRANICZONA Kraków płk. Władysława PORADNIA KARDIOLOGICZNA 1100-099 ODPOWIEDZIALNOŚCIĄ, 061/200284 Beliny-Prażmowskiego 60 Oświęcim ul. Wysokie Brzegi 4 2 G.V.M. CARINT SPÓŁKA Z OGRANICZONA Kraków płk. Władysława ODDZIAŁ KARDIOLOGII Oświęcim 4100-019 ODPOWIEDZIALNOŚCIĄ, 061/200284 Beliny-Prażmowskiego 60 ul. Wysokie Brzegi 4"
+  },
+  {
+   "numer": "06-26-000644/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.59.Leczenie czerniaka skóry lub błon śluzowych-Nowy Sącz",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.59.Leczenie czerniaka skóry lub błon śluzowych-Nowy Sącz",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO W NOWYM SĄCZU, 063/100009"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000644_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ba9d0642adf0ade15b58cf370c3d8f0f87c92de3",
+     "rozmiar": 248892,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000644_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "f0de96c070b6e5f8e1d956c4be456d8c5899cb2e",
+     "rozmiar": 244196,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-098 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA ONKOLOGICZNA 1240-039 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5"
+  },
+  {
+   "numer": "06-26-000643/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.90.Leczenie zaburzeń motorycznych w przebiegu Parkinsona -Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.90.Leczenie zaburzeń motorycznych w przebiegu Parkinsona -Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, 061/100009",
+    "KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA PAWŁA II, 061/100010",
+    "SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, 061/100005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000643_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "3b9b045079fee24a052705b701ade1cede210402",
+     "rozmiar": 248937,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000643_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "aefa3af25584bc35d54c14222aa492eb380d1736",
+     "rozmiar": 250102,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 2 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 3 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA NEUROLOGICZNA 1220-020 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 5 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ NEUROLOGII 4220-005 061/100005 Kraków-Śródmieście ul. Skarbowa 1 6 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37"
+  },
+  {
+   "numer": "06-26-000642/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.107.Leczenie przewlekłej pokrzywki spontanicznej -Rabka-Zdrój",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.107.Leczenie przewlekłej pokrzywki spontanicznej -Rabka-Zdrój",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rudników w Rabce Zdroju, 064/100036"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000642_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "82e60ca1d1cbe9163a0545dbf03f38696f07869e",
+     "rozmiar": 248881,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000642_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "aa2c3790f1d354825ab23e1cdffb7ac003355af4",
+     "rozmiar": 242231,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B"
+  },
+  {
+   "numer": "06-26-000641/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.44.Leczenie chorych z ciężką postacią astmy-Dąbrowa Tarnowska",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.44.Leczenie chorych z ciężką postacią astmy-Dąbrowa Tarnowska",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "ZESPÓŁ OPIEKI ZDROWOTNEJ W DĄBROWIE TARNOWSKIEJ, 065/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000641_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "8ec1901255aaf11b4808fbd97a9ca39e4e347e6d",
+     "rozmiar": 248847,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000641_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "b1fe84573eabfeffe5a7d1709146048bd83a8ef2",
+     "rozmiar": 244191,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 ZESPÓŁ OPIEKI ZDROWOTNEJ W DĄBROWIE Dąbrowa Tarnowska Szpitalna 1 ODDZIAŁ PULMONOLOGII 4272-065 TARNOWSKIEJ, 065/100019 Dąbrowa Tarnowska ul. Szpitalna 1 2 ZESPÓŁ OPIEKI ZDROWOTNEJ W DĄBROWIE Dąbrowa Tarnowska Szpitalna 1 PORADNIA CHORÓB PŁUC I 1270-038 TARNOWSKIEJ, 065/100019 GRUŹLICY DLA DOROSŁYCH Dąbrowa Tarnowska ul. Szpitalna 1"
+  },
+  {
+   "numer": "06-26-000640/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.35.Leczenie chorych z łuszczycowym zapaleniem stawów (ŁZS)-Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.35.Leczenie chorych z łuszczycowym zapaleniem stawów (ŁZS)-Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000640_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ecbb91d29c71ea4bd5b7e19a35ba201316fd6bae",
+     "rozmiar": 249788,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000640_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0fbe04f3a34609eca3b5b1ab62884833e0b13758",
+     "rozmiar": 244528,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000639/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.6.Leczenie chorych na raka płuca-Proszowice",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.6.Leczenie chorych na raka płuca-Proszowice",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W PROSZOWICACH, 061/100025"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000639_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "b1d26f2656087f068060149b946030f219abd72a",
+     "rozmiar": 248926,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000639_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "1fbd25ca5f05ebe3b5b8550772b5809a31731b4f",
+     "rozmiar": 244453,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA GRUŹLICY I CHORÓB 1270-030 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W PŁUC Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 2 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 ODDZIAŁ PULMONOLOGICZNO - 4272-063 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W INTERNISTYCZNY Proszowice ul. PROSZOWICACH, 061/100025 Mikołaja Kopernika 13"
+  },
+  {
+   "numer": "06-26-000638/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert- program lekowy B.148.Leczenie chorych na raka endometrium -Kraków",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.07.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "B.148.Leczenie chorych na raka endometrium -Kraków",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000638_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "9398ed3f29ae94abb0d08c357402f41da2d10348",
+     "rozmiar": 248790,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000638_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "a9410a343c0578bd3b99f968c7c2a89012bec0db",
+     "rozmiar": 244311,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+  },
+  {
+   "numer": "06-26-000465/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert B.176 LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE (ICD-10: G12.2)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "16.02.2026 - 31.12.2030",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "Konkurs ofert B.176 LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE (ICD-10: G12.2)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014",
+    "5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019",
+    "KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA PAWŁA II, 061/100010",
+    "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka z ograniczoną odpowiedzialnością, 061/200324",
+    "Szpital Powiatowy w Chrzanowie, 061/100007",
+    "Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, 061/100009",
+    "SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, 061/100005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000465_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d079f5c121ed39f86ad303989bd216b4219be640",
+     "rozmiar": 248757,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000465_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "e36bb15f216c1150df10a7789a020caea9ea6abc",
+     "rozmiar": 261387,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Neurologii Kraków 4220-738 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 3 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 7 Szpital Powiatowy w Chrzanowie, 061/100007 Chrzanów Topolowa 16 Oddział Neurologiczny z 4220-075 Pododdziałem Udarowym Chrzanów ul. Topolowa 16 8 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ NEUROLOGII 4220-004 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37 9 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 10 Szpital Powiatowy w Chrzanowie, 061/100007 Chrzanów Topolowa 16 PORADNIA NEUROLOGICZNA 1220-061 Chrzanów ul. Topolowa 16 11 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA NEUROLOGICZNA 1220-020 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 12 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ NEUROLOGII 4220-005 061/100005 Kraków-Śródmieście ul. Skarbowa 1 13 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 PORADNIA NEUROLOGICZNA 1220-054 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Kraków-Śródmieście ul. ul. Botaniczna 3 14 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37"
+  },
+  {
+   "numer": "06-26-000464/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert B.177 LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA (ICD-10: C71)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "16.02.2026 - 31.12.2030",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "Konkurs ofert B.177 LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA (ICD-10: C71)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000464_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f344b6f46b670f75aef45182490194e8ceff3cb9",
+     "rozmiar": 248861,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000464_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "60e002dc2a74965dad1a5b6ac92daa51c8e1f998",
+     "rozmiar": 243054,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 PORADNIA ONKOLOGII I 1249-130 HEMATOLOGII DZIECIĘCEJ Kraków-Podgórze ul. Wielicka 265 2 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 ODDZIAŁ ONKOLOGII I 4249-020 HEMATOLOGII Kraków-Podgórze ul. Wielicka 265"
+  },
+  {
+   "numer": "06-26-000460/LSZ/03/5/03.0000.452.02/03",
+   "status": "Rozstrzygnięte",
+   "opis": "Rokowania B.152 FM Leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.01.2026 - 31.12.2030",
+   "rok": 2026,
+   "ow": "06",
+   "woj": "małopolskie",
+   "program": "Rokowania B.152 FM Leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW06/06_26_000460_LSZ_03_5_03_0000_452_02_03/Ogoszenie_postepowania.pdf",
+     "sha1": "e501884100e26171575cdd1c7a90ffb5e05c8812",
+     "rozmiar": 249914,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW06/06_26_000460_LSZ_03_5_03_0000_452_02_03/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "74aaee0535849c032780fe4b8d1d6509a4af738e",
+     "rozmiar": 242993,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 ODDZIAŁ PEDIATRII I 4051-024 GASTROENTEROLOGII Kraków-Podgórze ul. Wielicka 265 2 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 PORADNIA 1051-091 GASTROENTEROLOGICZNA Kraków-Podgórze ul. Wielicka 265"
+  }
+ ]
+}

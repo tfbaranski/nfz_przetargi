@@ -5,8 +5,8 @@
  "url": "https://aplikacje.nfz-kielce.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T20:46:57+01:00",
- "ostatnia_proba": "2026-12-09T20:46:57+01:00",
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
  "liczba": 13,
  "records": [
   {
@@ -19,13 +19,6 @@
    "okres": "2027-01-01 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-27-000018/SZP/03/5/03.0000.483.02/01 (2026-12-01)",
@@ -42,10 +35,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.183",
-   "program_kod_nfz": "03.0000.483.02",
-   "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-27-000017/SZP/03/5/03.0000.482.02/01",
@@ -57,13 +53,6 @@
    "okres": "2027-01-01 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-27-000017/SZP/03/5/03.0000.482.02/01 (2026-12-01)",
@@ -80,10 +69,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.182",
-   "program_kod_nfz": "03.0000.482.02",
-   "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-27-000016/SZP/03/5/03.0000.481.02/01",
@@ -95,13 +87,6 @@
    "okres": "2027-01-01 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-27-000016/SZP/03/5/03.0000.481.02/01 (2026-12-01)",
@@ -118,10 +103,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.181",
-   "program_kod_nfz": "03.0000.481.02",
-   "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-27-000015/SZP/03/5/03.0000.480.02/01",
@@ -133,13 +121,6 @@
    "okres": "2027-01-01 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNE’A",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-27-000015/SZP/03/5/03.0000.480.02/01 (2026-12-01)",
@@ -156,10 +137,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.180",
-   "program_kod_nfz": "03.0000.480.02",
-   "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNEA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-26-000096/SZP/03/5/03.0000.479.02/01",
@@ -171,13 +155,6 @@
    "okres": "2026-10-01 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-26-000096/SZP/03/5/03.0000.479.02/01 (2026-08-24)",
@@ -194,10 +171,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.179",
-   "program_kod_nfz": "03.0000.479.02",
-   "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-26-000080/SZP/03/5/03.0000.457.02/01",
@@ -257,13 +237,6 @@
    "okres": "2026-05-15 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE CHORYCH Z UOGÓLNIONĄ POSTACIĄ MIASTENII",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-26-000065/SZP/03/5/03.0000.457.02/01 (2026-04-14)",
@@ -280,10 +253,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.157",
-   "program_kod_nfz": "03.0000.457.02",
-   "program_nazwa_mz": "Leczenie chorych z uogólnioną postacią miastenii",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE CHORYCH Z UOGÓLNIONĄ POSTACIĄ MIASTENII",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-26-000050/SZP/03/5/03.0000.478.02/01",
@@ -295,13 +271,6 @@
    "okres": "2026-04-01 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-26-000050/SZP/03/5/03.0000.478.02/01 (2026-02-26)",
@@ -318,10 +287,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.178",
-   "program_kod_nfz": "03.0000.478.02",
-   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-26-000049/SZP/03/5/03.0000.473.02/01",
@@ -333,13 +305,6 @@
    "okres": "2026-04-01 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-26-000049/SZP/03/5/03.0000.473.02/01 (2026-02-26)",
@@ -356,10 +321,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.173",
-   "program_kod_nfz": "03.0000.473.02",
-   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-26-000048/SZP/03/5/03.0000.375.02/01",
@@ -419,13 +387,6 @@
    "okres": "2026-01-01 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "13",
-   "woj": "świętokrzyskie",
-   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
-   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 13-26-000022/SZP/03/5/03.0000.477.02/01 (2025-11-19)",
@@ -442,10 +403,13 @@
      "typ": "zip"
     }
    ],
-   "program_nr": "B.177",
-   "program_kod_nfz": "03.0000.477.02",
-   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
-   "program_dopasowanie": "kod w numerze"
+   "ow": "13",
+   "woj": "świętokrzyskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
+   "wynik": [],
+   "wynik_pobrany": false
   },
   {
    "numer": "13-26-000021/SZP/03/5/03.0000.476.02/01",

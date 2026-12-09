@@ -1,0 +1,706 @@
+{
+ "ow": "07",
+ "woj": "mazowieckie",
+ "system": "ap-pubpst",
+ "url": "https://snrl.nfz-warszawa.pl/ap-pubpst/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 18,
+ "records": [
+  {
+   "numer": "07-27-000012/SZP/03/5/03.0000.475.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-26",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2027-02-15 - 2031-12-31",
+   "rok": 2027,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-27-000012/SZP/03/5/03.0000.475.02/01 (2026-11-26)",
+     "plik": "pliki/OW07/07_27_000012_SZP_03_5_03_0000_475_02_01/Ogoszenie_postepowania_nr_07_27_000012_SZP_03_5_03_0000_475_.rtf",
+     "sha1": "cf8093f58b58c6d18c3f8168dd15b21e4295cd0f",
+     "rozmiar": 64463,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-27-000012/SZP/03/5/03.0000.475.02/01 (2026-11-26)",
+     "plik": "pliki/OW07/07_27_000012_SZP_03_5_03_0000_475_02_01/Plik_zpo_do_postepowania_nr_07_27_000012_SZP_03_5_03_0000_47.zip",
+     "sha1": "7ae1ba2a6a6e7f9f96c8246cc854bdd29b180b21",
+     "rozmiar": 34970,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-27-000011/SZP/03/5/03.0000.374.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-26",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2027-02-15 - 2031-12-31",
+   "rok": 2027,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO ZAKRZEPOWO-ZATOROWEGO NADCIŚNIENIA PŁUCNEGO (CTEPH)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-27-000011/SZP/03/5/03.0000.374.02/01 (2026-11-26)",
+     "plik": "pliki/OW07/07_27_000011_SZP_03_5_03_0000_374_02_01/Ogoszenie_postepowania_nr_07_27_000011_SZP_03_5_03_0000_374_.rtf",
+     "sha1": "7d7d6850a46dab72f5246b45aeb29f4e2b0b72db",
+     "rozmiar": 64535,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-27-000011/SZP/03/5/03.0000.374.02/01 (2026-11-26)",
+     "plik": "pliki/OW07/07_27_000011_SZP_03_5_03_0000_374_02_01/Plik_zpo_do_postepowania_nr_07_27_000011_SZP_03_5_03_0000_37.zip",
+     "sha1": "5fcd762880886621f54d039d2364b4dad1c994da",
+     "rozmiar": 34877,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-27-000010/SZP/03/5/03.0000.483.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2027-01-29 - 2031-12-31",
+   "rok": 2027,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-27-000010/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000010_SZP_03_5_03_0000_483_02_01/Ogoszenie_postepowania_nr_07_27_000010_SZP_03_5_03_0000_483_.rtf",
+     "sha1": "a02497417cb55a7ef8caf74fd0359a3b1a3937d7",
+     "rozmiar": 63915,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-27-000010/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000010_SZP_03_5_03_0000_483_02_01/Plik_zpo_do_postepowania_nr_07_27_000010_SZP_03_5_03_0000_48.zip",
+     "sha1": "e024ed80d7c44abfd6006a3ad2670b4918c64c15",
+     "rozmiar": 34303,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-27-000009/SZP/03/5/03.0000.482.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2027-01-29 - 2031-12-31",
+   "rok": 2027,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-27-000009/SZP/03/5/03.0000.482.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000009_SZP_03_5_03_0000_482_02_01/Ogoszenie_postepowania_nr_07_27_000009_SZP_03_5_03_0000_482_.rtf",
+     "sha1": "fd63c423c14846a330ac8b52ae0165d1eea5f8d1",
+     "rozmiar": 63879,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-27-000009/SZP/03/5/03.0000.482.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000009_SZP_03_5_03_0000_482_02_01/Plik_zpo_do_postepowania_nr_07_27_000009_SZP_03_5_03_0000_48.zip",
+     "sha1": "83a1955b8c3172b9f392652b2c1cfd65ceab7236",
+     "rozmiar": 35614,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-27-000008/SZP/03/5/03.0000.481.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2027-01-29 - 2031-12-31",
+   "rok": 2027,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-27-000008/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000008_SZP_03_5_03_0000_481_02_01/Ogoszenie_postepowania_nr_07_27_000008_SZP_03_5_03_0000_481_.rtf",
+     "sha1": "b7d69fd80c39e2345a08c828eb2784a4f51b21e1",
+     "rozmiar": 63935,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-27-000008/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000008_SZP_03_5_03_0000_481_02_01/Plik_zpo_do_postepowania_nr_07_27_000008_SZP_03_5_03_0000_48.zip",
+     "sha1": "eb50d0e7eba9521338018e4404ef954ccdb588ee",
+     "rozmiar": 35308,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-27-000007/SZP/03/5/03.0000.480.02/01",
+   "status": "Ogłoszone",
+   "data_publikacji": "2026-11-19",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2027-01-29 - 2031-12-31",
+   "rok": 2027,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-27-000007/SZP/03/5/03.0000.480.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000007_SZP_03_5_03_0000_480_02_01/Ogoszenie_postepowania_nr_07_27_000007_SZP_03_5_03_0000_480_.rtf",
+     "sha1": "687c6ac3e04ef5be92c1faacb142ae364f896a8c",
+     "rozmiar": 63883,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-27-000007/SZP/03/5/03.0000.480.02/01 (2026-11-19)",
+     "plik": "pliki/OW07/07_27_000007_SZP_03_5_03_0000_480_02_01/Plik_zpo_do_postepowania_nr_07_27_000007_SZP_03_5_03_0000_48.zip",
+     "sha1": "eaccd36a9b0a2b53da228483520a49e7751671b4",
+     "rozmiar": 35049,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-26-000124/SZP/03/5/03.0000.464.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-31",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2026-11-01 - 2031-09-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW Z ZAKRZEPOWĄ PLAMICĄ MAŁOPŁYTKOWĄ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "MAZOWIECKI SZPITAL SPECJALISTYCZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000124/SZP/03/5/03.0000.464.02/01 (2026-08-31)",
+     "plik": "pliki/OW07/07_26_000124_SZP_03_5_03_0000_464_02_01/Ogoszenie_postepowania_nr_07_26_000124_SZP_03_5_03_0000_464_.rtf",
+     "sha1": "54d1b7e687a669f5fb756f0effe02a36be9fcbc7",
+     "rozmiar": 62846,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000124/SZP/03/5/03.0000.464.02/01 (2026-08-31)",
+     "plik": "pliki/OW07/07_26_000124_SZP_03_5_03_0000_464_02_01/Plik_zpo_do_postepowania_nr_07_26_000124_SZP_03_5_03_0000_46.zip",
+     "sha1": "32623351a52323b5a392e63df3733400550a57a9",
+     "rozmiar": 34603,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 07-26-000124/SZP/03/5/03.0000.464.02/01 (2026-10-01)",
+     "plik": "pliki/OW07/07_26_000124_SZP_03_5_03_0000_464_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_07_26_000124_SZP_03_5_03.rtf",
+     "sha1": "ca1c3bc22b5b36e36fdb316343a453803cdf1a92",
+     "rozmiar": 54083,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|MAZOWIECKI SZPITAL SPECJALISTYCZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|26-617 RADOM ul. JULIANA ALEKSANDROWICZA 5|PORADNIA HEMATOLOGICZNA 26-617 RADOM ul. J. ALEKSANDROWICZA 5|78420| 2|MAZOWIECKI SZPITAL SPECJALISTYCZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|26-617 RADOM ul. JULIANA ALEKSANDROWICZA 5|ODDZIAŁ HEMATOLOGII 26-617 RADOM ul. J. ALEKSANDROWICZA 5|86344| 3|UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO|02-097 WARSZAWA ul. BANACHA 1A|PODODDZIAŁ KLINICZNY HEMATOLOGII I PEDIATRII 02-091 OCHOTA ul. ŻWIRKI I WIGURY 63A|84212| 4|UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO|02-097 WARSZAWA ul. BANACHA 1A|PORADNIA HEMATOLOGICZNA DLA DZIECI I MŁODZIEŻY 02-091 OCHOTA ul. ŻWIRKI I WIGURY 63A|84217|"
+  },
+  {
+   "numer": "07-26-000115/SZP/03/5/03.0000.451.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-04",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2026-10-09 - 2031-09-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SZPITAL BIELAŃSKI IM.KS.JERZEGO POPIEŁUSZKI SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ",
+    "UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO",
+    "WOJSKOWY INSTYTUT MEDYCZNY - PAŃSTWOWY INSTYTUT BADAWCZY"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000115/SZP/03/5/03.0000.451.02/01 (2026-08-04)",
+     "plik": "pliki/OW07/07_26_000115_SZP_03_5_03_0000_451_02_01/Ogoszenie_postepowania_nr_07_26_000115_SZP_03_5_03_0000_451_.rtf",
+     "sha1": "1f4dfd8e09b9a76a509c18b24bb4fcba3388b914",
+     "rozmiar": 63555,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000115/SZP/03/5/03.0000.451.02/01 (2026-08-04)",
+     "plik": "pliki/OW07/07_26_000115_SZP_03_5_03_0000_451_02_01/Plik_zpo_do_postepowania_nr_07_26_000115_SZP_03_5_03_0000_45.zip",
+     "sha1": "90f610fe840870432d70c8eadd09a52b90d3ad37",
+     "rozmiar": 34613,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 07-26-000115/SZP/03/5/03.0000.451.02/01 (2026-09-17)",
+     "plik": "pliki/OW07/07_26_000115_SZP_03_5_03_0000_451_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_07_26_000115_SZP_03_5_03.rtf",
+     "sha1": "0c06e507219de37fb588968862d2c6606704f34a",
+     "rozmiar": 56815,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL BIELAŃSKI IM.KS.JERZEGO POPIEŁUSZKI SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ|01-809 WARSZAWA ul. CEGŁOWSKA 80|SZPITAL BIELAŃSKI SPZOZ PRZYCHODNIA PRZYSZPITALNA PORADNIA ENDOKRYNOLOGICZNA 01-809 BIELANY ul. CEGŁOWSKA 80|37565| 2|SZPITAL BIELAŃSKI IM.KS.JERZEGO POPIEŁUSZKI SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ|01-809 WARSZAWA ul. CEGŁOWSKA 80|PODODDZIAŁ ENDOKRYNOLOGII 01-809 BIELANY ul. CEGŁOWSKA 80|45549| 3|UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO|02-097 WARSZAWA ul. BANACHA 1A|PORADNIA ENDOKRYNOLOGICZNA 02-097 OCHOTA ul. STEFANA BANACHA 1A|44467| 4|UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO|02-097 WARSZAWA ul. BANACHA 1A|ODDZIAŁ KLINICZNY CHORÓB WEWNĘTRZNYCH I ENDOKRYNOLOGII 02-097 OCHOTA ul. STEFANA BANACHA 1A|45260| 5|WOJSKOWY INSTYTUT MEDYCZNY - PAŃSTWOWY INSTYTUT BADAWCZY|04-141 WARSZAWA ul. SZASERÓW 128|PORADNIA NEFROLOGICZNA 04-141 PRAGA-POŁUDNIE ul. SZASERÓW 128|42498| 6|WOJSKOWY INSTYTUT MEDYCZNY - PAŃSTWOWY INSTYTUT BADAWCZY|04-141 WARSZAWA ul. SZASERÓW 128|KLINIKA CHORÓB WEWNĘTRZNYCH, NEFROLOGII I DIALIZOTERAPII 04-141 PRAGA-POŁUDNIE ul. SZASERÓW 128|43517|"
+  },
+  {
+   "numer": "07-26-000114/SZP/03/5/03.0000.479.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-08-04",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2026-10-01 - 2031-09-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY KLINICZNY SZPITAL OKULISTYCZNY W WARSZAWIE",
+    "WOJSKOWY INSTYTUT MEDYCZNY - PAŃSTWOWY INSTYTUT BADAWCZY"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000114/SZP/03/5/03.0000.479.02/01 (2026-08-04)",
+     "plik": "pliki/OW07/07_26_000114_SZP_03_5_03_0000_479_02_01/Ogoszenie_postepowania_nr_07_26_000114_SZP_03_5_03_0000_479_.rtf",
+     "sha1": "c5d566cef58b1f8fdf45ec19eded5e675c3fdd42",
+     "rozmiar": 63570,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000114/SZP/03/5/03.0000.479.02/01 (2026-08-04)",
+     "plik": "pliki/OW07/07_26_000114_SZP_03_5_03_0000_479_02_01/Plik_zpo_do_postepowania_nr_07_26_000114_SZP_03_5_03_0000_47.zip",
+     "sha1": "9c3625f1f0c51652699ae8943c92e03010392e9b",
+     "rozmiar": 34669,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 07-26-000114/SZP/03/5/03.0000.479.02/01 (2026-09-09)",
+     "plik": "pliki/OW07/07_26_000114_SZP_03_5_03_0000_479_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_07_26_000114_SZP_03_5_03.rtf",
+     "sha1": "6f415b49237a9549daee258b60f7cd3d613a801d",
+     "rozmiar": 51783,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SAMODZIELNY PUBLICZNY KLINICZNY SZPITAL OKULISTYCZNY W WARSZAWIE|03-709 WARSZAWA ul. SIERAKOWSKIEGO 13|PORADNIA OKULISTYCZNA 03-709 WARSZAWA ul. SIERAKOWSKIEGO 13|107818| 2|WOJSKOWY INSTYTUT MEDYCZNY - PAŃSTWOWY INSTYTUT BADAWCZY|04-141 WARSZAWA ul. SZASERÓW 128|PORADNIA OKULISTYCZNA 04-141 PRAGA-POŁUDNIE ul. SZASERÓW 128|42506|"
+  },
+  {
+   "numer": "07-26-000106/SZP/03/5/03.0000.478.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-02-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat WARSZAWA",
+   "okres": "2026-04-15 - 2031-03-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "NARODOWY INSTYTUT ONKOLOGII IM. MARII SKŁODOWSKIEJ-CURIE - PAŃSTWOWY INSTYTUT BADAWCZY",
+    "PAŃSTWOWY INSTYTUT MEDYCZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI",
+    "UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000106/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000106_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_07_26_000106_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "1d4820ff256afc5e73ae334ba6e21f729911fb5f",
+     "rozmiar": 63892,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000106/SZP/03/5/03.0000.478.02/01 (2026-02-16)",
+     "plik": "pliki/OW07/07_26_000106_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_07_26_000106_SZP_03_5_03_0000_47.zip",
+     "sha1": "b9bfd892f2713bb2c99dc77bb4fdfa03c6ab2ab8",
+     "rozmiar": 34807,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 07-26-000106/SZP/03/5/03.0000.478.02/01 (2026-03-24)",
+     "plik": "pliki/OW07/07_26_000106_SZP_03_5_03_0000_478_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_07_26_000106_SZP_03_5_03.rtf",
+     "sha1": "7d125236f97e0918d97b1a71757dd0edc88bc611",
+     "rozmiar": 54635,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|NARODOWY INSTYTUT ONKOLOGII IM. MARII SKŁODOWSKIEJ-CURIE - PAŃSTWOWY INSTYTUT BADAWCZY|02-781 WARSZAWA ul. W.K. ROENTGENA 5|PORADNIA UROLOGICZNA 02-781 URSYNÓW ul. ROENTGENA 5|62485| 2|PAŃSTWOWY INSTYTUT MEDYCZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI|02-507 WARSZAWA ul. WOŁOSKA 137|PORADNIA UROLOGICZNA KLINIKI UROLOGII 02-507 MOKOTÓW ul. WOŁOSKA 137|42596| 3|PAŃSTWOWY INSTYTUT MEDYCZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI|02-507 WARSZAWA ul. WOŁOSKA 137|ODDZIAŁ UROLOGII LECZENIA JEDNEGO DNIA 02-507 MOKOTÓW ul. WOŁOSKA 137|110527| 4|UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO|02-097 WARSZAWA ul. BANACHA 1A|PORADNIA UROLOGICZNA 02-005 OCHOTA ul. WILLIAMA HEERLEINA LINDLEYA 4|43979|"
+  },
+  {
+   "numer": "07-26-000105/SZP/03/5/03.0000.478.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-02-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina SIEDLCE",
+   "okres": "2026-04-15 - 2031-03-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "MAZOWIECKI SZPITAL WOJEWÓDZKI IM. ŚW. JANA PAWŁA II W SIEDLCACH SP. Z O.O."
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000105/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000105_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_07_26_000105_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "55f884ba48b99c523699d63b8871846f87461a60",
+     "rozmiar": 63891,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000105/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000105_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_07_26_000105_SZP_03_5_03_0000_47.zip",
+     "sha1": "318e7e219833a3363087f55d3d2edfb6c6b84389",
+     "rozmiar": 34801,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 07-26-000105/SZP/03/5/03.0000.478.02/01 (2026-03-24)",
+     "plik": "pliki/OW07/07_26_000105_SZP_03_5_03_0000_478_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_07_26_000105_SZP_03_5_03.rtf",
+     "sha1": "f67791f73f198124b966c5d0b58319b78ec1c714",
+     "rozmiar": 51544,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|MAZOWIECKI SZPITAL WOJEWÓDZKI IM. ŚW. JANA PAWŁA II W SIEDLCACH SP. Z O.O.|08-110 SIEDLCE ul. PONIATOWSKIEGO 26|PORADNIA UROLOGICZNA 08-110 SIEDLCE ul. PONIATOWSKIEGO 26|64098|"
+  },
+  {
+   "numer": "07-26-000104/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina RADOM",
+   "okres": "2026-04-15 - 2031-03-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000104/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000104_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_07_26_000104_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "c59f8e88f752c81dbfee151758c61920111adbf8",
+     "rozmiar": 63889,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000104/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000104_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_07_26_000104_SZP_03_5_03_0000_47.zip",
+     "sha1": "b58149e52992ec2c562e46428ddb5ba78fa885b4",
+     "rozmiar": 34802,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-26-000103/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina PŁOCK",
+   "okres": "2026-04-15 - 2031-03-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000103/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000103_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_07_26_000103_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "80b15c3db25fd505819f6990f18c1e8d6c3af5a1",
+     "rozmiar": 63889,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000103/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000103_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_07_26_000103_SZP_03_5_03_0000_47.zip",
+     "sha1": "bb385731106a0cfad6a895270ddaf7bfce017733",
+     "rozmiar": 34808,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-26-000102/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina OSTROŁĘKA",
+   "okres": "2026-04-15 - 2031-03-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000102/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000102_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_07_26_000102_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "676fb0b29a70143a2d13fba15feb2272b82a3976",
+     "rozmiar": 63893,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000102/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000102_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_07_26_000102_SZP_03_5_03_0000_47.zip",
+     "sha1": "3dfc3accbc81e37a63aa2dc27f09efdfb9d792c4",
+     "rozmiar": 34809,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-26-000101/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-02-12",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Gmina CIECHANÓW",
+   "okres": "2026-04-15 - 2031-03-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000101/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000101_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_07_26_000101_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "89f688892479de4f9be3cd274cbc284d1b657587",
+     "rozmiar": 63893,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000101/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
+     "plik": "pliki/OW07/07_26_000101_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_07_26_000101_SZP_03_5_03_0000_47.zip",
+     "sha1": "1c782ac6070258bb4df0b486eda8192cc419f52b",
+     "rozmiar": 34814,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-26-000035/SZP/03/5/03.0000.370.02/01",
+   "status": "Odwołane",
+   "data_publikacji": "2026-01-15",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2026-04-01 - 2031-03-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000035/SZP/03/5/03.0000.370.02/01 (2026-01-15)",
+     "plik": "pliki/OW07/07_26_000035_SZP_03_5_03_0000_370_02_01/Ogoszenie_postepowania_nr_07_26_000035_SZP_03_5_03_0000_370_.rtf",
+     "sha1": "583797dd53cb3609bc4ee0f94dfe25b6379d0617",
+     "rozmiar": 66047,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000035/SZP/03/5/03.0000.370.02/01 (2026-01-15)",
+     "plik": "pliki/OW07/07_26_000035_SZP_03_5_03_0000_370_02_01/Plik_zpo_do_postepowania_nr_07_26_000035_SZP_03_5_03_0000_37.zip",
+     "sha1": "4cdf9c39df2e9190158cb08ef6efc284d5c708a7",
+     "rozmiar": 33628,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "07-26-000011/SZP/03/5/03.0000.477.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-11-06",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2026-01-13 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "INSTYTUT \"POMNIK - CENTRUM ZDROWIA DZIECKA\"",
+    "UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000011/SZP/03/5/03.0000.477.02/01 (2025-11-06)",
+     "plik": "pliki/OW07/07_26_000011_SZP_03_5_03_0000_477_02_01/Ogoszenie_postepowania_nr_07_26_000011_SZP_03_5_03_0000_477_.rtf",
+     "sha1": "5b6402199c8760fcc86faa60eb46dc8bc72bce05",
+     "rozmiar": 63798,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000011/SZP/03/5/03.0000.477.02/01 (2025-11-06)",
+     "plik": "pliki/OW07/07_26_000011_SZP_03_5_03_0000_477_02_01/Plik_zpo_do_postepowania_nr_07_26_000011_SZP_03_5_03_0000_47.zip",
+     "sha1": "cab8f0da674e88a1876ade92ca0dbcee5fb8a381",
+     "rozmiar": 35571,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 07-26-000011/SZP/03/5/03.0000.477.02/01 (2025-12-19)",
+     "plik": "pliki/OW07/07_26_000011_SZP_03_5_03_0000_477_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_07_26_000011_SZP_03_5_03.rtf",
+     "sha1": "cac11537d31d3da9aa71b6405a653a6674aa831a",
+     "rozmiar": 53995,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|INSTYTUT \"POMNIK - CENTRUM ZDROWIA DZIECKA\"|04-730 WARSZAWA ul. AL.DZIECI POLSKICH 20|ODDZIAŁ ONKOLOGII 04-730 WAWER ul. ALEJA DZIECI POLSKICH 20|36037| 2|INSTYTUT \"POMNIK - CENTRUM ZDROWIA DZIECKA\"|04-730 WARSZAWA ul. AL.DZIECI POLSKICH 20|PORADNIA ONKOLOGICZNA DZIECI I MŁODZIEŻY 04-730 WAWER ul. ALEJA DZIECI POLSKICH 20|37871| 3|UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO|02-097 WARSZAWA ul. BANACHA 1A|PORADNIA ONKOLOGICZNA 02-097 OCHOTA ul. STEFANA BANACHA 1A|45174| 4|UNIWERSYTECKIE CENTRUM KLINICZNE WARSZAWSKIEGO UNIWERSYTETU MEDYCZNEGO|02-097 WARSZAWA ul. BANACHA 1A|ODDZIAŁ KLINICZNY ONKOLOGII 02-097 OCHOTA ul. STEFANA BANACHA 1A|53275|"
+  },
+  {
+   "numer": "07-26-000010/SZP/03/5/03.0000.476.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-11-06",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo MAZOWIECKIE",
+   "okres": "2026-01-13 - 2027-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "MAZOWIECKI SZPITAL BRÓDNOWSKI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "MAZOWIECKI SZPITAL WOJEWÓDZKI IM. ŚW. JANA PAWŁA II W SIEDLCACH SP. Z O.O.",
+    "PAŃSTWOWY INSTYTUT MEDYCZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI",
+    "SZPITAL BIELAŃSKI IM.KS.JERZEGO POPIEŁUSZKI SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ",
+    "WOJEWÓDZKI SZPITAL ZESPOLONY W PŁOCKU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 07-26-000010/SZP/03/5/03.0000.476.02/01 (2025-11-06)",
+     "plik": "pliki/OW07/07_26_000010_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_07_26_000010_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "e4fe1af9c9236d7eb5116f85debc00fd03460793",
+     "rozmiar": 63798,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 07-26-000010/SZP/03/5/03.0000.476.02/01 (2025-11-06)",
+     "plik": "pliki/OW07/07_26_000010_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_07_26_000010_SZP_03_5_03_0000_47.zip",
+     "sha1": "6ef5f9816c4d673c26724223201fa95182eac57f",
+     "rozmiar": 34815,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 07-26-000010/SZP/03/5/03.0000.476.02/01 (2025-12-19)",
+     "plik": "pliki/OW07/07_26_000010_SZP_03_5_03_0000_476_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_07_26_000010_SZP_03_5_03.rtf",
+     "sha1": "86bd236be4fa49ef65042ce8a7a7250ef945af6f",
+     "rozmiar": 60244,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|MAZOWIECKI SZPITAL BRÓDNOWSKI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|03-242 WARSZAWA ul. LUDWIKA KONDRATOWICZA 8/-|ZESPÓŁ ODDZIAŁÓW NEUROLOGII (ODDZIAŁ NEUROLOGII) 03-242 WARSZAWA ul. KONDRATOWICZA 8|63969| 2|MAZOWIECKI SZPITAL BRÓDNOWSKI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|03-242 WARSZAWA ul. LUDWIKA KONDRATOWICZA 8/-|PORADNIA NEUROLOGICZNA 03-242 WARSZAWA ul. KONDRATOWICZA 8|63992| 3|MAZOWIECKI SZPITAL WOJEWÓDZKI IM. ŚW. JANA PAWŁA II W SIEDLCACH SP. Z O.O.|08-110 SIEDLCE ul. PONIATOWSKIEGO 26|ODDZIAŁ NEUROLOGICZNY Z PODODDZIAŁEM UDAROWYM 08-110 SIEDLCE ul. PONIATOWSKIEGO 26|64058| 4|MAZOWIECKI SZPITAL WOJEWÓDZKI IM. ŚW. JANA PAWŁA II W SIEDLCACH SP. Z O.O.|08-110 SIEDLCE ul. PONIATOWSKIEGO 26|PORADNIA NEUROLOGICZNA 08-110 SIEDLCE ul. PONIATOWSKIEGO 26|64090| 5|PAŃSTWOWY INSTYTUT MEDYCZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI|02-507 WARSZAWA ul. WOŁOSKA 137|PORADNIA NEUROLOGICZNA KLINIKI NEUROLOGII 02-507 MOKOTÓW ul. WOŁOSKA 137|33659| 6|PAŃSTWOWY INSTYTUT MEDYCZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI|02-507 WARSZAWA ul. WOŁOSKA 137|KLINIKA NEUROLOGII 02-507 MOKOTÓW ul. WOŁOSKA 137|39267| 7|SZPITAL BIELAŃSKI IM.KS.JERZEGO POPIEŁUSZKI SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ|01-809 WARSZAWA ul. CEGŁOWSKA 80|SZPITAL BIELAŃSKI SPZOZ PRZYCHODNIA PRZYSZPITALNA PORADNIA NEUROLOGICZNA 01-809 BIELANY ul. CEGŁOWSKA 80|37589| 8|SZPITAL BIELAŃSKI IM.KS.JERZEGO POPIEŁUSZKI SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ|01-809 WARSZAWA ul. CEGŁOWSKA 80|ODDZIAŁ NEUROLOGICZNY 01-809 BIELANY ul. CEGŁOWSKA 80|46046| 9|WOJEWÓDZKI SZPITAL ZESPOLONY W PŁOCKU|09-400 PŁOCK ul. MEDYCZNA 19|PORADNIA NEUROLOGICZNA 09-400 PŁOCK ul. MEDYCZNA 19|34850| 10|WOJEWÓDZKI SZPITAL ZESPOLONY W PŁOCKU|09-400 PŁOCK ul. MEDYCZNA 19|KLINICZNY ODDZIAŁ NEUROLOGICZNY (W TYM KOM. 121-PODODDZIAŁ UDAROWY) 09-400 PŁOCK ul. MEDYCZNA 19|35800|"
+  }
+ ]
+}

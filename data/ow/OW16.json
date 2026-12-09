@@ -1,0 +1,258 @@
+{
+ "ow": "16",
+ "woj": "zachodniopomorskie",
+ "system": "ap-pubpst",
+ "url": "https://szoi.nfz-szczecin.pl/ap-pubpst/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 6,
+ "records": [
+  {
+   "numer": "16-26-000026/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-04-08",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów SUBREGION KOSZALIŃSKI - GRUPA lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "16",
+   "woj": "zachodniopomorskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 16-26-000026/SZP/03/5/03.0000.478.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000026_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_16_26_000026_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "bbd20750cdf4d2ad31883d3b533247e02c06084f",
+     "rozmiar": 80500,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 16-26-000026/SZP/03/5/03.0000.478.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000026_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_16_26_000026_SZP_03_5_03_0000_47.zip",
+     "sha1": "336528d241f667855e8f7c866760199101b6da1a",
+     "rozmiar": 33405,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "16-26-000025/SZP/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "data_publikacji": "2026-04-08",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Grupa powiatów SUBREGION SZCZECIŃSKI - GRUPA lista powiatów",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "16",
+   "woj": "zachodniopomorskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 16-26-000025/SZP/03/5/03.0000.478.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000025_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_16_26_000025_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "648004f613117fbc74635b925a69c16e45c9da71",
+     "rozmiar": 80545,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 16-26-000025/SZP/03/5/03.0000.478.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000025_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_16_26_000025_SZP_03_5_03_0000_47.zip",
+     "sha1": "584f8d134a33df21d8fec5507bf84d2c1fd4646f",
+     "rozmiar": 33412,
+     "typ": "zip"
+    }
+   ]
+  },
+  {
+   "numer": "16-26-000024/SZP/03/5/03.0000.476.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-04-08",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo ZACHODNIOPOMORSKIE",
+   "okres": "2026-07-01 - 2031-06-30",
+   "rok": 2026,
+   "opis": "",
+   "ow": "16",
+   "woj": "zachodniopomorskie",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 16-26-000024/SZP/03/5/03.0000.476.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000024_SZP_03_5_03_0000_476_02_01/Ogoszenie_postepowania_nr_16_26_000024_SZP_03_5_03_0000_476_.rtf",
+     "sha1": "690542eaad093b11db22f18a5f6887d9539b2afd",
+     "rozmiar": 80335,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 16-26-000024/SZP/03/5/03.0000.476.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000024_SZP_03_5_03_0000_476_02_01/Plik_zpo_do_postepowania_nr_16_26_000024_SZP_03_5_03_0000_47.zip",
+     "sha1": "a158985c313aa971fb73ed48de0fd500f4e0850b",
+     "rozmiar": 34013,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 16-26-000024/SZP/03/5/03.0000.476.02/01 (2026-06-02)",
+     "plik": "pliki/OW16/16_26_000024_SZP_03_5_03_0000_476_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_16_26_000024_SZP_03_5_03.rtf",
+     "sha1": "ae43c50e3517e2e5700725998ff98adf11f5cba5",
+     "rozmiar": 53458,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|PORADNIA NEUROLOGICZNA 71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|9838| 2|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|11531|"
+  },
+  {
+   "numer": "16-26-000023/SZP/03/5/03.0000.477.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-04-08",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo ZACHODNIOPOMORSKIE",
+   "okres": "2026-06-01 - 2031-05-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "16",
+   "woj": "zachodniopomorskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 16-26-000023/SZP/03/5/03.0000.477.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000023_SZP_03_5_03_0000_477_02_01/Ogoszenie_postepowania_nr_16_26_000023_SZP_03_5_03_0000_477_.rtf",
+     "sha1": "f7c30b13da69c5c481a3e6a2b1d1c90dd5037b86",
+     "rozmiar": 80334,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 16-26-000023/SZP/03/5/03.0000.477.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000023_SZP_03_5_03_0000_477_02_01/Plik_zpo_do_postepowania_nr_16_26_000023_SZP_03_5_03_0000_47.zip",
+     "sha1": "a9c5bb4ba53531b7ab7e18a5a3c112cbc3359020",
+     "rozmiar": 35126,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 16-26-000023/SZP/03/5/03.0000.477.02/01 (2026-05-14)",
+     "plik": "pliki/OW16/16_26_000023_SZP_03_5_03_0000_477_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_16_26_000023_SZP_03_5_03.rtf",
+     "sha1": "5227523583026eb0146473f20eb18149f80ad037",
+     "rozmiar": 53490,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|PORADNIA ONKOLOGII I HEMATOLOGII DLA DZIECI 71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|9850| 2|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|KLINIKA PEDIATRII I HEMATO - ONKOLOGII DZIECIĘCEJ 71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|11541|"
+  },
+  {
+   "numer": "16-26-000022/SZP/03/5/03.0000.401.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2026-04-08",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo ZACHODNIOPOMORSKIE",
+   "okres": "2026-06-01 - 2031-05-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "16",
+   "woj": "zachodniopomorskie",
+   "program": "LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 16-26-000022/SZP/03/5/03.0000.401.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000022_SZP_03_5_03_0000_401_02_01/Ogoszenie_postepowania_nr_16_26_000022_SZP_03_5_03_0000_401_.rtf",
+     "sha1": "beac3261dadd0a063247f1e2e3ebe7eb8ab632de",
+     "rozmiar": 80324,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 16-26-000022/SZP/03/5/03.0000.401.02/01 (2026-04-08)",
+     "plik": "pliki/OW16/16_26_000022_SZP_03_5_03_0000_401_02_01/Plik_zpo_do_postepowania_nr_16_26_000022_SZP_03_5_03_0000_40.zip",
+     "sha1": "67268fcfe8c1d068470c2ec95aaf5f1e596e89db",
+     "rozmiar": 34239,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 16-26-000022/SZP/03/5/03.0000.401.02/01 (2026-05-14)",
+     "plik": "pliki/OW16/16_26_000022_SZP_03_5_03_0000_401_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_16_26_000022_SZP_03_5_03.rtf",
+     "sha1": "46d3aca677290eab28e9daed3dfc2154351d231b",
+     "rozmiar": 54033,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|KLINIKA PEDIATRII,ENDOKRYNOLOGII,DIABETOLOGII,CHORÓB METABOLICZNYCH I KARDIOLOGII WIEKU ROZWOJOWEGO 71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|11841| 2|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|PORADNIA METABOLICZNA 71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|17487|"
+  },
+  {
+   "numer": "16-26-000003/SZP/03/5/03.0000.447.02/01",
+   "status": "Rozstrzygnięte",
+   "data_publikacji": "2025-11-07",
+   "tryb": "Konkurs ofert",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Województwo ZACHODNIOPOMORSKIE",
+   "okres": "2026-01-01 - 2030-12-31",
+   "rok": 2026,
+   "opis": "",
+   "ow": "16",
+   "woj": "zachodniopomorskie",
+   "program": "LECZENIE CHORYCH NA DEPRESJĘ LEKOOPORNĄ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "MEDISON SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W KOSZALINIE",
+    "UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 16-26-000003/SZP/03/5/03.0000.447.02/01 (2025-11-07)",
+     "plik": "pliki/OW16/16_26_000003_SZP_03_5_03_0000_447_02_01/Ogoszenie_postepowania_nr_16_26_000003_SZP_03_5_03_0000_447_.rtf",
+     "sha1": "776cca0866804af13c16b9ae9cbb9eedad05a974",
+     "rozmiar": 60518,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 16-26-000003/SZP/03/5/03.0000.447.02/01 (2025-11-07)",
+     "plik": "pliki/OW16/16_26_000003_SZP_03_5_03_0000_447_02_01/Plik_zpo_do_postepowania_nr_16_26_000003_SZP_03_5_03_0000_44.zip",
+     "sha1": "118719b45ba74ee7284a047ec172d239d7bfa089",
+     "rozmiar": 33940,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 16-26-000003/SZP/03/5/03.0000.447.02/01 (2025-12-18)",
+     "plik": "pliki/OW16/16_26_000003_SZP_03_5_03_0000_447_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_16_26_000003_SZP_03_5_03.rtf",
+     "sha1": "cfa1378058f74cb1b7f84aad9f031eef40418eab",
+     "rozmiar": 55574,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|MEDISON SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W KOSZALINIE|75-601 KOSZALIN ul. ZWYCIĘSTWA 119|ODDZIAŁ PSYCHIATRYCZNY 75-950 KOSZALIN ul. SARZYŃSKA 9|36773| 2|MEDISON SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W KOSZALINIE|75-601 KOSZALIN ul. ZWYCIĘSTWA 119|PORADNIA ZDROWIA PSYCHICZNEGO - SARZYŃSKA 75-950 KOSZALIN ul. SARZYŃSKA 9|46854| 3|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|KLINIKA PSYCHIATRII Z ODDZIAŁEM DZIENNYM PSYCHIATRYCZNYM 77-460 SZCZECIN ul. BRONIEWSKIEGO 24/26|10663| 4|UNIWERSYTECKI SZPITAL KLINICZNY NR 1 IM. PROF. TADEUSZA SOKOŁOWSKIEGO PUM W SZCZECINIE|71-252 SZCZECIN ul. UNII LUBELSKIEJ 1|ODDZIAŁ DZIENNY PSYCHIATRYCZNY KLINIKI PSYCHIATRII 77-460 SZCZECIN ul. BRONIEWSKIEGO 24/26|22779|"
+  }
+ ]
+}

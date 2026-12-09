@@ -1,0 +1,551 @@
+{
+ "ow": "08",
+ "woj": "opolskie",
+ "system": "kamsoft",
+ "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO_WO/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 18,
+ "records": [
+  {
+   "numer": "08-26-000048/LSZ/03/5/03.0000.339.02/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.05.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000048_LSZ_03_5_03_0000_339_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "6bf38514ac9ce5bfdc08fa0a9f7ec9f045d79864",
+     "rozmiar": 256035,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000047/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.05.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000047_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f5ab8406eb4b0a91ffab222660a9c1276f3158d0",
+     "rozmiar": 255774,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW08/08_26_000047_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "b6dfe3f8e3aa6893c9d5dc0137c44ec292fee568",
+     "rozmiar": 242910,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26"
+  },
+  {
+   "numer": "08-26-000045/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.05.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Wojewódzki w Opolu spółka z ograniczoną odpowiedzialnością, 08R/10063"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000045_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "a4dbd773ea601eafea24c08bf74828af5555e7a4",
+     "rozmiar": 255424,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW08/08_26_000045_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "07248b588d3cffc315fecdd1e01511cfba3be7e9",
+     "rozmiar": 242665,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 Oddział Kliniczny Hematologii, 4070-087 odpowiedzialnością, 08R/10063 Onkologii Hematologicznej i Chorób Wewnętrznych Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA HEMATOLOGICZNA 1070-035 odpowiedzialnością, 08R/10063 Opole ul. Katowicka 64"
+  },
+  {
+   "numer": "08-26-000044/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.05.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000044_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f09d88741c994278235046ad3962825f759b8a83",
+     "rozmiar": 255935,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW08/08_26_000044_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "d90d649089c809ab08dae0716844c25a8c232b89",
+     "rozmiar": 242856,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26"
+  },
+  {
+   "numer": "08-26-000031/LSZ/03/5/03.0000.319.02/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000031_LSZ_03_5_03_0000_319_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "05ff376dadc5e2126e5b38f99fbe304d8fc4b59e",
+     "rozmiar": 255219,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW08/08_26_000031_LSZ_03_5_03_0000_319_02_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "7dd65216535210d13e3a7842a628ebf2c5ae676e",
+     "rozmiar": 238958,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000030/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000030_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1c683e5e2ab3ff1c9955d9a34d67db50b8e43e5c",
+     "rozmiar": 254949,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000029/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000029_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "b640cb903afeb3c2ac36531bfd3b7b75c36dd316",
+     "rozmiar": 254967,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000027/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000027_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1a620b1ae33c13e9b15367725da9b706d6223602",
+     "rozmiar": 255301,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000026/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI NA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI NA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000026_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f69915403fdd98463532e7ffb150d02055a4ddc8",
+     "rozmiar": 255300,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW08/08_26_000026_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "4e08b5e7f4526d8554f38398d34e55d399d52792",
+     "rozmiar": 238994,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000025/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000025_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "cce2005129d943041ad5159c415f73f99b1d2dd4",
+     "rozmiar": 254948,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW08/08_26_000025_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "dc5b014ba0e84039aede88c45b732993211733ac",
+     "rozmiar": 238991,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000021/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000021_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d277dda3958cd7373ee50b0772d6c8246c455c02",
+     "rozmiar": 253736,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000020/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000020_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "21f75bf2fa5f42ab31363ded30ac089316b83eb7",
+     "rozmiar": 253737,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW08/08_26_000020_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "5c072f9ae61ad1e2e97239e090d176decb525b22",
+     "rozmiar": 242736,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A KLINIKA ONKOLOGII Z 4242-002 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 ODCINKIEM DZIENNYM OPOLE ul. Katowicka 66A 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A PORADNIA CHEMIOTERAPII 1242-009 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 OPOLE ul. Katowicka 66A"
+  },
+  {
+   "numer": "08-26-000019/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000019_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d05b178ff6f6a1532a131db1ca0da49f888f8801",
+     "rozmiar": 253547,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW08/08_26_000019_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "fefce681406164acab3e4ed2b78d8517f946e4a0",
+     "rozmiar": 242454,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 PORADNIA NEFROLOGICZNA 1130-054 Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ NEFROLOGII Opole ul. 4130-011 Aleja Wincentego Witosa 26"
+  },
+  {
+   "numer": "08-26-000018/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000018_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f5afa5fe435ec47bcedb36e4d91828e54f05767f",
+     "rozmiar": 253573,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000017/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA W PRZEBIEGU DZIEDZICZNE",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA W PRZEBIEGU DZIEDZICZNE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000017_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "834ef28710c966281bcbd8591c9e719d2c9d4d44",
+     "rozmiar": 253862,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000016/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Wojewódzki w Opolu spółka z ograniczoną odpowiedzialnością, 08R/10063"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000016_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d1b203d26419eabd3bc005aa535d5e2ce2a3869b",
+     "rozmiar": 253652,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW08/08_26_000016_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "585f755ab3bb1cb9ed3d15ea00a36742901de5bb",
+     "rozmiar": 242635,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 ODDZIAŁ KLINICZNY 4200-007 odpowiedzialnością, 08R/10063 DERMATOLOGII Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA 1200-038 odpowiedzialnością, 08R/10063 SKÓRNO-WENEROLOGICZNA Opole ul. Katowicka 64"
+  },
+  {
+   "numer": "08-26-000015/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000015_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "2193cd436f06f2feaa2105b36cd4cbdecac9afb2",
+     "rozmiar": 253582,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW08/08_26_000015_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "9ff82b91198d66c723d125f538f4ffe72267713a",
+     "rozmiar": 238711,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "08-26-000014/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "2026_SZP_PROGRAM LEKOWY - LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW08/08_26_000014_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "71ef8dc566beb0a4ee9eba82786114f5913af191",
+     "rozmiar": 253559,
+     "typ": "pdf"
+    }
+   ]
+  }
+ ]
+}

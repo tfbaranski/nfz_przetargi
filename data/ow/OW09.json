@@ -1,0 +1,524 @@
+{
+ "ow": "09",
+ "woj": "podkarpackie",
+ "system": "kamsoft",
+ "url": "https://konkurs.nfz-rzeszow.pl/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 17,
+ "records": [
+  {
+   "numer": "09-27-001107/LSZ/03/5/03.0000.480.02/01",
+   "status": "Ogłoszone",
+   "opis": "Konkurs ofert na program lekowy B.180.",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.01.2027 - 30.06.2027",
+   "rok": 2027,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.180.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_27_001107_LSZ_03_5_03_0000_480_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "03089e3ddded586499549ffbb1b955442b19f1a8",
+     "rozmiar": 248581,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-27-001086/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkurs ofert na programy lekowe B.180, B.181, B.182, B.183",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "15.01.2027 - 30.06.2027",
+   "rok": 2027,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.180, B.181, B.182, B.183",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_27_001086_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "bc9dfec1c7723a885dd5a4062f520425a716707b",
+     "rozmiar": 248536,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-27-001085/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkurs ofert na programy lekowe B.180, B.181, B.182, B.183",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "15.01.2027 - 30.06.2027",
+   "rok": 2027,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.180, B.181, B.182, B.183",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_27_001085_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "4b7fff7063b96223edba708429aa3a990829cc70",
+     "rozmiar": 248646,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-27-001084/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert na programy lekowe B.180, B.181, B.182, B.183",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "15.01.2027 - 30.06.2027",
+   "rok": 2027,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.180, B.181, B.182, B.183",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_27_001084_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "00cbe7d3d06bc73a736abbe26d9fd15e4f0f0fe0",
+     "rozmiar": 248563,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW09/09_27_001084_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "90323514c99d824ebf0a70042b623abcaa08f286",
+     "rozmiar": 239546,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-27-001083/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Konkurs ofert na programy lekowe B.180, B.181, B.182, B.183",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "15.01.2027 - 30.06.2027",
+   "rok": 2027,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.180, B.181, B.182, B.183",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_27_001083_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "136a19f0185d82cd7f83ccd106c0582eaf3de4e1",
+     "rozmiar": 248665,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-26-000206/LSZ/03/5/03.0000.462.02/01",
+   "status": "Odwołane",
+   "opis": "Konkurs ofert na program lekowy B.162 Rzeszów",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.09.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162 Rzeszów",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000206_LSZ_03_5_03_0000_462_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "8330cec54f82692fe1178e03e4282e27f9224ce2",
+     "rozmiar": 248799,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-26-000202/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert na program lekowy B.162 leczenie pacjentów z kardiomiopatią",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.09.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162 leczenie pacjentów z kardiomiopatią",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000202_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ec1f22c6185ba18e8d42c20e9a569f0adb92c384",
+     "rozmiar": 248750,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW09/09_26_000202_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "46665586abe4c25e1dd1f367f68ec68ce6bde558",
+     "rozmiar": 243096,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18"
+  },
+  {
+   "numer": "09-26-000201/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert na program lekowy B.162 leczenie pacjentów z kardiomiopatią",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.09.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162 leczenie pacjentów z kardiomiopatią",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000201_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "32c638868b648c596054bf9ca305e0ec7f490fd9",
+     "rozmiar": 248749,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW09/09_26_000201_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "2e91f8e54cffc53360b1d764f472c00e767c86fa",
+     "rozmiar": 239571,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-26-000198/LSZ/03/5/03.0000.462.02/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert na program lekowy B.162",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000198_LSZ_03_5_03_0000_462_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "93af5cd4463041dc284ce1476ea7b553c6d38939",
+     "rozmiar": 248768,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW09/09_26_000198_LSZ_03_5_03_0000_462_02_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "2f0d05025aaad98d6487687e0491e918d35aa0ff",
+     "rozmiar": 250028,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-26-000167/LSZ/03/5/03.0000.365.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert na program lekowy B.65",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.06.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.65",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Kliniczny Szpital Wojewódzki im. Św. Jadwigi Królowej w Rzeszowie, 09R/010046"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000167_LSZ_03_5_03_0000_365_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "186f52dab3eb68ca315cae5b4b0cee711048f2ae",
+     "rozmiar": 248839,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW09/09_26_000167_LSZ_03_5_03_0000_365_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "062b65d3bf5f78614548c755b283c5cdb31ec1fc",
+     "rozmiar": 241683,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Oddział Onkohematologii Dziecięcej 4249-162 Rzeszowie, 09R/010046 Rzeszów ul. Lwowska 60"
+  },
+  {
+   "numer": "09-26-000166/LSZ/03/5/03.0000.365.02/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert na program B.65",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.05.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "Konkurs ofert na program B.65",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000166_LSZ_03_5_03_0000_365_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "378dc25197f3e20c047396b36535de54ac06e47b",
+     "rozmiar": 249260,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW09/09_26_000166_LSZ_03_5_03_0000_365_02_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "6dbef4d2c54fd85f178902b2ba29183cba4d9c6d",
+     "rozmiar": 239570,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-26-000161/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert na program lekowy B.31 i B.178",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.178",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000161_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1a667f0830df03e2d2674c5818944121e1a555a5",
+     "rozmiar": 248791,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW09/09_26_000161_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "3d17a7a230581fa7eb41f0242d769bdb5dc6a283",
+     "rozmiar": 243146,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18"
+  },
+  {
+   "numer": "09-26-000160/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert na program lekowy B.31 i B.178",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.178",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000160_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "7a8b3c791b51d3507bd1e159bd7070ba144eb89f",
+     "rozmiar": 248888,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-26-000154/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert na program lekowy B.31 i B.150",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.03.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.150",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037",
+    "Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, 09R/010040"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000154_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "fedc08e575741656e3a42ae2f958b8a019c2b30a",
+     "rozmiar": 248855,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW09/09_26_000154_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "2a219dee2e6f3ef6c6ab1a47dc99229a755090dd",
+     "rozmiar": 245913,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 Poradnia reumatologiczna Przemyśl 1280-093 ul. Monte Cassino 18 2 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 PORADNIA REUMATOLOGICZNA 1280-178 09R/010040 Krosno ul. Korczyńska 57 3 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ REUMATOLOGICZNY 4280-017 Przemyśl ul. Monte Cassino 18 4 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 ODDZIAŁ REUMATOLOGICZNY 4280-025 09R/010040 Krosno ul. Korczyńska 57"
+  },
+  {
+   "numer": "09-26-000153/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert na program lekowy B.31 i B.150",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.03.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.150",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000153_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "abe380200b9da02898197c92b5cc6ff7b3cacb7c",
+     "rozmiar": 248655,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW09/09_26_000153_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "40b0118f48b8708c3c515d9ad4b18c17452caa4f",
+     "rozmiar": 239590,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "09-26-000131/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "Konkurs ofert na program lekowy B.176 i B.177",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.01.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.176 i B.177",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszowie, 09R/010046"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000131_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "09466d7c58d891090e77713f8e37242adddae768",
+     "rozmiar": 248838,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW09/09_26_000131_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0aa79346b2f78a65af55d5fc682e3aed197a3361",
+     "rozmiar": 242884,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Poradnia Neurologiczna Rzeszów 1220-028 Rzeszowie, 09R/010046 ul. Lwowska 60 2 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Klinika Neurologii z Pododdziałem 4220-005 Rzeszowie, 09R/010046 Leczenia Udaru Mózgu Rzeszów ul. Lwowska 60"
+  },
+  {
+   "numer": "09-26-000130/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "Konkurs ofert na program lekowy B.176 i B.177",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.01.2026 - 30.06.2027",
+   "rok": 2026,
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.176 i B.177",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW09/09_26_000130_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "34897f81bdcfdf5804f72f26a12f1f1a40929f31",
+     "rozmiar": 248854,
+     "typ": "pdf"
+    }
+   ]
+  }
+ ]
+}

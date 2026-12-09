@@ -1,0 +1,744 @@
+{
+ "ow": "12",
+ "woj": "śląskie",
+ "system": "kamsoft",
+ "url": "https://ps.nfz-katowice.pl/CLO_WO/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T21:11:44+01:00",
+ "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "liczba": 22,
+ "records": [
+  {
+   "numer": "12-27-000005/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Programy lekowe",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "11.02.2027 - 31.12.2031",
+   "rok": 2027,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "e",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_27_000005_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "73793db83f74a921a53653fd18127e97decaf2f1",
+     "rozmiar": 250374,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-27-000004/LSZ/03/5/01",
+   "status": "Ogłoszone",
+   "opis": "Programy lekowe",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "11.02.2027 - 31.12.2031",
+   "rok": 2027,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "e",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_27_000004_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "63a3dbba39b19ab6ede853d5ac15467ff2db6eb2",
+     "rozmiar": 250220,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000098/LSZ/03/5/03.0000.323.02/02",
+   "status": "Rozstrzygnięte",
+   "opis": "PROGRAM LEKOWY - LECZENIE PACJENTÓW Z CHOROBĄ GAUCHERA TYPU I ORAZ TYPU III",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "16.09.2026 - 31.08.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ GAUCHERA TYPU I ORAZ TYPU III",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W KATOWICACH, 121/100089"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000098_LSZ_03_5_03_0000_323_02_02/Ogoszenie_postepowania.pdf",
+     "sha1": "4166827294fa01035244a7abea50ea8e1eebef49",
+     "rozmiar": 249769,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000098_LSZ_03_5_03_0000_323_02_02/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "dab398870f4fa93a71b77933e29375657406a9db",
+     "rozmiar": 242767,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089"
+  },
+  {
+   "numer": "12-26-000097/LSZ/03/5/03.0000.450.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PROGRAM LEKOWY - LECZENIE CHORYCH Z TOCZNIEM RUMIENIOWATYM UKŁADOWYM (TRU, SLE)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "15.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE CHORYCH Z TOCZNIEM RUMIENIOWATYM UKŁADOWYM (TRU, SLE)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Spółka z ograniczoną odpowiedzialnością, 122/100115"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000097_LSZ_03_5_03_0000_450_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "607f3f9f110addcc065bfd07935d3649c59039a9",
+     "rozmiar": 249717,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000097_LSZ_03_5_03_0000_450_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "4630a7bcb7e7f10374af3d35ff942531b33065a9",
+     "rozmiar": 244713,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 PORADNIA REUMATOLOGICZNA 1280-009 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 2 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-003 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 3 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-002 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11"
+  },
+  {
+   "numer": "12-26-000096/LSZ/03/5/03.0000.479.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PROGRAM LEKOWY - LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "15.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Okręgowy Szpital Kolejowy w Katowicach SPZOZ, 121/100229",
+    "Uniwersyteckie Centrum Kliniczne im. prof. K. Gibińskiego Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101004"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000096_LSZ_03_5_03_0000_479_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "0fd18370c9e52f699c68a21444ec4f001b58b7c6",
+     "rozmiar": 249780,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000096_LSZ_03_5_03_0000_479_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "52c2528820324487f00d192cded6086e04b26ab6",
+     "rozmiar": 244673,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Okręgowy Szpital Kolejowy w Katowicach SPZOZ, 121/100229 Katowice Panewnicka 65 Poradnia Okulistyczna Katowice ul. 1600-028 Panewnicka 65 2 Uniwersyteckie Centrum Kliniczne im. prof. K. Gibińskiego Katowice Ceglana 35 PRZYKLINICZNA PORADNIA 1600-003 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101004 OKULISTYCZNA Katowice ul. Ceglana 35 3 Uniwersyteckie Centrum Kliniczne im. prof. K. Gibińskiego Katowice Ceglana 35 PRZYKLINICZNA PORADNIA 1601-042 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101004 OKULISTYCZNA DLA DZIECI Katowice ul. Ceglana 35"
+  },
+  {
+   "numer": "12-26-000095/LSZ/03/5/03.0000.404.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PROGRAM LEKOWY - LECZENIE CHOROBY FABRYEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE CHOROBY FABRYEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101006"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000095_LSZ_03_5_03_0000_404_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c45e7788d5e659d14af13ff0cee81b3f9a02351d",
+     "rozmiar": 249017,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000095_LSZ_03_5_03_0000_404_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "cdf6a5b276fa630b705ccf376209bfde4680f5a4",
+     "rozmiar": 241748,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ PEDIATRII I 4221-003 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego NEUROLOGII WIEKU Uniwersytetu Medycznego w Katowicach, 121/101006 ROZWOJOWEGO KATOWICE ul. Medyków 16"
+  },
+  {
+   "numer": "12-26-000081/LSZ/03/5/03.0000.323.02/01",
+   "status": "Unieważnione",
+   "opis": "PROGRAM LEKOWY - LECZENIE PACJENTÓW Z CHOROBĄ GAUCHERA TYPU I ORAZ TYPU III",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.09.2026 - 31.08.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ GAUCHERA TYPU I ORAZ TYPU III",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000081_LSZ_03_5_03_0000_323_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "97c1af4fa49ad7de00ce81835f48902589297f69",
+     "rozmiar": 249205,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000079/LSZ/03/5/03.0000.404.02/01",
+   "status": "Unieważnione",
+   "opis": "PROGRAM LEKOWY - LECZENIE CHOROBY FABRYEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE CHOROBY FABRYEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000079_LSZ_03_5_03_0000_404_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "8618d114403502ac279f463e3b7aeba08faa9d15",
+     "rozmiar": 249691,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW12/12_26_000079_LSZ_03_5_03_0000_404_02_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "cc8e16ad2c51a3708f63a37481218888525afbc2",
+     "rozmiar": 239693,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000077/LSZ/03/5/03.0000.461.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PROGRAM LEKOWY - LECZENIE CHORYCH Z ROPNYM ZAPALENIEM APOKRYNOWYCH GRUCZOŁÓW POTOWYCH (HS)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE CHORYCH Z ROPNYM ZAPALENIEM APOKRYNOWYCH GRUCZOŁÓW POTOWYCH (HS)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178",
+    "Szpital Specjalistyczny w Zabrzu Spółka z ograniczoną odpowiedzialnością, 126/100372"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000077_LSZ_03_5_03_0000_461_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "a8eb4f04dd53bc7d73199ff8d4dac5a55cd96d06",
+     "rozmiar": 250347,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000077_LSZ_03_5_03_0000_461_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "74e8165c2cf720679a5fe7150d85a7d5fe1d8301",
+     "rozmiar": 246104,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ DERMATOLOGICZNY 4200-045 Cieszyn ul. Bielska 4 2 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA DERMATOLOGICZNA 1200-050 Cieszyn ul. Bielska 4 3 Szpital Specjalistyczny w Zabrzu Spółka z ograniczoną Zabrze Marii Curie-Skłodowskiej 10 KLINICZNY ODDZIAŁ CHORÓB 4200-004 odpowiedzialnością, 126/100372 WEWNĘTRZNYCH, DERMATOLOGII I ALERGOLOGII Zabrze ul. Marii Curie-Skłodowskiej 10 4 Szpital Specjalistyczny w Zabrzu Spółka z ograniczoną Zabrze Marii Curie-Skłodowskiej 10 PORADNIA DERMATOLOGICZNA 1200-006 odpowiedzialnością, 126/100372 Zabrze ul. Marii Curie-Skłodowskiej 10"
+  },
+  {
+   "numer": "12-26-000076/LSZ/03/5/03.0000.323.02/01",
+   "status": "Unieważnione",
+   "opis": "Programy lekowe leczenie pacjentów z chorobą Gauchera typu I oraz typu III",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.08.2026 - 31.07.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "leczenie pacjentów z chorobą Gauchera typu I oraz typu III",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000076_LSZ_03_5_03_0000_323_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "87929067bbbadf4609a82ef3ae39481d509c25fb",
+     "rozmiar": 249168,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000072/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "program lekowy leczenie chorych z ropnym zapaleniem",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "leczenie chorych z ropnym zapaleniem",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000072_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "10bc63aca9f9850f2a321f6c559b804ff13d5f8d",
+     "rozmiar": 249873,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW12/12_26_000072_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "287ccafd354c4ba7f5f9b96356250489c0e7c638",
+     "rozmiar": 240538,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000071/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "program lekowy leczenie pacjentów z postępującą rodzinną",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "leczenie pacjentów z postępującą rodzinną",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101006"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000071_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "0337d6326a8868950abd263184f9c1f6ba40919c",
+     "rozmiar": 249893,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000071_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "45ada51a896441991b8e05e9754541634bc2c2c1",
+     "rozmiar": 244592,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ GASTROENTEROLOGII I 4051-018 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego PEDIATRII KATOWICE ul. Uniwersytetu Medycznego w Katowicach, 121/101006 Medyków 16 2 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA 1051-031 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego GASTROENTEROLOGICZNA Uniwersytetu Medycznego w Katowicach, 121/101006 KATOWICE ul. Medyków 16"
+  },
+  {
+   "numer": "12-26-000055/LSZ/03/5/03.0000.464.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PROGRAM LEKOWY - LECZENIE PACJENTÓW Z ZAKRZEPOWĄ PLAMICĄ MAŁOPŁYTKOWĄ",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "28.05.2026 - 30.04.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE PACJENTÓW Z ZAKRZEPOWĄ PLAMICĄ MAŁOPŁYTKOWĄ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Szyszko SUM w Katowicach, 126/100036",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Szpitali Miejskich , 121/100010"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000055_LSZ_03_5_03_0000_464_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "b28e7b36ea9822bc0aacdc753f32dc9df18f41a1",
+     "rozmiar": 250217,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000055_LSZ_03_5_03_0000_464_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "2ac155f783d8eb54c97d6fcb076e3f07627b1342",
+     "rozmiar": 247522,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 PORADNIA ONKOLOGII I 1249-066 Szyszko SUM w Katowicach, 126/100036 HEMATOLOGII DZIECIĘCEJ Zabrze ul. 3 Maja 13-15 2 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Hematologii i Onkologii 4249-039 Szyszko SUM w Katowicach, 126/100036 Dzieciecej Zabrze ul. 3 Maja 13-15 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Szpitali Chorzów Strzelców Bytomskich 11 ODDZIAŁ KLINICZNY 4070-102 Miejskich , 121/100010 HEMATOLOGII I PROFILAKTYKI CHORÓB NOWOTWOROWYCH Chorzów ul. Strzelców Bytomskich 11 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Szpitali Chorzów Strzelców Bytomskich 11 PORADNIA HEMATOLOGICZNA 1070-103 Miejskich , 121/100010 Chorzów ul. Strzelców Bytomskich 11"
+  },
+  {
+   "numer": "12-26-000054/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "program lekowy leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC),",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC),",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000054_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c5649a99caad536ce3fbff3bfb639ca2d8b04e5d",
+     "rozmiar": 249856,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW12/12_26_000054_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "e89a2b26106d835deddbd82e6058f89f8db23905",
+     "rozmiar": 240948,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000053/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "program lekowy LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101006",
+    "Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowcu, 125/100468",
+    "American Heart of Poland Spółka Akcyjna, 122/207776",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Szpital Specjalistyczny nr 3 w Rybniku, 124/100443",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W BYTOMIU, 121/100463"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000053_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1d1a94f4f7d01ac93779b00ad1fafe601988fe62",
+     "rozmiar": 249699,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000053_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "c85b32969f3fa747ca9e3151b20fce7c4d8e0a53",
+     "rozmiar": 259435,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ PEDIATRII I 4031-014 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego ENDOKRYNOLOGII DZIECIĘCEJ Z Uniwersytetu Medycznego w Katowicach, 121/101006 PODODDZIAŁEM ZABURZEŃ ROZWOJU PŁCI KATOWICE ul. Medyków 16 2 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 ODDZIAŁ KARDIOLOGII OGÓLNEJ 4100-067 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1 3 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ DIABETOLOGII 4021-128 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego DZIECIĘCEJ I PEDIATRII Uniwersytetu Medycznego w Katowicach, 121/101006 KATOWICE ul. Medyków 16 4 American Heart of Poland Spółka Akcyjna, 122/207776 Ustroń Sanatoryjna 1 ODDZIAŁ KARDIOLOGICZNY 4100-181 Bielsko-Biała ul. św. Andrzeja Boboli 20 5 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA DIABETOLOGICZNA 1021-021 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego KATOWICE ul. Medyków 16 Uniwersytetu Medycznego w Katowicach, 121/101006 6 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA LECZENIA OTYŁOŚCI 1009-078 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego ORAZ ZABURZEŃ LIPIDOWYCH U Uniwersytetu Medycznego w Katowicach, 121/101006 DZIECI I MŁODZIEŻY KATOWICE ul. Medyków 16 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 ODDZIAŁ KARDIOLOGICZNY 4100-086 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 8 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA KARDIOLOGICZNA 1100-021 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10 9 American Heart of Poland Spółka Akcyjna, 122/207776 Ustroń Sanatoryjna 1 PORADNIA KARDIOLOGICZNA 1100-184 Bielsko-Biała ul. św. Andrzeja Boboli 20 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 PORADNIA KARDIOLOGICZNA 1100-088 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 11 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Poradnia Kardiologiczna i Zaburzeń 1100-092 Sosnowcu, 125/100468 Rytmu Serca Sosnowiec ul. Plac Medyków 1 12 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ KARDIOLOGII Bytom ul. 4100-001 BYTOMIU, 121/100463 Aleja Legionów 10"
+  },
+  {
+   "numer": "12-26-000052/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "program lekowy PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W KATOWICACH, 121/100089",
+    "Wielospecjalistyczny Szpital Powiatowy Spółka Akcyjna, 126/212109",
+    "Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowcu, 125/100468",
+    "NEUROKARD SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 124/214687",
+    "Szpital Wojewódzki w Bielsku-Białej, 122/100069",
+    "Szpital Świętego Łukasza Spółka Akcyjna, 122/212571",
+    "Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Szpital Specjalistyczny nr 3 w Rybniku, 124/100443",
+    "Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Szyszko SUM w Katowicach, 126/100036",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W BYTOMIU, 121/100463"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000052_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ef27a22f33acc8b39e45059c87e3371af4b4b363",
+     "rozmiar": 249757,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000052_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "c9f74ca83c85515fb8ae5e5ab9b9d612ee3c9e7f",
+     "rozmiar": 265848,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 2 Wielospecjalistyczny Szpital Powiatowy Spółka Akcyjna, Tarnowskie Góry Pyskowicka 47-51 Poradnia Neurologiczna Tarnowskie 1220-024 126/212109 Góry ul. Pyskowicka 47-51 3 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Oddział Neurologii Sosnowiec ul. 4220-010 Sosnowcu, 125/100468 Plac Medyków 1 4 NEUROKARD SPÓŁKA Z OGRANICZONĄ Żory Aleja Zjednoczonej Europy 37 Poradnia Neurologiczna Żory ul. 1220-001 ODPOWIEDZIALNOŚCIĄ, 124/214687 Aleja Zjednoczonej Europy 37 5 Szpital Wojewódzki w Bielsku-Białej, 122/100069 Bielsko-Biała Aleja Armii Krajowej PORADNIA NEUROLOGICZNA 1220-028 101 Bielsko-Biała ul. Al.Armii Krajowej 101 6 Szpital Świętego Łukasza Spółka Akcyjna, 122/212571 Bielsko-Biała Bystrzańska 94B Poradnia Neurologiczna 1220-017 Bielsko-Biała ul. Bystrzańska 94B 7 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 8 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA NEUROLOGICZNA 1220-058 Cieszyn ul. Bielska 4 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 Poradnia neurologiczna Rybnik ul. 1220-102 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Energetyków 46 10 Wielospecjalistyczny Szpital Powiatowy Spółka Akcyjna, Tarnowskie Góry Pyskowicka 47-51 ODDZIAŁ NEUROLOGICZNY Z 4220-003 126/212109 PODODDZIAŁEM UDAROWYM Tarnowskie Góry ul. Pyskowicka 47-51 11 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 ODDZIAŁ NEUROLOGICZNY 4220-085 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 12 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Neurologiczny Zabrze ul. 3 4220-016 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 13 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ NEUROLOGII Bytom ul. 4220-013 BYTOMIU, 121/100463 Aleja Legionów 10 14 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Poradnia Neurologiczna Zabrze ul. 3 1220-058 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 15 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA NEUROLOGICZNA 1220-029 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10 16 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ NEUROLOGICZNY 4220-006 Cieszyn ul. Bielska 4 17 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA NEUROLOGICZNA 1220-023 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1"
+  },
+  {
+   "numer": "12-26-000051/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "program lekowy leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000051_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "99c9a9c7fc91f36ee13c875b66077c440be6e619",
+     "rozmiar": 249836,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW12/12_26_000051_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "64d8801cc35666313a207690ab694680fa8817dd",
+     "rozmiar": 240754,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000050/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "program lekowy LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.10.2026 - 30.09.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Chorób Płuc im.Św. Józefa w Pilchowicach, 126/100535",
+    "GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W KATOWICACH, 121/100089",
+    "Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178",
+    "Szpital Murcki Spółka z ograniczoną odpowiedzialnością, 121/100685",
+    "Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowcu, 125/100468",
+    "Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Spółka z ograniczoną odpowiedzialnością, 122/100115",
+    "Szpital Specjalistyczny w Chorzowie, 121/100012"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000050_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "81f7915c291e954c5f735dc07196b07d3f275f26",
+     "rozmiar": 249785,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000050_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "59cfe9b2f705822b28de2647ad70694ae607d69b",
+     "rozmiar": 265017,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Chorób Płuc im.Św. Józefa w Pilchowicach, 126/100535 Pilchowice Dworcowa 31 Poradnia chorób płuc i gruźlicy 1270-004 Pilchowice ul. Dworcowa 31 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ CHORÓB 4280-002 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W WEWNĘTRZNYCH I KATOWICACH, 121/100089 REUMATOLOGII Katowice ul. Ziołowa 45-47 3 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ PNEUMONOLOGII 4272-166 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 4 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ GRUŹLICY I CHORÓB 4270-044 PŁUC Cieszyn ul. Bielska 4 5 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA GRUŹLICY I CHORÓB 1270-049 PŁUC Cieszyn ul. Bielska 4 6 Szpital Murcki Spółka z ograniczoną odpowiedzialnością, Katowice Alfreda Sokołowskiego 2 PORADNIA REUMATOLOGICZNA 1280-032 121/100685 Katowice ul. Alfreda Sokołowskiego 2 7 Szpital Chorób Płuc im.Św. Józefa w Pilchowicach, 126/100535 Pilchowice Dworcowa 31 ODDZIAŁ CHORÓB PŁUC Z 4270-001 ODCINKIEM ZAMKNIĘTYM LECZENIA GRUŹLICY I ODCINKIEM OTWARTYM DIAGNOSTYKI I CHEMIOTERAPII NOWOTWORÓW. Pilchowice ul. Dworcowa 31 8 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 KLINICZNY ODDZIAŁ 4280-014 Sosnowcu, 125/100468 REUMATOLOGII I IMMUNOLOGII KLINICZNEJ Sosnowiec ul. Plac Medyków 1 9 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 PORADNIA REUMATOLOGICZNA 1280-009 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 10 Szpital Murcki Spółka z ograniczoną odpowiedzialnością, Katowice Alfreda Sokołowskiego 2 ODDZIAŁ REUMATOLOGICZNY 4280-030 121/100685 Katowice ul. Alfreda Sokołowskiego 2 11 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA REUMATOLOGICZNA 1280-034 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 12 Szpital Specjalistyczny w Chorzowie, 121/100012 Chorzów Zjednoczenia 10 Oddział Pulmonologii i Nowotworów 4270-006 Płuc z Pododdziałem Ftyzjopneumonologii Chorzów ul. ul. Zjednoczenia 10 13 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-002 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 14 Szpital Specjalistyczny w Chorzowie, 121/100012 Chorzów Zjednoczenia 10 Poradnia Pulmonologii i Ftyzjatrii 1270-008 Chorzów ul. ul. Zjednoczenia 10 15 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA 1272-167 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W PNEUMONOLOGICZNA Katowice KATOWICACH, 121/100089 ul. Ziołowa 45-47 16 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA REUMATOLOGICZNA 1280-025 Sosnowcu, 125/100468 Sosnowi"
+  },
+  {
+   "numer": "12-26-000031/LSZ/03/5/03.0000.478.02/01",
+   "status": "Unieważnione",
+   "opis": "Program lekowy",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "22.04.2026 - 31.03.2031",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "y",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000031_LSZ_03_5_03_0000_478_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c8115f4c8ffee2b3b28e5bb8b053c3826ea22e56",
+     "rozmiar": 249874,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "12-26-000026/LSZ/03/5/03.0000.477.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "PROGRAM LEKOWY - LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.03.2026 - 31.12.2030",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "NARODOWY INSTYTUT ONKOLOGII IM.MARII SKŁODOWSKIEJ-CURIE-PAŃSTWOWY INSTYTUT BADAWCZY, 126/100035"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000026_LSZ_03_5_03_0000_477_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "180eb016dcd52d41f930bfaf2409c23a95102f6a",
+     "rozmiar": 249789,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000026_LSZ_03_5_03_0000_477_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "3cb5410300c467a811c3fdc9030cee565f9bbb9b",
+     "rozmiar": 243267,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 NARODOWY INSTYTUT ONKOLOGII IM.MARII Warszawa Wilhelma Konrada Poradnia Onkologiczna Gliwice ul. 1240-251 SKŁODOWSKIEJ-CURIE-PAŃSTWOWY INSTYTUT Roentgena 5 Wybrzeże Armii Krajowej 15 BADAWCZY, 126/100035 2 NARODOWY INSTYTUT ONKOLOGII IM.MARII Warszawa Wilhelma Konrada III Klinika Radioterapii i 4240-037 SKŁODOWSKIEJ-CURIE-PAŃSTWOWY INSTYTUT Roentgena 5 Chemioterapii Gliwice ul. Wybrzeże BADAWCZY, 126/100035 Armii Krajowej 15"
+  },
+  {
+   "numer": "12-26-000023/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "program lekowy leczenie chorych na stwardnienie zanikowe boczne",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.03.2026 - 31.12.2030",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "leczenie chorych na stwardnienie zanikowe boczne",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowcu, 125/100468",
+    "GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W KATOWICACH, 121/100089",
+    "Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178",
+    "Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Szyszko SUM w Katowicach, 126/100036",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W BYTOMIU, 121/100463"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000023_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "fc639b639842964f858567155ca1cac09573863d",
+     "rozmiar": 249755,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW12/12_26_000023_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "fb0f2117939cb9ba35d15694010a60db7277cd53",
+     "rozmiar": 255097,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Oddział Neurologii Sosnowiec ul. 4220-010 Sosnowcu, 125/100468 Plac Medyków 1 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 3 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 4 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA NEUROLOGICZNA 1220-058 Cieszyn ul. Bielska 4 5 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Neurologiczny Zabrze ul. 3 4220-016 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 6 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ NEUROLOGII Bytom ul. 4220-013 BYTOMIU, 121/100463 Aleja Legionów 10 7 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Poradnia Neurologiczna Zabrze ul. 3 1220-058 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 8 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA NEUROLOGICZNA 1220-023 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1 9 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ NEUROLOGICZNY 4220-006 Cieszyn ul. Bielska 4 10 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA NEUROLOGICZNA 1220-029 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10"
+  },
+  {
+   "numer": "12-26-000022/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "program lekowy leczenie dzieci i młodzieży chorych na glejaka",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.03.2026 - 31.12.2030",
+   "rok": 2026,
+   "ow": "12",
+   "woj": "śląskie",
+   "program": "leczenie dzieci i młodzieży chorych na glejaka",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW12/12_26_000022_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "fd65daf66dd637baa3c7812655e303b9a9706e12",
+     "rozmiar": 249771,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW12/12_26_000022_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "9300fa953dc5c76aae2504a1431d172c8a5469fb",
+     "rozmiar": 239656,
+     "typ": "pdf"
+    }
+   ]
+  }
+ ]
+}
