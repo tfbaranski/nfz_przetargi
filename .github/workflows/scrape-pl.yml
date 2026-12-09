@@ -1,0 +1,33 @@
+name: scrape-pl
+# 4 OW dostępne tylko z polskiego IP – self-hosted runner "pl" (komputer Tomasza).
+# Zlecenie co 3 godziny; gdy komputer jest wyłączony, czeka w kolejce (max 24 h).
+# concurrency: w kolejce czeka najwyżej jedno, najnowsze zlecenie.
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: scrape-pl
+  cancel-in-progress: false
+jobs:
+  scrape:
+    runs-on: [self-hosted, pl]
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -m pip install --user --quiet -r requirements.txt
+          python -m playwright install chromium
+      - name: Scraper
+        run: python scraper/run.py --runner pl
+      - name: Zapis danych do repozytorium
+        if: always()
+        shell: bash
+        run: bash scripts/commit_data.sh "Dane OW (pl) $(date -u +%F_%H%M)"

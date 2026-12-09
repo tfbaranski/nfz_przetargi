@@ -1,0 +1,30 @@
+name: scrape-cloud
+# 12 OW dostępnych z serwerów GitHuba. Codziennie o 6:30 czasu polskiego (zimą 5:30 UTC).
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      ow:
+        description: "Lista OW (np. 05,11) – puste = wszystkie z runnera cloud"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: scrape-cloud
+  cancel-in-progress: false
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: Scraper
+        run: |
+          if [ -n "${{ github.event.inputs.ow }}" ]; then python scraper/run.py --ow "${{ github.event.inputs.ow }}"; else python scraper/run.py --runner cloud; fi
+      - name: Zapis danych do repozytorium
+        if: always()
+        run: bash scripts/commit_data.sh "Dane OW (cloud) $(date -u +%F_%H%M)"
