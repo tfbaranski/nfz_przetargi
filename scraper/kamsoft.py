@@ -6,12 +6,12 @@ from common import norm, LEK_RE
 
 # Wysyła formularz bieżącej strony (lub HTML przekazanego w `html`) z podanym __EVENTTARGET.
 POSTBACK_JS = r"""
-async ([target, html, action]) => {
+async ([target, html, action, arg]) => {
   let form;
   if (html) { const d = new DOMParser().parseFromString(html, 'text/html'); form = d.forms[0]; }
   else { form = document.forms[0]; }
   const fd = new FormData(form);
-  fd.set('__EVENTTARGET', target); fd.set('__EVENTARGUMENT', '');
+  fd.set('__EVENTTARGET', target); fd.set('__EVENTARGUMENT', arg || '');
   for (const k of [...fd.keys()]) if (/btnSearch|btnClear|BtnZapisz/.test(k)) fd.delete(k);
   const url = new URL(action || form.getAttribute('action'), location.href).href;
   const r = await fetch(url, {method: 'POST', body: new URLSearchParams(fd)});
@@ -83,7 +83,10 @@ def scrape(page, portal, years, known, log):
         page.locator("input[name$='btnSearch']").click()
         _wait(page)
         html = page.content()
+        list_url = page.url
         rows, total = _parse_rows(html)
+        for r in rows:
+            r["_html"] = html
         pageno = 1
         all_rows = list(rows)
         while True:
@@ -91,17 +94,15 @@ def scrape(page, portal, years, known, log):
             nxt = pageno + 1
             if nxt not in targets:
                 break
-            first = page.locator("a[id*=lbNumer]").first.inner_text()
-            page.evaluate(f"__doPostBack('{targets[nxt]}','Page${nxt}')")
-            # siatka jest w UpdatePanel (AJAX) – czekamy, aż zmieni się pierwszy wiersz
-            page.wait_for_function(
-                "f => { const a = document.querySelector('a[id*=lbNumer]'); return a && a.textContent.trim() !== f; }",
-                arg=first.strip(), timeout=60000)
-            _wait(page)
-            html = page.content()
+            # pełny postback przez fetch (niezależny od AJAX-owego UpdatePanel)
+            res = page.evaluate(POSTBACK_JS, [targets[nxt], html, list_url, f"Page${nxt}"])
+            html = res.get("html") or ""
             rows, _ = _parse_rows(html)
             if not rows:
+                log(f"  {year}: pusta strona {nxt}")
                 break
+            for r in rows:
+                r["_html"] = html
             all_rows += rows
             pageno = nxt
         uniq = {}
@@ -126,7 +127,7 @@ def scrape(page, portal, years, known, log):
                 continue
             try:
                 log(f"    dokumenty: {r['numer']} ({r['status']})")
-                r["_docs_raw"] = _fetch_docs(page, r)
+                r["_docs_raw"] = _fetch_docs(page, r, list_url)
             except Exception as e:
                 log(f"    {r['numer']}: błąd pobierania dokumentów: {e!r}")
                 r["_docs_raw"] = None
@@ -135,9 +136,9 @@ def scrape(page, portal, years, known, log):
     return results
 
 
-def _fetch_docs(page, row):
+def _fetch_docs(page, row, list_url):
     """Otwiera stronę dokumentów postępowania (postback z listy) i pobiera wszystkie pliki."""
-    res = page.evaluate(POSTBACK_JS, [row["_target"], None, None])
+    res = page.evaluate(POSTBACK_JS, [row["_target"], row["_html"], list_url, ""])
     html = res.get("html") or ""
     if "Dokumenty" not in res.get("url", "") and "lbtn" not in html:
         raise RuntimeError(f"nie otwarto strony dokumentów ({res.get('url')})")
@@ -148,7 +149,7 @@ def _fetch_docs(page, row):
         if not m:
             continue
         label = norm(a.get_text()).strip('"„”')
-        f = page.evaluate(POSTBACK_JS, [m.group(1), html, res["url"]])
+        f = page.evaluate(POSTBACK_JS, [m.group(1), html, res["url"], ""])
         if f.get("b64"):
             fn = re.search(r'filename="?([^";]+)', f.get("cd", ""))
             docs.append({"nazwa": label, "b64": f["b64"], "filename": fn.group(1) if fn else ""})
