@@ -39,10 +39,10 @@
   {
    "ow": "05",
    "woj": "łódzkie",
-   "ok": null,
-   "aktualizacja": null,
-   "ostatnia_proba": null,
-   "liczba": 0,
+   "ok": true,
+   "aktualizacja": "2026-12-09T20:56:39+01:00",
+   "ostatnia_proba": "2026-12-09T20:56:39+01:00",
+   "liczba": 53,
    "runner": "cloud"
   },
   {
@@ -111,10 +111,10 @@
   {
    "ow": "13",
    "woj": "świętokrzyskie",
-   "ok": null,
-   "aktualizacja": null,
-   "ostatnia_proba": null,
-   "liczba": 0,
+   "ok": true,
+   "aktualizacja": "2026-12-09T20:46:57+01:00",
+   "ostatnia_proba": "2026-12-09T20:46:57+01:00",
+   "liczba": 13,
    "runner": "cloud"
   },
   {
