@@ -108,6 +108,25 @@ def result_block(text: str) -> str:
     return norm(m.group(2))[:3000]
 
 
+def winners_from_table_text(text: str) -> list:
+    """Tabela „LP |Nazwa oferenta |...” z RTF: wiersze zaczynające się od „N|nazwa|”."""
+    m = re.search(r"wybran\w*.{0,60}?oferent\w*:?(.*?)(KOMISJA|Pouczenie|Data umieszczenia|$)", text or "", re.S | re.I)
+    if not m:
+        return []
+    out = []
+    for mm in re.finditer(r"^\s*\d+\s*\|\s*([^|\n]+?)\s*\|", m.group(1), re.M):
+        n = norm(mm.group(1))
+        if n and n not in out:
+            out.append(n)
+    return out
+
+
+def program_from_text(text: str) -> str:
+    """Nazwa zakresu z ogłoszenia (RTF/PDF): „zakres podstawowy:|PROGRAM LEKOWY - ...|”."""
+    m = re.search(r"zakres\w*\s+podstawow\w*\s*:?\s*\|?\s*([^|\n]+)", text or "", re.I)
+    return norm(m.group(1)) if m else ""
+
+
 def find_winners(text: str) -> list:
     """Heurystyka: wiersze z nazwami podmiotów leczniczych w dokumencie rozstrzygnięcia."""
     if not text:

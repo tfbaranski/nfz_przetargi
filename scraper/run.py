@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 from playwright.sync_api import sync_playwright
 
 from config import PORTALS, YEARS, UA
-from common import DATA, ROOT, load_json, save_json, save_doc, find_winners, winners_from_pdf, result_block, b64, norm
+from common import DATA, ROOT, load_json, save_json, save_doc, find_winners, winners_from_pdf, winners_from_table_text, program_from_text, result_block, b64, norm
 import kamsoft, appubpst
 
 TZ = ZoneInfo("Europe/Warsaw")
@@ -33,6 +33,16 @@ def program_name(r):
     m = re.search(r"PROGRAM\w*\s+LEKOW\w*\s*[-–:]?\s*(.+)", t, re.I)
     name = m.group(1) if m else re.sub(r"^\(\S+\)\s*-?\s*\S+\s*-?\s*", "", t)
     return norm(name.split(" | ")[0]).rstrip(" -")
+
+
+def derive_program(rec):
+    for d in rec.get("dokumenty", []):
+        p = (ROOT / "docs" / d["plik"]).with_suffix(".txt")
+        if p.exists():
+            name = program_from_text(p.read_text(encoding="utf-8", errors="ignore"))
+            if name:
+                return program_name({"opis": name}) or name
+    return ""
 
 
 def process_portal(pw_browser, portal, now):
@@ -96,7 +106,7 @@ def process_portal(pw_browser, portal, now):
                             win += [w for w in winners_from_pdf((ROOT / "docs" / d["plik"]).read_bytes()) if w not in win]
                         except Exception as e:
                             log(f"    tabela PDF: {e!r}")
-                rec["wynik"] = win or find_winners(result_block(txt))
+                rec["wynik"] = win or winners_from_table_text(txt) or find_winners(result_block(txt))
                 rec["wynik_tekst"] = result_block(txt)
                 rec["wynik_pobrany"] = True
             old_docs = {d["nazwa"] for d in (old or {}).get("dokumenty", [])}
@@ -104,6 +114,21 @@ def process_portal(pw_browser, portal, now):
                 if old and d["nazwa"] not in old_docs:
                     changes.append({"typ": "nowy dokument", "dokument": d["nazwa"], "plik": d["plik"]})
                     changes[-1].update(numer=rec["numer"], program=rec["program"])
+        if r.get("_docs_raw") is None and old:
+            for k in ("dokumenty", "wynik_tekst"):
+                if k in old and k not in rec:
+                    rec[k] = old[k]
+        if not rec["wynik"] and rec.get("dokumenty"):
+            txt = ""
+            for d in rec["dokumenty"]:
+                if re.search(r"rozstrzyg|wynik|zako[ńn]cz", d["nazwa"], re.I):
+                    p = (ROOT / "docs" / d["plik"]).with_suffix(".txt")
+                    if p.exists():
+                        txt += p.read_text(encoding="utf-8", errors="ignore") + "\n"
+            if txt:
+                rec["wynik"] = winners_from_table_text(txt)
+        if not rec["program"]:
+            rec["program"] = derive_program(rec) or (old or {}).get("program", "")
         if old is None:
             changes.append({"typ": "nowe postępowanie", "numer": rec["numer"], "program": rec["program"], "status": rec["status"]})
         elif old.get("status") != rec["status"]:
