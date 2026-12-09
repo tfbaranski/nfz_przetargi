@@ -5,8 +5,8 @@
  "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T20:46:35+01:00",
- "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+ "aktualizacja": "2026-12-09T23:24:41+01:00",
+ "ostatnia_proba": "2026-12-09T23:24:41+01:00",
  "liczba": 8,
  "records": [
   {
@@ -19,13 +19,6 @@
    "okres": "2026-10-01 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "10",
-   "woj": "podlaskie",
-   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 10-26-000103/SZP/03/5/03.0000.479.02/01 (2026-08-21)",
@@ -42,6 +35,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.179",
    "program_kod_nfz": "03.0000.479.02",
    "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
@@ -201,13 +201,6 @@
    "okres": "2026-04-22 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "10",
-   "woj": "podlaskie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 10-26-000038/SZP/03/5/03.0000.478.02/01 (2026-03-11)",
@@ -224,6 +217,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -239,13 +239,6 @@
    "okres": "2026-05-01 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "10",
-   "woj": "podlaskie",
-   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 10-26-000037/SZP/03/5/03.0000.402.02/01 (2026-03-11)",
@@ -262,6 +255,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.102.FM",
    "program_kod_nfz": "03.0000.402.02",
    "program_nazwa_mz": "Leczenie chorych na rdzeniowy zanik mięśni",
@@ -277,13 +277,6 @@
    "okres": "2026-01-20 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "10",
-   "woj": "podlaskie",
-   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 10-26-000016/SZP/03/5/03.0000.477.02/01 (2025-11-28)",
@@ -300,6 +293,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "10",
+   "woj": "podlaskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.177",
    "program_kod_nfz": "03.0000.477.02",
    "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",

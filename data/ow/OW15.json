@@ -5,8 +5,8 @@
  "url": "https://szoi.nfz.poznan.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T20:46:35+01:00",
- "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+ "aktualizacja": "2026-12-09T23:24:41+01:00",
+ "ostatnia_proba": "2026-12-09T23:24:41+01:00",
  "liczba": 54,
  "records": [
   {
@@ -19,14 +19,39 @@
    "okres": "2026-12-04 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "dokumenty": [],
    "ow": "15",
    "woj": "wielkopolskie",
    "program": "LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
+   "ostatnia_zmiana": "2026-12-09T23:24:41+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 15-26-000515/SZP/03/5/03.0000.451.02/01 (2026-10-07)",
+     "plik": "pliki/OW15/15_26_000515_SZP_03_5_03_0000_451_02_01/Ogoszenie_postepowania_nr_15_26_000515_SZP_03_5_03_0000_451_.rtf",
+     "sha1": "0f76e01bdb56c5261f2d587d57cc0a20cd2af0c3",
+     "rozmiar": 59063,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 15-26-000515/SZP/03/5/03.0000.451.02/01 (2026-10-07)",
+     "plik": "pliki/OW15/15_26_000515_SZP_03_5_03_0000_451_02_01/Plik_zpo_do_postepowania_nr_15_26_000515_SZP_03_5_03_0000_45.zip",
+     "sha1": "46e9127a6efd04589b3a45df48f80810e73b1d4f",
+     "rozmiar": 35800,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 15-26-000515/SZP/03/5/03.0000.451.02/01 (2026-11-12)",
+     "plik": "pliki/OW15/15_26_000515_SZP_03_5_03_0000_451_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_15_26_000515_SZP_03_5_03.rtf",
+     "sha1": "1b6f3e4919c2b864387d05bb949ef9140ed5888a",
+     "rozmiar": 52450,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU|60-355 POZNAŃ ul. PRZYBYSZEWSKIEGO 49|PORADNIA ENDOKRYNOLOGICZNA 60-355 POZNAŃ-GRUNWALD ul. PRZYBYSZEWSKIEGO 49|19696| 2|UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU|60-355 POZNAŃ ul. PRZYBYSZEWSKIEGO 49|KLINIKA ENDOKRYNOLOGII, PRZEMIANY MATERII I CHORÓB WEWNĘTRZNYCH 60-352 POZNAŃ-GRUNWALD ul. GRUNWALDZKA 55|81126|",
    "program_nr": "B.151",
    "program_kod_nfz": "03.0000.451.02",
    "program_nazwa_mz": "Leczenie chorych na hipofosfatemię sprzężoną z chromosomem X (XLH)",
@@ -42,14 +67,40 @@
    "okres": "2026-12-04 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "dokumenty": [],
    "ow": "15",
    "woj": "wielkopolskie",
    "program": "LECZENIE PACJENTÓW ZE SPASTYCZNOŚCIĄ KOŃCZYN Z UŻYCIEM TOKSYNY BOTULINOWEJ TYPU A",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
+   "ostatnia_zmiana": "2026-12-09T23:24:41+01:00",
+   "wynik": [
+    "ORTOPEDYCZNO-REHABILITACYJNY SZPITAL KLINICZNY IM. WIKTORA DEGI UNIWERSYTETU MEDYCZNEGO IM. KAROLA MARCINKOWSKIEGO W POZNANIU",
+    "ZAKŁAD OPIEKUŃCZO-LECZNICZY I REHABILITACJI MEDYCZNEJ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 15-26-000514/SZP/03/5/03.0000.357.02/01 (2026-10-07)",
+     "plik": "pliki/OW15/15_26_000514_SZP_03_5_03_0000_357_02_01/Ogoszenie_postepowania_nr_15_26_000514_SZP_03_5_03_0000_357_.rtf",
+     "sha1": "743ba06210dfa5a95cdc3e077681d07bf8266c3d",
+     "rozmiar": 59092,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 15-26-000514/SZP/03/5/03.0000.357.02/01 (2026-10-07)",
+     "plik": "pliki/OW15/15_26_000514_SZP_03_5_03_0000_357_02_01/Plik_zpo_do_postepowania_nr_15_26_000514_SZP_03_5_03_0000_35.zip",
+     "sha1": "812e92f40ee0bf204c98150de90d38d7957ebf05",
+     "rozmiar": 36223,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 15-26-000514/SZP/03/5/03.0000.357.02/01 (2026-11-12)",
+     "plik": "pliki/OW15/15_26_000514_SZP_03_5_03_0000_357_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_15_26_000514_SZP_03_5_03.rtf",
+     "sha1": "67ffa070d429f8584384ee273ea647100dbd4c80",
+     "rozmiar": 53719,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ORTOPEDYCZNO-REHABILITACYJNY SZPITAL KLINICZNY IM. WIKTORA DEGI UNIWERSYTETU MEDYCZNEGO IM. KAROLA MARCINKOWSKIEGO W POZNANIU|61-545 POZNAŃ-WILDA ul. 28 CZERWCA 1956 135/147|ODDZIAŁ REHABILITACJI 61-545 POZNAŃ-WILDA ul. 28 CZERWCA 1956R. 135/147|21683| 2|ORTOPEDYCZNO-REHABILITACYJNY SZPITAL KLINICZNY IM. WIKTORA DEGI UNIWERSYTETU MEDYCZNEGO IM. KAROLA MARCINKOWSKIEGO W POZNANIU|61-545 POZNAŃ-WILDA ul. 28 CZERWCA 1956 135/147|PORADNIA REHABILITACYJNA 61-545 POZNAŃ-WILDA ul. 28 CZERWCA 1956R. 135/147|80278| 3|ZAKŁAD OPIEKUŃCZO-LECZNICZY I REHABILITACJI MEDYCZNEJ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ|61-044 POZNAŃ-NOWE MIASTO ul. MOGILEŃSKA 42|REHABILITACJA OGÓLNOUSTROJOWA STACJONARNA 61-044 POZNAŃ-NOWE MIASTO ul. MOGILEŃSKA 42|22594|",
    "program_nr": "B.57",
    "program_kod_nfz": "03.0000.357.02",
    "program_nazwa_mz": "Leczenie pacjentów ze spastycznością kończyn z użyciem toksyny botulinowej typu A",
@@ -65,14 +116,39 @@
    "okres": "2026-10-17 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "dokumenty": [],
    "ow": "15",
    "woj": "wielkopolskie",
    "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
+   "ostatnia_zmiana": "2026-12-09T23:24:41+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 15-26-000507/SZP/03/5/03.0000.479.02/01 (2026-08-20)",
+     "plik": "pliki/OW15/15_26_000507_SZP_03_5_03_0000_479_02_01/Ogoszenie_postepowania_nr_15_26_000507_SZP_03_5_03_0000_479_.rtf",
+     "sha1": "adc34ea6d2795f2135652c58eb534403a54b0164",
+     "rozmiar": 59045,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 15-26-000507/SZP/03/5/03.0000.479.02/01 (2026-08-20)",
+     "plik": "pliki/OW15/15_26_000507_SZP_03_5_03_0000_479_02_01/Plik_zpo_do_postepowania_nr_15_26_000507_SZP_03_5_03_0000_47.zip",
+     "sha1": "c3b793fb4c6a3fd7201fb78a1bfee94a3a2b5746",
+     "rozmiar": 35475,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 15-26-000507/SZP/03/5/03.0000.479.02/01 (2026-09-25)",
+     "plik": "pliki/OW15/15_26_000507_SZP_03_5_03_0000_479_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_15_26_000507_SZP_03_5_03.rtf",
+     "sha1": "b46ae8337664b211a23e437c6286b5bac5a2d030",
+     "rozmiar": 51422,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU|60-355 POZNAŃ ul. PRZYBYSZEWSKIEGO 49|PORADNIA OKULISTYCZNA 60-355 POZNAŃ-GRUNWALD ul. PRZYBYSZEWSKIEGO 49|78564|",
    "program_nr": "B.179",
    "program_kod_nfz": "03.0000.479.02",
    "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
@@ -88,14 +164,40 @@
    "okres": "2026-08-10 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "dokumenty": [],
    "ow": "15",
    "woj": "wielkopolskie",
    "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
+   "ostatnia_zmiana": "2026-12-09T23:24:41+01:00",
+   "wynik": [
+    "SZPITAL WOJEWÓDZKI W POZNANIU",
+    "UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 15-26-000479/SZP/03/5/03.0000.478.02/01 (2026-05-21)",
+     "plik": "pliki/OW15/15_26_000479_SZP_03_5_03_0000_478_02_01/Ogoszenie_postepowania_nr_15_26_000479_SZP_03_5_03_0000_478_.rtf",
+     "sha1": "a416ba3e4321e7659398fb03cc6af2469fd568ee",
+     "rozmiar": 59148,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 15-26-000479/SZP/03/5/03.0000.478.02/01 (2026-05-21)",
+     "plik": "pliki/OW15/15_26_000479_SZP_03_5_03_0000_478_02_01/Plik_zpo_do_postepowania_nr_15_26_000479_SZP_03_5_03_0000_47.zip",
+     "sha1": "77c93c995079ea7aa5eef604f33fe18067fb116c",
+     "rozmiar": 35636,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 15-26-000479/SZP/03/5/03.0000.478.02/01 (2026-07-14)",
+     "plik": "pliki/OW15/15_26_000479_SZP_03_5_03_0000_478_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_15_26_000479_SZP_03_5_03.rtf",
+     "sha1": "174537028d824e12dafcf258a0d45f39084c9c77",
+     "rozmiar": 52391,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL WOJEWÓDZKI W POZNANIU|60-479 POZNAŃ-JEŻYCE ul. JURASZÓW 7-19|PORADNIA UROLOGICZNA 60-479 POZNAŃ-JEŻYCE ul. JURASZÓW 7-19|77094| 2|UNIWERSYTECKI SZPITAL KLINICZNY W POZNANIU|60-355 POZNAŃ ul. PRZYBYSZEWSKIEGO 49|PORADNIA UROLOGICZNA 60-355 POZNAŃ-GRUNWALD ul. PRZYBYSZEWSKIEGO 49|79889|",
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -111,14 +213,39 @@
    "okres": "2026-08-10 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "dokumenty": [],
    "ow": "15",
    "woj": "wielkopolskie",
    "program": "LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
+   "ostatnia_zmiana": "2026-12-09T23:24:41+01:00",
+   "wynik": [
+    "SZPITAL WOJEWÓDZKI W POZNANIU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 15-26-000478/SZP/03/5/03.0000.468.02/01 (2026-05-21)",
+     "plik": "pliki/OW15/15_26_000478_SZP_03_5_03_0000_468_02_01/Ogoszenie_postepowania_nr_15_26_000478_SZP_03_5_03_0000_468_.rtf",
+     "sha1": "83adc204373682728ea24df5c81150f7123a528c",
+     "rozmiar": 59199,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 15-26-000478/SZP/03/5/03.0000.468.02/01 (2026-05-21)",
+     "plik": "pliki/OW15/15_26_000478_SZP_03_5_03_0000_468_02_01/Plik_zpo_do_postepowania_nr_15_26_000478_SZP_03_5_03_0000_46.zip",
+     "sha1": "50671fa5f09e7d3790b79197f761982e89a8ea98",
+     "rozmiar": 35818,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 15-26-000478/SZP/03/5/03.0000.468.02/01 (2026-07-14)",
+     "plik": "pliki/OW15/15_26_000478_SZP_03_5_03_0000_468_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_15_26_000478_SZP_03_5_03.rtf",
+     "sha1": "6515244fed79b28d1dbd0511975d455d0dfa44c3",
+     "rozmiar": 51443,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL WOJEWÓDZKI W POZNANIU|60-479 POZNAŃ-JEŻYCE ul. JURASZÓW 7-19|PORADNIA NEFROLOGICZNA 60-479 POZNAŃ-JEŻYCE ul. JURASZÓW 7-19|26661|",
    "program_nr": "B.168",
    "program_kod_nfz": "03.0000.468.02",
    "program_nazwa_mz": "Leczenie pacjentów z niereagującym lub opornym na leczenie zakażeniem wirusem cytomegalii (CMV)",
@@ -134,14 +261,39 @@
    "okres": "2026-08-10 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "dokumenty": [],
    "ow": "15",
    "woj": "wielkopolskie",
    "program": "LECZENIE CHORYCH NA OSTRĄ BIAŁACZKĘ SZPIKOWĄ",
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
+   "ostatnia_zmiana": "2026-12-09T23:24:41+01:00",
+   "wynik": [
+    "SZPITAL KLINICZNY IM. KAROLA JONSCHERA UNIWERSYTETU MEDYCZNEGO IM. KAROLA MARCINKOWSKIEGO W POZNANIU"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania nr 15-26-000477/SZP/03/5/03.0000.414.02/01 (2026-05-21)",
+     "plik": "pliki/OW15/15_26_000477_SZP_03_5_03_0000_414_02_01/Ogoszenie_postepowania_nr_15_26_000477_SZP_03_5_03_0000_414_.rtf",
+     "sha1": "dbad35a644c5d32227487a899b020c2ec063295e",
+     "rozmiar": 59260,
+     "typ": "rtf"
+    },
+    {
+     "nazwa": "Plik zpo do postępowania nr 15-26-000477/SZP/03/5/03.0000.414.02/01 (2026-05-21)",
+     "plik": "pliki/OW15/15_26_000477_SZP_03_5_03_0000_414_02_01/Plik_zpo_do_postepowania_nr_15_26_000477_SZP_03_5_03_0000_41.zip",
+     "sha1": "00f3854347873fcddcff1460ed1670323542b1a2",
+     "rozmiar": 36270,
+     "typ": "zip"
+    },
+    {
+     "nazwa": "Ogłoszenie o rozstrzygnięciu post. nr 15-26-000477/SZP/03/5/03.0000.414.02/01 (2026-07-17)",
+     "plik": "pliki/OW15/15_26_000477_SZP_03_5_03_0000_414_02_01/Ogoszenie_o_rozstrzygnieciu_post_nr_15_26_000477_SZP_03_5_03.rtf",
+     "sha1": "fbf06c0b60dde0b66838be797de38b7e1b76581c",
+     "rozmiar": 51547,
+     "typ": "rtf"
+    }
+   ],
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY IM. KAROLA JONSCHERA UNIWERSYTETU MEDYCZNEGO IM. KAROLA MARCINKOWSKIEGO W POZNANIU|60-572 POZNAŃ ul. SZPITALNA 27/33|ODDZIAŁ V ONKOLOGICZNO-HEAMATOLOGICZNY, W TYM ODDZIAŁ DZIENNY ONKOLOGICZNY 60-572 POZNAŃ-JEŻYCE ul. SZPITALNA 27/33|20764|",
    "program_nr": "B.114",
    "program_kod_nfz": "03.0000.414.02",
    "program_nazwa_mz": "Leczenie chorych na ostrą białaczkę szpikową",
@@ -358,7 +510,7 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
    "wynik": [
-    "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|FRESENIUS NEPHROCARE POLSKA SP. Z O.O.|60-118 POZNAŃ ul. KRZYWA 13|PORADNIA NEFROLOGICZNA GNIEZNO 62-200 GNIEZNO ul. ŚW. JANA 9|57463|"
+    "FRESENIUS NEPHROCARE POLSKA SP. Z O.O."
    ],
    "wynik_pobrany": true,
    "dokumenty": [
@@ -647,13 +799,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000118/SZP/03/5/03.0000.441.02/01 (2025-09-19)",
@@ -670,6 +815,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.141.FM",
    "program_kod_nfz": "03.0000.441.02",
    "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
@@ -1426,13 +1578,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000102/SZP/03/5/03.0000.370.02/01 (2025-09-17)",
@@ -1449,6 +1594,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.70",
    "program_kod_nfz": "03.0000.370.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobami siatkówki",
@@ -1464,13 +1616,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000101/SZP/03/5/03.0000.370.02/01 (2025-09-17)",
@@ -1487,6 +1632,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.70",
    "program_kod_nfz": "03.0000.370.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobami siatkówki",
@@ -1502,13 +1654,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000100/SZP/03/5/03.0000.441.02/01 (2025-09-17)",
@@ -1525,6 +1670,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.141.FM",
    "program_kod_nfz": "03.0000.441.02",
    "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
@@ -1540,13 +1692,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000099/SZP/03/5/03.0000.441.02/01 (2025-09-17)",
@@ -1563,6 +1708,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.141.FM",
    "program_kod_nfz": "03.0000.441.02",
    "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
@@ -1578,13 +1730,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000098/SZP/03/5/03.0000.370.02/01 (2025-09-17)",
@@ -1601,6 +1746,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.70",
    "program_kod_nfz": "03.0000.370.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobami siatkówki",
@@ -1616,13 +1768,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000097/SZP/03/5/03.0000.441.02/01 (2025-09-17)",
@@ -1639,6 +1784,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.141.FM",
    "program_kod_nfz": "03.0000.441.02",
    "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
@@ -1654,13 +1806,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000096/SZP/03/5/03.0000.441.02/01 (2025-09-17)",
@@ -1677,6 +1822,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.141.FM",
    "program_kod_nfz": "03.0000.441.02",
    "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
@@ -1692,13 +1844,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000095/SZP/03/5/03.0000.441.02/01 (2025-09-17)",
@@ -1715,6 +1860,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.141.FM",
    "program_kod_nfz": "03.0000.441.02",
    "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
@@ -1730,13 +1882,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000094/SZP/03/5/03.0000.370.02/01 (2025-09-17)",
@@ -1753,6 +1898,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.70",
    "program_kod_nfz": "03.0000.370.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobami siatkówki",
@@ -1768,13 +1920,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTYKÓW",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000093/SZP/03/5/03.0000.439.02/01 (2025-09-17)",
@@ -1791,6 +1936,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTYKÓW",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.139",
    "program_kod_nfz": "03.0000.439.02",
    "program_nazwa_mz": "Leczenie pacjentów z nowotworami neuroendokrynnymi układu pokarmowego z zastosowaniem radiofarmaceutyków",
@@ -1806,13 +1958,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000092/SZP/03/5/03.0000.438.02/01 (2025-09-17)",
@@ -1829,6 +1974,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.138.FM",
    "program_kod_nfz": "03.0000.438.02",
    "program_nazwa_mz": "Leczenie pacjentów ze spektrum zapalenia nerwów wzrokowych i rdzenia kręgowego (NMOSD)",
@@ -1844,13 +1996,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE CHORYCH NA GRUŹLICĘ LEKOOPORNĄ (MDR/XDR)",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000091/SZP/03/5/03.0000.436.02/01 (2025-09-17)",
@@ -1867,6 +2012,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE CHORYCH NA GRUŹLICĘ LEKOOPORNĄ (MDR/XDR)",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.136.FM",
    "program_kod_nfz": "03.0000.436.02",
    "program_nazwa_mz": "Leczenie chorych na gruźlicę lekooporną (MDR/XDR)",
@@ -1882,13 +2034,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000090/SZP/03/5/03.0000.435.02/01 (2025-09-17)",
@@ -1905,6 +2050,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ ŚRÓDMIĄŻSZOWĄ PŁUC",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.135",
    "program_kod_nfz": "03.0000.435.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobą śródmiąższową płuc",
@@ -1920,13 +2072,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000089/SZP/03/5/03.0000.434.02/01 (2025-09-17)",
@@ -1943,7 +2088,14 @@
      "typ": "zip"
     }
    ],
-   "program_dopasowanie": "brak nazwy"
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "ZAPOBIEGANIE POWIKŁANIOM KOSTNYM U DOROSŁYCH PACJENTÓW Z ZAAWANSOWANYM PROCESEM NOWOTWOROWYM OBEJMUJĄCYM KOŚCI Z ZASTOSOWANIEM DENOSUMABU",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "program_dopasowanie": "nie dopasowano"
   },
   {
    "numer": "15-26-000088/SZP/03/5/03.0000.433.02/01",
@@ -1955,13 +2107,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000088/SZP/03/5/03.0000.433.02/01 (2025-09-17)",
@@ -1978,6 +2123,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.133",
    "program_kod_nfz": "03.0000.433.02",
    "program_nazwa_mz": "Profilaktyczne leczenie chorych na migrenę przewlekłą",
@@ -1993,13 +2145,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000087/SZP/03/5/03.0000.432.02/01 (2025-09-17)",
@@ -2016,6 +2161,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.132",
    "program_kod_nfz": "03.0000.432.02",
    "program_nazwa_mz": "Zapobieganie reaktywacji cytomegalowirusa (CMV) i rozwojowi choroby u seropozytywnych względem CMV pacjentów, którzy byli poddani zabiegowi przeszczepienia allogenicznych krwiotwórczych komórek macierzystych",
@@ -2031,13 +2183,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000086/SZP/03/5/03.0000.431.02/01 (2025-09-17)",
@@ -2054,6 +2199,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.131",
    "program_kod_nfz": "03.0000.431.02",
    "program_nazwa_mz": "Leczenie pacjentów z idiopatyczną wieloogniskową chorobą Castlemana",
@@ -2069,13 +2221,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE DOROSŁYCH CHORYCH NA CIĘŻKĄ ANEMIĘ APLASTYCZNĄ",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000085/SZP/03/5/03.0000.427.02/01 (2025-09-17)",
@@ -2092,6 +2237,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE DOROSŁYCH CHORYCH NA CIĘŻKĄ ANEMIĘ APLASTYCZNĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.127",
    "program_kod_nfz": "03.0000.427.02",
    "program_nazwa_mz": "Leczenie dorosłych chorych na ciężką anemię aplastyczną",
@@ -2107,13 +2259,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z AUTOSOMALNIE DOMINUJĄCĄ POSTACIĄ ZWYRODNIENIA WIELOTORBIELOWATEGO NEREK",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000084/SZP/03/5/03.0000.426.02/01 (2025-09-17)",
@@ -2130,6 +2275,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z AUTOSOMALNIE DOMINUJĄCĄ POSTACIĄ ZWYRODNIENIA WIELOTORBIELOWATEGO NEREK",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.126",
    "program_kod_nfz": "03.0000.426.02",
    "program_nazwa_mz": "Leczenie pacjentów z autosomalnie dominującą postacią zwyrodnienia wielotorbielowatego nerek",
@@ -2145,13 +2297,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE CHORYCH NA ZAAWANSOWANE POSTACIE MASTOCYTOZY UKŁADOWEJ",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000083/SZP/03/5/03.0000.415.02/01 (2025-09-17)",
@@ -2168,6 +2313,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE CHORYCH NA ZAAWANSOWANE POSTACIE MASTOCYTOZY UKŁADOWEJ",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.115",
    "program_kod_nfz": "03.0000.415.02",
    "program_nazwa_mz": "Leczenie chorych na zaawansowane postacie mastocytozy układowej",
@@ -2183,13 +2335,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE CHORYCH NA OSTRĄ BIAŁACZKĘ SZPIKOWĄ",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000082/SZP/03/5/03.0000.414.02/01 (2025-09-17)",
@@ -2206,6 +2351,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE CHORYCH NA OSTRĄ BIAŁACZKĘ SZPIKOWĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.114",
    "program_kod_nfz": "03.0000.414.02",
    "program_nazwa_mz": "Leczenie chorych na ostrą białaczkę szpikową",
@@ -2221,13 +2373,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBAMI NEREK",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000081/SZP/03/5/03.0000.413.02/01 (2025-09-17)",
@@ -2244,6 +2389,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI NEREK",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.113",
    "program_kod_nfz": "03.0000.413.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobami nerek",

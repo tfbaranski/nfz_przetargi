@@ -5,8 +5,8 @@
  "url": "https://www-2.nfz-lublin.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T20:46:35+01:00",
- "ostatnia_proba": "2026-12-09T20:46:35+01:00",
+ "aktualizacja": "2026-12-09T23:24:41+01:00",
+ "ostatnia_proba": "2026-12-09T23:24:41+01:00",
  "liczba": 44,
  "records": [
   {
@@ -19,13 +19,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000015/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
@@ -42,6 +35,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.183",
    "program_kod_nfz": "03.0000.483.02",
    "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
@@ -57,13 +57,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000014/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
@@ -80,6 +73,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.183",
    "program_kod_nfz": "03.0000.483.02",
    "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
@@ -95,13 +95,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000013/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
@@ -118,6 +111,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.183",
    "program_kod_nfz": "03.0000.483.02",
    "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
@@ -133,13 +133,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000012/SZP/03/5/03.0000.482.02/01 (2026-11-19)",
@@ -156,6 +149,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.182",
    "program_kod_nfz": "03.0000.482.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
@@ -171,13 +171,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000011/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
@@ -194,6 +187,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.181",
    "program_kod_nfz": "03.0000.481.02",
    "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
@@ -209,13 +209,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000010/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
@@ -232,6 +225,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.181",
    "program_kod_nfz": "03.0000.481.02",
    "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
@@ -247,13 +247,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000009/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
@@ -270,6 +263,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.181",
    "program_kod_nfz": "03.0000.481.02",
    "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
@@ -285,13 +285,6 @@
    "okres": "2027-01-29 - 2031-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNE’A",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-27-000008/SZP/03/5/03.0000.480.02/01 (2026-11-19)",
@@ -308,6 +301,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNEA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.180",
    "program_kod_nfz": "03.0000.480.02",
    "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
@@ -898,13 +898,6 @@
    "okres": "2026-07-01 - 2031-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000353/SZP/03/5/03.0000.418.02/01 (2026-03-03)",
@@ -921,7 +914,17 @@
      "typ": "zip"
     }
    ],
-   "program_dopasowanie": "brak nazwy"
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ CUSHINGA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "program_nr": "B.123",
+   "program_kod_nfz": "03.0000.423.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą Wilsona",
+   "program_dopasowanie": "nazwa (podobna)"
   },
   {
    "numer": "03-26-000352/SZP/03/5/03.0000.412.02/01",
@@ -1274,13 +1277,6 @@
    "okres": "2026-07-01 - 2031-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000345/SZP/03/5/03.0000.432.02/01 (2026-03-03)",
@@ -1297,6 +1293,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.132",
    "program_kod_nfz": "03.0000.432.02",
    "program_nazwa_mz": "Zapobieganie reaktywacji cytomegalowirusa (CMV) i rozwojowi choroby u seropozytywnych względem CMV pacjentów, którzy byli poddani zabiegowi przeszczepienia allogenicznych krwiotwórczych komórek macierzystych",
@@ -1409,13 +1412,6 @@
    "okres": "2026-07-01 - 2031-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000342/SZP/03/5/03.0000.431.02/01 (2026-03-03)",
@@ -1432,6 +1428,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PACJENTÓW Z IDIOPATYCZNĄ WIELOOGNISKOWĄ CHOROBĄ CASTLEMANA",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.131",
    "program_kod_nfz": "03.0000.431.02",
    "program_nazwa_mz": "Leczenie pacjentów z idiopatyczną wieloogniskową chorobą Castlemana",
@@ -1688,13 +1691,6 @@
    "okres": "2026-04-29 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000336/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
@@ -1711,6 +1707,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -1726,13 +1729,6 @@
    "okres": "2026-04-29 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000335/SZP/03/5/03.0000.478.02/01 (2026-02-10)",
@@ -1749,6 +1745,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -1909,13 +1912,6 @@
    "okres": "2026-01-21 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000268/SZP/03/5/03.0000.476.02/01 (2025-11-07)",
@@ -1932,6 +1928,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.176",
    "program_kod_nfz": "03.0000.476.02",
    "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
@@ -1947,13 +1950,6 @@
    "okres": "2026-01-21 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE CHORYCH Z TOCZNIEM RUMIENIOWATYM UKŁADOWYM (TRU, SLE)",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000267/SZP/03/5/03.0000.450.02/01 (2025-11-07)",
@@ -1970,6 +1966,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE CHORYCH Z TOCZNIEM RUMIENIOWATYM UKŁADOWYM (TRU, SLE)",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.150",
    "program_kod_nfz": "03.0000.450.02",
    "program_nazwa_mz": "Leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE)",
