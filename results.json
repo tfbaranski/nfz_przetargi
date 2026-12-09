@@ -1,0 +1,145 @@
+[
+ {
+  "ow": "02",
+  "woj": "kujawsko-pomorskie",
+  "system": "ap-pubpst",
+  "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/",
+  "http_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='serwer-ks.nfz-bydgoszcz.pl', port=443): Max retries exceeded with url: /ap-pubpst/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')))\")",
+  "pw_title": "Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej.",
+  "pw_class": "content",
+  "pw_bytes": 6358,
+  "pw_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W BYDGOSZCZY Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej. System umożliwia: przeględanie listy postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej szybkie dotarcie do informacji o postępowaniach, będęcych w kręgu zainteresowania oferenta (zakres świadczeń, obszar terytorialny), dzięki opcji wyszukiwania oraz filtrowania listy postępowań pobieranie opublikowanych dokumentów/informacji, dotyczęcych wybra",
+  "pw_list_class": "content",
+  "pw_list_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W BYDGOSZCZY Lista postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej Rok 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bieżący status -- wszystkie -- ogłoszone rozstrzygnięte unieważnione odwołane Data ogłoszenia: Data ogłoszenia od - Data ogłoszenia do Tryb postępowania ---------- wybierz ---------- Przedmiot postępowania -- wszystkie -- rodzaj świadczeń typ umowy zakres świadczeń Obejmujące obszar -- wszystkie -- województwo powiat gmina miejsce wyczekiwania dzielnica rejon operacyjny miejscowość Postępowanie ma protestyTak Postępowanie ma odwołaniaTak Numer postępowania Zacznij od Zawiera Zakończ na Dokładnie Bieżący zakres pozycji: 1 - 20 Lp. Status Numer postępowania Tryb postępowania Przedmiot postępowania Obszar Wielkość populacji Umowy na okres od Umowy na okres do 1. OGŁOSZONE ogłoszenia, zapytania ofertowe 02-26-000025/SOK/11/6/06 Data publikacji: 2025-11-17 Art. 159 ust. ŚWIADCZENIA ZDROWOTNE KONTRAKTOWANE ODRĘBNIE - KOORDYNOWANA OPIEKA NAD KOBIETĄ W CIĄŻY (KOC II/III) zakresy świadczeń Województwo KUJAWSKO-POMORSKIE O: - D: - P: 2026-01-01 K: 2028-12-31 2. OGŁOSZONE ogłoszenia, zapytania ofertowe 02-26-000026/SOK/11/7/06 Data publikacji: 2025-11-17 Art. 159 ust. ŚWIADCZENIA ZDROWOTNE KONTRAKTOWANE ODRĘBNIE - DZIECIĘCA OPIEKA KOORDYNOWANA (DOK) zakresy świadczeń Województwo KUJAWSKO-POMORSKIE O: - D: - P: 2026-01-01 K: 2028-12-",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/user/pst/welcome@default"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/app/blank.html"
+   }
+  ]
+ },
+ {
+  "ow": "03",
+  "woj": "lubelskie",
+  "system": "ap-pubpst",
+  "url": "https://www-2.nfz-lublin.pl/ap-pubpst/",
+  "http_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www-2.nfz-lublin.pl', port=443): Max retries exceeded with url: /ap-pubpst/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')))\"))",
+  "pw_title": "Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej.",
+  "pw_class": "content",
+  "pw_bytes": 6356,
+  "pw_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W LUBLINIE Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej. System umożliwia: przeględanie listy postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej szybkie dotarcie do informacji o postępowaniach, będęcych w kręgu zainteresowania oferenta (zakres świadczeń, obszar terytorialny), dzięki opcji wyszukiwania oraz filtrowania listy postępowań pobieranie opublikowanych dokumentów/informacji, dotyczęcych wybrane",
+  "pw_list_class": "content",
+  "pw_list_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W LUBLINIE Lista postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej Rok 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bieżący status -- wszystkie -- ogłoszone rozstrzygnięte unieważnione odwołane Data ogłoszenia: Data ogłoszenia od - Data ogłoszenia do Tryb postępowania ---------- wybierz ---------- Przedmiot postępowania -- wszystkie -- rodzaj świadczeń typ umowy zakres świadczeń Obejmujące obszar -- wszystkie -- województwo powiat gmina miejsce wyczekiwania dzielnica rejon operacyjny miejscowość Postępowanie ma protestyTak Postępowanie ma odwołaniaTak Numer postępowania Zacznij od Zawiera Zakończ na Dokładnie Bieżący zakres pozycji: 1 - 20 Lp. Status Numer postępowania Tryb postępowania Przedmiot postępowania Obszar Wielkość populacji Umowy na okres od Umowy na okres do 1. OGŁOSZONE ogłoszenia, zapytania ofertowe 03-26-000276/POZ/0113/06 Data publikacji: 2025-12-02 Art. 159 ust. PODSTAWOWA OPIEKA ZDROWOTNA zakresy świadczeń Województwo LUBELSKIE O: - D: - P: 2026-01-01 K: 2026-12-31 2. OGŁOSZONE ogłoszenia, zapytania ofertowe 03-26-000278/APT/21/1/06 Data publikacji: 2025-12-15 Art. 159 ust. REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE zakresy świadczeń Województwo LUBELSKIE O: - D: - P: 2026-01-01 K: 2028-10-31 3. OGŁOSZONE ogłoszenia, zapytania ofertowe 03-26-000240/ZPO/12/2/06 Data publikacji: 2025-11-18 Art. 159 ust. ZAOPATRZE",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://www-2.nfz-lublin.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://www-2.nfz-lublin.pl/ap-pubpst/user/pst/welcome@default"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://www-2.nfz-lublin.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://www-2.nfz-lublin.pl/ap-pubpst/app/blank.html"
+   }
+  ]
+ },
+ {
+  "ow": "10",
+  "woj": "podlaskie",
+  "system": "ap-pubpst",
+  "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/",
+  "http_status": 200,
+  "http_bytes": 1175,
+  "http_class": "incapsula",
+  "http_seconds": 0.5,
+  "pw_title": "Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej.",
+  "pw_class": "content",
+  "pw_bytes": 9058,
+  "pw_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W BIAŁYMSTOKU Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej. Informacja o planowanych przerwach w dostępie systemu 2026-12-10 (czwartek) 03:50 - do 04:30 Uprzejmie informujemy, że w związku z koniecznością przeprowadzenia cyklicznych prac serwisowych systemu informatycznego POW NFZ, nastąpi przerwa w dostępie do systemów: SZOI/SNRL/Przeglądarka postępowań. 2026-12-11 (piątek) 03:50 - do 04:30 Uprzejmie informujemy, że w związku",
+  "pw_list_class": "content",
+  "pw_list_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W BIAŁYMSTOKU Lista postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej Rok 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bieżący status -- wszystkie -- ogłoszone rozstrzygnięte unieważnione odwołane Data ogłoszenia: Data ogłoszenia od - Data ogłoszenia do Tryb postępowania ---------- wybierz ---------- Przedmiot postępowania -- wszystkie -- rodzaj świadczeń typ umowy zakres świadczeń Obejmujące obszar -- wszystkie -- województwo powiat gmina miejsce wyczekiwania dzielnica rejon operacyjny miejscowość Postępowanie ma protestyTak Postępowanie ma odwołaniaTak Numer postępowania Zacznij od Zawiera Zakończ na Dokładnie Bieżący zakres pozycji: 1 - 20 Lp. Status Numer postępowania Tryb postępowania Przedmiot postępowania Obszar Wielkość populacji Umowy na okres od Umowy na okres do 1. OGŁOSZONE ogłoszenia, zapytania ofertowe 10-26-000018/APT/21/1/06 Data publikacji: 2025-12-18 Art. 159 ust. REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE zakresy świadczeń Województwo PODLASKIE O: - D: - P: 2026-01-01 K: 2026-12-31 2. OGŁOSZONE ogłoszenia, zapytania ofertowe 10-26-000020/PPZ/18/4/13 Data publikacji: 2026-01-21 Art. 159 ust. PROGRAM PILOTAŻOWY CZP zakresy świadczeń Nie zdefiniowany SAMODZIELNY PUBLICZNY PSYCHIATRYCZNY ZAKŁAD OPIEKI ZDROWOTNEJ IM. DR. STANISŁAWA DERESZA W CHOROSZCZY O: - D: - P: 2026-03-01 K: 2026-12-31 ",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/user/pst/welcome@default"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/app/blank.html"
+   }
+  ]
+ },
+ {
+  "ow": "15",
+  "woj": "wielkopolskie",
+  "system": "ap-pubpst",
+  "url": "https://szoi.nfz.poznan.pl/ap-pubpst/",
+  "http_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='szoi.nfz.poznan.pl', port=443): Max retries exceeded with url: /ap-pubpst/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')))\"))",
+  "pw_title": "",
+  "pw_class": "other",
+  "pw_bytes": 5809,
+  "pw_text_sample": " Narodowy Fundusz Zdrowia Wielkopolski Oddział Wojewódzki w Poznaniu Szanowni Państwo! Uprzejmie informujemy, że z uwagi na prace serwisowe trwa przerwa w dostępie do systemu Publikator Postępowań. Przepraszamy za utrudnienia. 2026-12-09 (środa) 18:00 - do 20:00 Przerwa serwisowa MGRAP wersja 2025.06.02.1",
+  "pw_list_class": "other",
+  "pw_list_text_sample": " Narodowy Fundusz Zdrowia Wielkopolski Oddział Wojewódzki w Poznaniu Szanowni Państwo! Uprzejmie informujemy, że z uwagi na prace serwisowe trwa przerwa w dostępie do systemu Publikator Postępowań. Przepraszamy za utrudnienia. 2026-12-09 (środa) 18:00 - do 20:00 Przerwa serwisowa MGRAP wersja 2025.06.02.1",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz.poznan.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz.poznan.pl/ap-mgr/app/blank.html"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz.poznan.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz.poznan.pl/ap-mgr/app/blank.html"
+   }
+  ]
+ }
+]
