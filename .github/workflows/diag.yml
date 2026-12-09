@@ -2,7 +2,7 @@ name: diag-network
 on:
   workflow_dispatch:
   push:
-    paths: ["probe/diag.sh", ".github/workflows/diag.yml"]
+    paths: ["probe/geo.py"]
 permissions:
   contents: write
 jobs:
@@ -11,8 +11,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get install -y dnsutils >/dev/null
-      - run: mkdir -p out && bash probe/diag.sh 2>&1 | tee out/diag.txt
+      - run: mkdir -p out && python3 probe/geo.py 2>&1 | tee out/geo.txt
       - name: Zapis na gałąź diag-results
         if: always()
         run: |
