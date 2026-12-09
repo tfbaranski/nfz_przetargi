@@ -1,0 +1,19 @@
+Start 2026-12-09 20:46
+20:48:05 [OW05] BŁĄD: TimeoutError('Page.wait_for_function: Timeout 60000ms exceeded.')
+20:48:11 [OW13]   2026: 9 postępowań na programy lekowe (z 74 wszystkich), stron 4
+20:48:11 [OW13]     dokumenty: 13-26-000020/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+20:48:50 [OW13]     dokumenty: 13-26-000021/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+20:49:28 [OW13]     dokumenty: 13-26-000022/SZP/03/5/03.0000.477.02/01 (Unieważnione)
+20:49:54 [OW13]     dokumenty: 13-26-000048/SZP/03/5/03.0000.375.02/01 (Roztrzygniete)
+20:50:33 [OW13]     dokumenty: 13-26-000049/SZP/03/5/03.0000.473.02/01 (Unieważnione)
+20:50:59 [OW13]     dokumenty: 13-26-000050/SZP/03/5/03.0000.478.02/01 (Unieważnione)
+20:51:25 [OW13]     dokumenty: 13-26-000065/SZP/03/5/03.0000.457.02/01 (Unieważnione)
+20:51:51 [OW13]     dokumenty: 13-26-000080/SZP/03/5/03.0000.457.02/01 (Roztrzygniete)
+20:52:19 [OW13]     dokumenty: 13-26-000096/SZP/03/5/03.0000.479.02/01 (Unieważnione)
+20:52:46 [OW13]   2027: 4 postępowań na programy lekowe (z 9 wszystkich), stron 1
+20:52:47 [OW13]     dokumenty: 13-27-000015/SZP/03/5/03.0000.480.02/01 (Ogłoszone)
+20:53:12 [OW13]     dokumenty: 13-27-000016/SZP/03/5/03.0000.481.02/01 (Ogłoszone)
+20:53:39 [OW13]     dokumenty: 13-27-000017/SZP/03/5/03.0000.482.02/01 (Ogłoszone)
+20:54:05 [OW13]     dokumenty: 13-27-000018/SZP/03/5/03.0000.483.02/01 (Ogłoszone)
+OW05 łódzkie: BŁĄD, zmian 0, 67s
+OW13 świętokrzyskie: OK, zmian 13, 387s

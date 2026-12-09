@@ -1,0 +1,6 @@
+{
+ "records": [],
+ "ok": false,
+ "blad": "TimeoutError('Page.wait_for_function: Timeout 60000ms exceeded.')",
+ "ostatnia_proba": "2026-12-09T20:46:57+01:00"
+}
