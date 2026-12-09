@@ -1,6 +1,1838 @@
 {
- "records": [],
- "ok": false,
- "blad": "TimeoutError('Page.wait_for_function: Timeout 60000ms exceeded.')",
- "ostatnia_proba": "2026-12-09T20:46:57+01:00"
+ "ow": "05",
+ "woj": "łódzkie",
+ "system": "kamsoft",
+ "url": "https://aplikacje.nfz-lodz.pl/CLO_WO/",
+ "ok": true,
+ "blad": null,
+ "aktualizacja": "2026-12-09T20:56:39+01:00",
+ "ostatnia_proba": "2026-12-09T20:56:39+01:00",
+ "liczba": 53,
+ "records": [
+  {
+   "numer": "05-27-000011/LSZ/03/5/03.0000.483.02/01",
+   "status": "Ogłoszone",
+   "opis": "(DŁ) N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2027 - 30.06.2031",
+   "rok": 2027,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_27_000011_LSZ_03_5_03_0000_483_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "510b27a1ddc1de470804d5ffa9afb2a1a5fe66b6",
+     "rozmiar": 253648,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-27-000010/LSZ/03/5/03.0000.481.02/01",
+   "status": "Ogłoszone",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2027 - 30.06.2031",
+   "rok": 2027,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_27_000010_LSZ_03_5_03_0000_481_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "e3b368c287178f2b3be40ea98ac4ec2ba5f61946",
+     "rozmiar": 253655,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-27-000009/LSZ/03/5/03.0000.480.02/01",
+   "status": "Ogłoszone",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNEA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2027 - 30.06.2031",
+   "rok": 2027,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNEA",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_27_000009_LSZ_03_5_03_0000_480_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "cb559c88dc653529df4db438520bb1be0f6e246e",
+     "rozmiar": 253565,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-27-000008/LSZ/03/5/03.0000.451.02/01",
+   "status": "Ogłoszone",
+   "opis": "(DŁ) - U1 PROGRAM LEKOWY - LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2027 - 30.06.2031",
+   "rok": 2027,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_27_000008_LSZ_03_5_03_0000_451_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "7bb9724e588f7785c9ee412e42c70ef529d0bf78",
+     "rozmiar": 253662,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000365/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) U1 - PROGRAM LEKOWY - LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "17.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie w Zgierzu, 110013"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000365_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "379ab22b94e295c1446a168864a656c2de609b45",
+     "rozmiar": 254148,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000365_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "bc7bdbd1f2a9e4b4d178f2c21c4fa32adcb092cd",
+     "rozmiar": 241214,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie Zgierz Parzęczewska 35 Stacja Dializ Zgierz ul. 4132-160 w Zgierzu, 110013 Parzęczewska 35"
+  },
+  {
+   "numer": "05-26-000364/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) U1 - PROGRAM LEKOWY - LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "17.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110",
+    "INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000364_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c6383a0f42343b0e1b43ef7ac29274286c79412a",
+     "rozmiar": 254304,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000364_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "44f5aec5def9109bdd1715c5f6754df5cc221b8b",
+     "rozmiar": 245556,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Pododdział Chemioterapii 4242-006 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 2 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Poradnia Onkologiczna Tomaszów 1240-009 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Mazowiecki ul. Jana Pawła II 35 3 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 4 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77"
+  },
+  {
+   "numer": "05-26-000358/LSZ/03/5/03.0000.401.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N2 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000358_LSZ_03_5_03_0000_401_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ccf3b378ee89e3ba6cfa43a3bc7ae6f31113941d",
+     "rozmiar": 253207,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000358_LSZ_03_5_03_0000_401_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "7d8fb41952560be30bddb801b6a00cbb8e48eb53",
+     "rozmiar": 243921,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA KARDIOLOGICZNA 1100-063 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA KARDIOLOGICZNA 1100-028 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ KARDIOLOGICZNY 4100-142 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62"
+  },
+  {
+   "numer": "05-26-000357/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N2 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUT",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUT",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie w Zgierzu, 110013"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000357_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "03993fd15f6d6349a9973662a2f352cef3996fda",
+     "rozmiar": 253975,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000357_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "deedb08a7b26e0a7682b3534958c7627b1d388a1",
+     "rozmiar": 241023,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie Zgierz Parzęczewska 35 ODDZIAŁ ENDOKRYNOLOGICZNY 4030-104 w Zgierzu, 110013 Zgierz ul. Parzęczewska 35"
+  },
+  {
+   "numer": "05-26-000356/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N2 PROGRAM LEKOWY - LECZENIE ZAPOBIEGAWCZE CHORYCH Z NAWRACAJĄCYMI NAPADAMI DZIEDZICZNEGO OBRZĘKU NACZYNIORUCHOWEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE ZAPOBIEGAWCZE CHORYCH Z NAWRACAJĄCYMI NAPADAMI DZIEDZICZNEGO OBRZĘKU NACZYNIORUCHOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000356_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "054ff0a1f5218698a2707d14e1c44a6b5c2086e1",
+     "rozmiar": 253261,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000356_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "05a514afc1d0fe083475ac78a8302797855305b5",
+     "rozmiar": 242704,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000355/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N2 PROGRAM LEKOWY - LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000355_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "6d327ec819a32390b8f058ed123dbee658ca77c4",
+     "rozmiar": 253932,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000355_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0e40528dd02950b4f08555b20a55f22d6bfa8ac0",
+     "rozmiar": 242303,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Neurologiczna Radomsko 1220-224 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Oddział Neurologii Radomsko ul. 4220-250 Jagiellońska 36"
+  },
+  {
+   "numer": "05-26-000354/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N2 PROGRAM LEKOWY - LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000354_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ec6b619f0ab7ad16d1109eed97776fa4bb1bdbe2",
+     "rozmiar": 253846,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000354_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "909c0022245bc71f4a9c975fdb2899c2bb70a66a",
+     "rozmiar": 242509,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Pododdział Chemioterapii 4242-006 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 2 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Poradnia Onkologiczna Tomaszów 1240-009 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Mazowiecki ul. Jana Pawła II 35"
+  },
+  {
+   "numer": "05-26-000344/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH i ADMINISTRACJI W ŁODZI, 110028",
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "Salve Medica spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210706",
+    "BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000344_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ac02e76961cc5cb5d57864ca4d5609a15aa0bf10",
+     "rozmiar": 252594,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000344_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "f8479293104d5aa458c00a52ff77f82f069bc579",
+     "rozmiar": 260935,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chorób Rozrostowych 4242-217 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia urologiczna Łódź-Widzew 1640-413 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Pomorska 251 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Północna 42 Oddział Chemioterapii Łódź-Bałuty 4240-135 MINISTERSTWA SPRAW WEWNĘTRZNYCH i ADMINISTRACJI ul. Północna 42 W ŁODZI, 110028 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Urologii Łódź-Widzew ul. 4640-400 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Pomorska 251 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Onkologii Klinicznej 1240-696 Łódź-Górna ul. Rzgowska 281/289 6 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Oddział onkologii 4242-087 komandytowa, 210706 klinicznej/chemioterapii Łódź-Bałuty ul. Szparagowa 10 7 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Północna 42 PORADNIA ONKOLOGII 1240-138 MINISTERSTWA SPRAW WEWNĘTRZNYCH i ADMINISTRACJI KLINICZNEJ Łódź-Bałuty ul. W ŁODZI, 110028 Północna 42 8 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chemioterapii Nowotworów 4242-040 Traumatologii im. M. Kopernika w Łodzi, 110043 z Pododdziałem Chemioterapii Jednego Dnia - Klinika Chemioterapii Nowotworów Łódź-Górna ul. Pabianicka 62 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 10 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ONKOLOGII Łódź-Górna 4242-081 ul. Rzgowska 281/289 11 BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z Wrocław gen. Romualda Traugutta Poradnia Onkologiczna Łódź-Górna 1240-160 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021 57/59 ul. Kosynierów Gdyńskich 61 12 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Wojewódzka Przychodnia 1240-052 Traumatologii im. M. Kopernika w Łodzi, 110043 Onkologiczna Łódź-Górna ul. Pabianicka 62 13 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 14 BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z Wrocław gen. Romualda Traugutta Oddział Onkologii Klinicznej 4242-051 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021 57/59 Łódź-Górna ul. Kosynierów Gdyńskich 61"
+  },
+  {
+   "numer": "05-26-000343/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z POSTĘPUJĄCĄ RODZINNĄ CHOLESTAZĄ WEWNĄTRZWĄTROBOWĄ (PFIC)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z POSTĘPUJĄCĄ RODZINNĄ CHOLESTAZĄ WEWNĄTRZWĄTROBOWĄ (PFIC)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000343_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "7167ed1dfca78dc9b37c7b03ecf902939369f59d",
+     "rozmiar": 252785,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000343_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "e25dc3dcd77e2981b9b167bde5047b817cfc765e",
+     "rozmiar": 248474,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Gastroenterologii, Alergologii 4051-330 i Pediatrii Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia gastroenerologiczna dla 1051-704 dzieci Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Gastroenterologii 4050-357 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Gastroenterologiczna 1050-356 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Gastroenterologii, Żywienia 4051-284 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 klinicznego, Pediatrii i Alergologii Łódź ul. Sporna 36/50 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia gastroenterologiczna Łódź 1051-196 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Sporna 36/50"
+  },
+  {
+   "numer": "05-26-000342/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM UROTELIALNYM",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043",
+    "Powiatowe Centrum Zdrowia w Brzezinach - Spółka z ograniczoną odpowiedzialnością, 210540",
+    "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042",
+    "SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843",
+    "Poddębickie Centrum Zdrowia Spółka z ograniczoną odpowiedzialnością, 220338"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000342_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "b7089de3e822b5089845cdddec04b19aefbfb765",
+     "rozmiar": 253349,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000342_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "87ad1b189ba56ad7193959759d41dd650ab8fc66",
+     "rozmiar": 252512,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Pododdział Onkologiczny Radomsko 4240-308 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Onkologiczna Radomsko 1240-233 ul. Jagiellońska 36 3 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 4 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 5 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 6 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA ONKOLOGICZNA 1240-050 140042 Bełchatów ul. Czapliniecka 123 7 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 8 Poddębickie Centrum Zdrowia Spółka z ograniczoną Poddębice Mickiewicza 16 Oddział Onkologii Klinicznej i 4240-091 odpowiedzialnością, 220338 Chemioterapii Poddębice ul. Mickiewicza 16 9 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34"
+  },
+  {
+   "numer": "05-26-000341/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA HIPOFOSFATEMIĘ SPRZĘŻONĄ Z CHROMOSOMEM X (XLH)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000341_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "a30c1520998a84c6d976d55a82894e912f36e6bd",
+     "rozmiar": 252732,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW05/05_26_000341_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "558ea69672488882beafa46e4c94f9d47b94810a",
+     "rozmiar": 245755,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000340/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z PRZEWLEKŁĄ POKRZYWKĄ SPONTANICZNĄ",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z PRZEWLEKŁĄ POKRZYWKĄ SPONTANICZNĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "Salve Medica spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210706",
+    "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000340_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "7b2a2ba12a80a2ec4c5e2fd875535ac9b05e462b",
+     "rozmiar": 252803,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000340_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "7d8fe932d44fa2e6cefe0c642a5b373d4de0fe6f",
+     "rozmiar": 255463,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Alergologii, 4401-285 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Gastroenterologii i Żywienia Klinicznego Łódź ul. Sporna 36/50 5 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 6 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ DERMATOLOGICZNY 4200-007 140042 Bełchatów ul. Czapliniecka 123 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia alergologiczna Łódź ul. 1011-193 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Sporna 36/50 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000339/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA CZERNIAKA SKÓRY LUB BŁON ŚLUZOWYCH",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA CZERNIAKA SKÓRY LUB BŁON ŚLUZOWYCH",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043",
+    "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000339_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "2a55aede546602acdf68ca5173eaf578443be3fd",
+     "rozmiar": 253530,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000339_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "6c3e8d16967eca466227958dd20d287fc8c648c4",
+     "rozmiar": 243621,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Pododdział Onkologiczny Radomsko 4240-308 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Onkologiczna Radomsko 1240-233 ul. Jagiellońska 36 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123"
+  },
+  {
+   "numer": "05-26-000338/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE ZAPOBIEGAWCZE CHORYCH Z NAWRACAJĄCYMI NAPADAMI DZIEDZICZNEGO OBRZĘKU NACZYNIORUCHOWEGO O CIĘ",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE ZAPOBIEGAWCZE CHORYCH Z NAWRACAJĄCYMI NAPADAMI DZIEDZICZNEGO OBRZĘKU NACZYNIORUCHOWEGO O CIĘ",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000338_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "5d80b108566f434c246165971ed356472195e639",
+     "rozmiar": 252864,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW05/05_26_000338_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "99211ffea8618a212020ce0244c741bb09f17b57",
+     "rozmiar": 239343,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000337/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 200100",
+    "Fresenius Nephrocare Polska Spółka z ograniczoną odpowiedzialnością, 209273",
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "Salve Medica spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210706"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000337_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "3ae2023984118780218e5c729f1811033381db97",
+     "rozmiar": 253200,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000337_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "ccd7eccc12528f4a2fcc1d19f1f1b9ad0aac2d42",
+     "rozmiar": 254049,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Kutno Kutno ul. 1642-116 200100 Kościuszki 52 2 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 STACJA DIALIZ Sieradz ul. Armii 1642-003 odpowiedzialnością, 209273 Krajowej 7 3 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Łódź Łódź ul. Krakusa 1642-115 200100 15 4 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Pabianice ul. Jana 1642-122 odpowiedzialnością, 209273 Pawła II 68 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 PODODDZIAŁ DIALIZOTERAPII 4132-382 Łódź-Górna ul. Rzgowska 281/289 6 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Radomsko Radomsko 1642-059 200100 ul. Jagiellońska 36 7 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Tomaszów Mazowiecki 1642-057 200100 Tomaszów Mazowiecki ul. Jana Pawła II 35 8 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Piotrków Trybunalski 1642-182 odpowiedzialnością, 209273 ul. Adama Mickiewicza 24 9 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Wieluń ul. Szpitalna 16 1642-133 odpowiedzialnością, 209273 10 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Ambulatoryjna stacja dializ 1642-130 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10"
+  },
+  {
+   "numer": "05-26-000336/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014",
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Medycznego w Łodzi, 110056",
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "KRZYSZTOF SELMAJ, 210766"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000336_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "9fe561858177daa06f683ebb1628b69661210b6d",
+     "rozmiar": 252781,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000336_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "c4bc0554c0893832eb28192e652b8efc7cd0994a",
+     "rozmiar": 258190,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Neurologii Rozwojowej i 4221-430 Epileptologii Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Neurologiczna dla Dzieci 1221-692 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 PORADNIA NEUROLOGICZNA 1220-022 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 5 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 6 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 8 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 9 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Poradnia Neurologiczna 1220-001 Łódź-Widzew ul. Tylna 12 10 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Oddział Leczenia Jednego Dnia 4670-009 Łódź-Widzew ul. Tylna 12 11 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 ODDZIAŁ NEUROLOGICZNY 4220-021 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 12 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000335/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000335_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "4cca6079e211aa5a436289c737f27328ec29c39a",
+     "rozmiar": 253579,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000334/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000334_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "58683a6322881afc84a68e785bdad02298c8cc86",
+     "rozmiar": 252692,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000334_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "4a53fab3d84257b5bdf61d8c18b4cd46d7d1ecc4",
+     "rozmiar": 245404,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000333/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA ZAPALENIE BŁONY NACZYNIOWEJ OKA (ZBN)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA ZAPALENIE BŁONY NACZYNIOWEJ OKA (ZBN)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, 110009",
+    "Klinika Okulistyczna \"Jasne Błonia\" Spółka z ograniczoną odpowiedzialnością, 210231"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000333_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d4fe61f226293c7ca2401a7553f269572ea6405e",
+     "rozmiar": 253123,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000333_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0c600b1581a6858a1758f25d0064da438014442f",
+     "rozmiar": 243913,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 ODDZIAŁ OKULISTYCZNY 4600-006 110009 Łódź-Widzew ul. Milionowa 14 2 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 PORADNIA OKULISTYCZNA 1600-018 110009 Łódź-Widzew ul. Milionowa 14 3 Klinika Okulistyczna \"Jasne Błonia\" Spółka z ograniczoną Łódź Rojna 90 PORADNIA OKULISTYCZNA 1600-003 odpowiedzialnością, 210231 Łódź-Bałuty ul. Rojna 90"
+  },
+  {
+   "numer": "05-26-000332/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA ZAPALENIE ROGÓWKI WYWOŁANE PRZEZ ACANTHAMOEBA",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, 110009",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Medycznego w Łodzi, 110056",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000332_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "4f44e009799e0d707f74c887c9b58731b6cfe9e5",
+     "rozmiar": 252732,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000332_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "78388962341f15516244acb7a3b194298ec4d21d",
+     "rozmiar": 244123,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 PORADNIA OKULISTYCZNA 1600-018 110009 Łódź-Widzew ul. Milionowa 14 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 PORADNIA OKULISTYCZNA 1600-035 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA OKULISTYCZNA 1600-050 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113"
+  },
+  {
+   "numer": "05-26-000331/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z ŁUSZCZYCĄ",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z ŁUSZCZYCĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "Salve Medica spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210706",
+    "\"DERMOKLINIKA-CENTRUM MEDYCZNE\" SPÓŁKA CYWILNA M.KIERSTAN, J.NARBUTT, A.LESIAK, 210883",
+    "SALVE Spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000331_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "d13a86826f5b8049f51cd175bf3b002ad1acb597",
+     "rozmiar": 252876,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000331_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "754f6c88aff826b871c264a088b3281183d636f4",
+     "rozmiar": 249982,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 3 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 4 \"DERMOKLINIKA-CENTRUM MEDYCZNE\" SPÓŁKA CYWILNA Łódź Aleja T. Kościuszki 93 Poradnia dermatologiczna Łódź ul. 1200-001 M.KIERSTAN, J.NARBUTT, A.LESIAK, 210883 Aleja T. Kościuszki 93 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 SALVE Spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-146 komandytowa, 210005 Łódź-Widzew ul. Ks. Zdzisława Wujaka 5 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000330/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE IDIOPATYCZNEGO WŁÓKNIENIA PŁUC",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE IDIOPATYCZNEGO WŁÓKNIENIA PŁUC",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000330_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "23c8c53f876f3bebceeee21f046799cdf87f967b",
+     "rozmiar": 252781,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000330_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "6cf3f2b061b6c88f91b558d1ce8151851abca50f",
+     "rozmiar": 245539,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Kliniczny Oddział Gruźlicy i Chorób 4270-283 Płuc Radomsko ul. Jagiellońska 36 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Poradnia Pulmonologiczna dla 1272-361 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Dorosłych Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 3 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Pulmonologiczna 1272-225 Radomsko ul. Jagiellońska 36 4 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Oddział Kliniczny Pulmonologii 4272-360 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Ogólnej i Onkologicznej, Onkologii MEDYCZNEGO W ŁODZI, 110014 Klinicznej z Pododdziałem Endoskopii Układu Oddechowego Łódź-Polesie ul. Stefana Żeromskiego 113"
+  },
+  {
+   "numer": "05-26-000329/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA CZERNIAKA SKÓRY LUB BŁON ŚLUZOWYCH",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA CZERNIAKA SKÓRY LUB BŁON ŚLUZOWYCH",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Salve Medica spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210706",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000329_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f171518177cbc8316a885fe0cdf1a41308ce2813",
+     "rozmiar": 252770,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000329_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "56ce054f391087aca527e03460f9a783979f5c3f",
+     "rozmiar": 246960,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Oddział onkologii 4242-087 komandytowa, 210706 klinicznej/chemioterapii Łódź-Bałuty ul. Szparagowa 10 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Onkologii i 4249-460 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dziecięcej Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Onkologiczna 1249-464 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000328/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW ZE SPEKTRUM ZAPALENIA NERWÓW WZROKOWYCH I RDZENIA KRĘGOWEGO (NMOSD)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000328_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f51206418449e1463363a4e586bef86ba7eac94d",
+     "rozmiar": 253539,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW05/05_26_000328_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "0c94f5f1a08fc7381b69d845aa65179dabf9301e",
+     "rozmiar": 239175,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000327/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z RAKIEM RDZENIASTYM TARCZYCY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM RDZENIASTYM TARCZYCY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "Instytut Centrum Zdrowia Matki Polki, 110006"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000327_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c53a50c6251b20143b07d893b4bf19688b6b5f84",
+     "rozmiar": 253427,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000327_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "a072e44be66f97a6bf7de29d6bf4fac981133026",
+     "rozmiar": 248510,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Endokrynologii i Chorób 4030-298 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Wewnętrznych Łódź-Widzew ul. Pomorska 251 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Onkologii Klinicznej 1240-696 Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ONKOLOGII Łódź-Górna 4242-081 ul. Rzgowska 281/289 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia endokrynologiczna 1030-299 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000326/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE WSPOMAGAJĄCE ZABURZEŃ CYKLU MOCZNIKOWEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE WSPOMAGAJĄCE ZABURZEŃ CYKLU MOCZNIKOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000326_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "9145d742195e82876eaecda9778af3011672a854",
+     "rozmiar": 252627,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000326_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "60977d06b1e15f6736ddcc714bd8b49c95398fa4",
+     "rozmiar": 248248,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Pododdział Endokrynologii 4031-133 Dziecięcej Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Wrodzonych Wad 1009-663 Metabolicznych u Dzieci Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Endokrynologiczna 1030-667 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ENDOKRYNOLOGII I 4030-130 CHORÓB METABOLICZNYCH Łódź-Górna ul. Rzgowska 281/289 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000325/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE DOROSŁYCH PACJENTÓW Z ZESPOŁAMI MIELODYSPLASTYCZNYMI Z TOWARZYSZĄCĄ NIEDOKRWISTOŚCIĄ ZALEŻNĄ",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE DOROSŁYCH PACJENTÓW Z ZESPOŁAMI MIELODYSPLASTYCZNYMI Z TOWARZYSZĄCĄ NIEDOKRWISTOŚCIĄ ZALEŻNĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000325_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "7b29ecfa913c9c05c6934b0eb8e8605ea6de0c49",
+     "rozmiar": 252917,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000325_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "59150ed9eceb3146fb47ab2969e84493e19fd063",
+     "rozmiar": 246147,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematologii i 4070-260 Traumatologii im. M. Kopernika w Łodzi, 110043 Transplantologii - Klinika Hematologii Łódź-Górna ul. Pabianicka 62 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA HEMATOLOGICZNA 1070-062 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematologii Ogólnej 4070-261 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 4 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematoonkologii z 4070-262 Traumatologii im. M. Kopernika w Łodzi, 110043 Pododdziałem Chemioterapii Dziennej Łódź-Górna ul. Pabianicka 62"
+  },
+  {
+   "numer": "05-26-000324/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z NOWOTWORAMI NEUROENDOKRYNNYMI UKŁADU POKARMOWEGO Z ZASTOSOWANIEM RADIOFARMACEUTY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000324_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ef52c1e025ad9f0f250ca7b05f72b640ee8cb361",
+     "rozmiar": 252824,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000324_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "03f0be8164beb3444735aa03402790e8b71cf61c",
+     "rozmiar": 250250,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chorób Rozrostowych 4242-217 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Endokrynologii i Chorób 4030-298 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Wewnętrznych Łódź-Widzew ul. Pomorska 251 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chemioterapii Nowotworów 4242-040 Traumatologii im. M. Kopernika w Łodzi, 110043 z Pododdziałem Chemioterapii Jednego Dnia - Klinika Chemioterapii Nowotworów Łódź-Górna ul. Pabianicka 62 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Wojewódzka Przychodnia 1240-052 Traumatologii im. M. Kopernika w Łodzi, 110043 Onkologiczna Łódź-Górna ul. Pabianicka 62 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia endokrynologiczna 1030-299 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000323/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000323_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "2d921a19043b757d30e591279a3c9e79219b38c0",
+     "rozmiar": 253453,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000322/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE TERAPIĄ BEZINTERFERONOWĄ CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIE WĄTROBY TYPU C",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE TERAPIĄ BEZINTERFERONOWĄ CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIE WĄTROBY TYPU C",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000322_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c2490b5df2d671b0a74d459e46e41da1bd7f5e5f",
+     "rozmiar": 252886,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000321/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIA WĄTROBY TYPU B",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.12.2026 - 30.06.2031",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIA WĄTROBY TYPU B",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000321_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "601987173d271a35ac6b37fd404c42e02b1857ac",
+     "rozmiar": 252669,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000319/LSZ/03/5/01",
+   "status": "Unieważnione",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000319_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "0b9b57055ad6a00f762beb73bcb06c969b792a70",
+     "rozmiar": 252786,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Unieważnienie postępowania",
+     "plik": "pliki/OW05/05_26_000319_LSZ_03_5_01/Uniewaznienie_postepowania.pdf",
+     "sha1": "705df3239840f6db5a874c7949e5ea06a6ac4a41",
+     "rozmiar": 239088,
+     "typ": "pdf"
+    }
+   ]
+  },
+  {
+   "numer": "05-26-000318/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z RAKIEM NERKI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z RAKIEM NERKI",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Powiatowe Centrum Zdrowia w Brzezinach - Spółka z ograniczoną odpowiedzialnością, 210540",
+    "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042",
+    "SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843",
+    "INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000318_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "fe641eece77e7b08d05aa209d6833ea16279fcd5",
+     "rozmiar": 253360,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000318_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "ac3752d998bfc5440daeea46ccf77b11fb0ddadc",
+     "rozmiar": 249947,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 4 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 5 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 6 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77 7 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34"
+  },
+  {
+   "numer": "05-26-000317/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z ATOPOWYM ZAPALENIEM SKÓRY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z ATOPOWYM ZAPALENIEM SKÓRY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, 110016",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "Salve Medica spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210706",
+    "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014",
+    "SALVE Spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210005"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000317_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "9d5033b0a579de1ad1fa46fcbd0d619ec0d90fa4",
+     "rozmiar": 252602,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000317_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "7af0574bc48c09d2acf0e014de100103d7c3e533",
+     "rozmiar": 261060,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ Oddział Dermatologii, Dermatologii 4200-008 110016 Dziecięcej i Onkologicznej Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 2 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PORADNIA DERMATOLOGICZNA 1200-036 110016 Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 4 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia alergologiczna Łódź-Górna 1011-702 ul. Rzgowska 281/289 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 7 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 8 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Klinika Dermatologii i Wenerologii 4200-260 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź pl. gen. Józefa Hallera 1 MEDYCZNEGO W ŁODZI, 110014 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 11 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Pediatrii, Immunologii i 4401-450 Nefrologii Łódź-Górna ul. Rzgowska 281/289 12 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Centrum Diagnostyczno-Lecznicze 1200-262 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Chorób Skóry Łódź pl. gen. Józefa MEDYCZNEGO W ŁODZI, 110014 Hallera 1 13 SALVE Spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-255 komandytowa, 210005 Łódź-Bałuty ul. Łagiewnicka 53 14 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000316/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA RAKA GRUCZOŁU KROKOWEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA RAKA GRUCZOŁU KROKOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Powiatowe Centrum Zdrowia w Brzezinach - Spółka z ograniczoną odpowiedzialnością, 210540",
+    "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042",
+    "SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843",
+    "INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000316_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "ca8243d45b9ee2817dcb837e918025f78ed0dd49",
+     "rozmiar": 253462,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000316_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "2f54d85a914afa8d8e3f3addb024b497757a8462",
+     "rozmiar": 251395,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 4 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA ONKOLOGICZNA 1240-050 140042 Bełchatów ul. Czapliniecka 123 5 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 6 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 7 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77 8 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34"
+  },
+  {
+   "numer": "05-26-000315/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000315_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "05586a0f73a7b81db99887e5bf069db2ac3fdaab",
+     "rozmiar": 253547,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000315_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "32f01b7d3fbf33aeeae6667d576b6e5a1df4f3f4",
+     "rozmiar": 242138,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Kliniczny Oddział Kardiologii 4100-252 Radomsko ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Kardiologiczna Radomsko 1100-219 ul. Jagiellońska 36"
+  },
+  {
+   "numer": "05-26-000314/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z ATOPOWYM ZAPALENIEM SKÓRY",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Powiat",
+   "okres": "01.12.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z ATOPOWYM ZAPALENIEM SKÓRY",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042",
+    "Powiatowe Centrum Zdrowia w Brzezinach - Spółka z ograniczoną odpowiedzialnością, 210540"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000314_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "9df914a315b4686c61fd849db065e9e6a09e37ac",
+     "rozmiar": 253359,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000314_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0e18b68b4c0393c64948b718091e152b514ea92b",
+     "rozmiar": 245261,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA DERMATOLOGICZNA 1200-038 140042 Bełchatów ul. Czapliniecka 123 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Alergologiczna Brzeziny ul. 1010-074 ograniczoną odpowiedzialnością, 210540 Bohaterów Warszawy 2 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ DERMATOLOGICZNY 4200-007 140042 Bełchatów ul. Czapliniecka 123 4 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział 4401-003 ograniczoną odpowiedzialnością, 210540 Pediatryczno-Neonatologiczny Brzeziny ul. Marii Skłodowskiej-Curie 6"
+  },
+  {
+   "numer": "05-26-000118/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "PROFILAKTYCZNE LECZENIE CHORYCH NA MIGRENĘ PRZEWLEKŁĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrkowie Trybunalskim, 140039",
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Medycznego w Łodzi, 110014",
+    "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000118_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "5dac07b51c1b9550987b645d9196fba99359476c",
+     "rozmiar": 257414,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000118_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "8bf23b4613b94963941b44773b40b5166911887b",
+     "rozmiar": 253701,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 4 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 5 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA NEUROLOGICZNA 1220-048 140042 Bełchatów ul. Czapliniecka 123 6 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 7 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ NEUROLOGICZNY 4220-013 140042 Bełchatów ul. Czapliniecka 123 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251 9 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113"
+  },
+  {
+   "numer": "05-26-000117/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) -N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z ATYPOWYM ZESPOŁEM HEMOLITYCZNO-MOCZNICOWYM (AHUS)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.07.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z ATYPOWYM ZESPOŁEM HEMOLITYCZNO-MOCZNICOWYM (AHUS)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU MEDYCZNEGO, 110056"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000117_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "e55ae344f0bbdc417128e4e35d8828079bcd13a7",
+     "rozmiar": 257574,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000117_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "2623c09e6bb512b948ecccfe8ec3e30f11722830",
+     "rozmiar": 242696,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU Łódź dr. Stefana Kopcińskiego 22 Oddział Nefrologii Łódź-Śródmieście 4130-135 MEDYCZNEGO, 110056 ul. dr. Stefana Kopcińskiego 22 2 SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU Łódź dr. Stefana Kopcińskiego 22 PORADNIA NEFROLOGICZNA 1130-014 MEDYCZNEGO, 110056 Łódź-Śródmieście ul. dr. Stefana Kopcińskiego 22"
+  },
+  {
+   "numer": "05-26-000110/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW ZE SPASTYCZNOŚCIĄ KOŃCZYN Z UŻYCIEM TOKSYNY BOTULINOWEJ TYPU A",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW ZE SPASTYCZNOŚCIĄ KOŃCZYN Z UŻYCIEM TOKSYNY BOTULINOWEJ TYPU A",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrkowie Trybunalskim, 140039",
+    "Tomaszowskie Centrum Zdrowia Spółka z o.o, 240060",
+    "Wojewódzki Zespół Zakładów Opieki Zdrowotnej Centrum Leczenia Chorób Płuc i Rehabilitacji w Łodzi, 110108"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000110_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "6eebbdf04b3b84bcca8be66235e3b77080e18371",
+     "rozmiar": 257680,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000110_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "67791de3901d161a4cfff81ed50d16dc987a2d54",
+     "rozmiar": 245764,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Oddział rehabilitacji neurologicznej 4306-191 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Tomaszowskie Centrum Zdrowia Spółka z o.o, 240060 Tomaszów Mazowiecki Jana Pawła PORADNIA NEUROLOGICZNA 1220-032 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 3 Wojewódzki Zespół Zakładów Opieki Zdrowotnej Centrum Łódź Okólna 181 Oddział Rehabilitacji Neurologicznej 4306-119 Leczenia Chorób Płuc i Rehabilitacji w Łodzi, 110108 Łódź-Bałuty ul. Okólna 181 4 Tomaszowskie Centrum Zdrowia Spółka z o.o, 240060 Tomaszów Mazowiecki Jana Pawła ODDZIAŁ NEUROLOGICZNY 4220-003 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35"
+  },
+  {
+   "numer": "05-26-000109/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000109_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "f256fc066f071615e9a4e17d66dc1d3b177077c8",
+     "rozmiar": 257523,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000109_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0c94e7f74594c854c497f8189a3fa8db4ee083b9",
+     "rozmiar": 242680,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia urologiczna Łódź-Widzew 1640-413 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Pomorska 251 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA UROLOGICZNA 1640-068 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62"
+  },
+  {
+   "numer": "05-26-000108/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE PACJENTÓW Z NEUROGENNĄ NADREAKTYWNOŚCIĄ WYPIERACZA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE PACJENTÓW Z NEUROGENNĄ NADREAKTYWNOŚCIĄ WYPIERACZA",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrkowie Trybunalskim, 140039"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000108_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "452627c6b282672e5b62c2f5ec8676c23f30e359",
+     "rozmiar": 257602,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000108_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "c647d13ff996c8df717c4b1550e97b7e3353b9f7",
+     "rozmiar": 245497,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Pododdział Nefrologii dla Dzieci 4131-381 Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia nefrologiczna dla dzieci 1131-700 Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Oddział urologii ogólnej i 4640-219 Piotrkowie Trybunalskim, 140039 onkologicznej Piotrków Trybunalski ul. Rakowska 15 4 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Poradnia urologiczna Piotrków 1640-220 Piotrkowie Trybunalskim, 140039 Trybunalski ul. Rakowska 15"
+  },
+  {
+   "numer": "05-26-000107/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.04.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrkowie Trybunalskim, 140039",
+    "Instytut Centrum Zdrowia Matki Polki, 110006",
+    "SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Medycznego w Łodzi, 110014"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000107_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "5f85c99e2f595abbd0a3166753037ceb56fe0687",
+     "rozmiar": 257390,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000107_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "625c9e4fa4c7ee7363ed14c9d7511bc670355e70",
+     "rozmiar": 248497,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Neurologii Rozwojowej i 4221-430 Epileptologii Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Neurologiczna dla Dzieci 1221-692 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 ODDZIAŁ NEUROLOGICZNY 4220-010 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 5 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 6 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113"
+  },
+  {
+   "numer": "05-26-000074/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrkowie Trybunalskim, 140039",
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043",
+    "SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Medycznego w Łodzi, 110014",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058",
+    "KRZYSZTOF SELMAJ, 210766"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000074_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "05a2ad4b1c2a4f6a37bbb79b6fdeb1ef84c52111",
+     "rozmiar": 255883,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000074_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "5b541973b91079105cebc48efa070f274ac0c763",
+     "rozmiar": 255011,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 4 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 5 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 ODDZIAŁ NEUROLOGICZNY 4220-010 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 7 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 8 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Poradnia Neurologiczna 1220-001 Łódź-Widzew ul. Tylna 12 9 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Oddział Leczenia Jednego Dnia 4670-009 Łódź-Widzew ul. Tylna 12 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000073/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z TOCZNIEM RUMIENIOWATYM UKŁADOWYM (TRU, SLE)",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z TOCZNIEM RUMIENIOWATYM UKŁADOWYM (TRU, SLE)",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000073_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "3aab39945569dfd9f25cb02e9add07a6081ca87b",
+     "rozmiar": 255954,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000073_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "0c6004d342a24ade6c21aed1ecf73cd3f9a965da",
+     "rozmiar": 251824,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Nefrologiczna 1130-258 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dzienny Reumatologii 4281-465 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Dziecięcej Łódź ul. Sporna 36/50 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia reumatologiczna Łódź ul. 1281-198 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Sporna 36/50 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Nefrologii, Hipertensjologii i 4130-240 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Transplantologii Nerek Łódź-Widzew ul. Pomorska 251 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000072/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, 110016",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000072_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "faefb26e0fc5bd38ecd97daf4106223c361a16c5",
+     "rozmiar": 255935,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000072_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "c772ef4e067530460d5c63024b3da5ccaf5be44b",
+     "rozmiar": 248805,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ Oddział Dermatologii, Dermatologii 4200-008 110016 Dziecięcej i Onkologicznej Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 2 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PORADNIA DERMATOLOGICZNA 1200-036 110016 Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 5 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PODODDZIAŁ DERMATOLOGII 4201-009 110016 DLA DZIECI Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000071/LSZ/03/5/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) - N1 PROGRAM LEKOWY - LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.02.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000071_LSZ_03_5_01/Ogoszenie_postepowania.pdf",
+     "sha1": "cb852f5723c76e4a8e680d76ec647ec92f8707b4",
+     "rozmiar": 255898,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000071_LSZ_03_5_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "802e97d2ebe0861f31aa5d65d7006c18d46b6199",
+     "rozmiar": 245789,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Onkologii i 4249-460 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dzieci Starszych Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Pediatrii, Onkologii i 4249-472 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dzieci Młodszych Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Onkologiczna 1249-464 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000057/LSZ/03/5/03.0000.474.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) N1 - PROGRAM LEKOWY - LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.01.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043",
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000057_LSZ_03_5_03_0000_474_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "c6b7ba929e6ce8611810d763fff855ec4241f525",
+     "rozmiar": 255363,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000057_LSZ_03_5_03_0000_474_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "798e243ef2798a442345b7cb73b029ea7363d595",
+     "rozmiar": 245755,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+  },
+  {
+   "numer": "05-26-000056/LSZ/03/5/03.0000.470.02/01",
+   "status": "Rozstrzygnięte",
+   "opis": "(DŁ) N1 - PROGRAM LEKOWY - LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA W PRZEBIEGU DZIEDZICZN",
+   "przedmiot": "LECZENIE SZPITALNE - PROGRAMY LEKOWE",
+   "obszar": "Brak podziału - cały obszar OW",
+   "okres": "01.01.2026 - 30.06.2028",
+   "rok": 2026,
+   "ow": "05",
+   "woj": "łódzkie",
+   "program": "LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA W PRZEBIEGU DZIEDZICZN",
+   "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
+   ],
+   "wynik_pobrany": true,
+   "dokumenty": [
+    {
+     "nazwa": "Ogłoszenie postępowania",
+     "plik": "pliki/OW05/05_26_000056_LSZ_03_5_03_0000_470_02_01/Ogoszenie_postepowania.pdf",
+     "sha1": "1fea3f4e36f316e9c5f21166574dcac943fda7f8",
+     "rozmiar": 255695,
+     "typ": "pdf"
+    },
+    {
+     "nazwa": "Rozstrzygnięcie postępowania",
+     "plik": "pliki/OW05/05_26_000056_LSZ_03_5_03_0000_470_02_01/Rozstrzygniecie_postepowania.pdf",
+     "sha1": "59505292891dc549501ab1ebfafe7e0306abd31c",
+     "rozmiar": 243104,
+     "typ": "pdf"
+    }
+   ],
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+  }
+ ]
 }
