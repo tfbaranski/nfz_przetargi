@@ -42,7 +42,7 @@ def nice(s):
     return s[:1] + s[1:].lower() if s.isupper() else s
 
 
-def build(out: Path):
+def build(out: Path, shared=False):
     now = dt.datetime.now(TZ)
     recs, ows, progs = [], [], {}
     for p in PORTALS:
@@ -75,10 +75,20 @@ def build(out: Path):
     data = {"wygenerowano": now.isoformat(timespec="minutes"), "oddzialy": ows, "programy": progs, "rekordy": recs}
     out.mkdir(parents=True, exist_ok=True)
     for f in (ROOT / "site").rglob("*"):
+        if shared and "assets" in f.relative_to(ROOT / "site").parts:
+            continue  # w serwisie programylekowe.info.pl wspólny ../assets/theme.css
         if f.is_file():
             t = out / f.relative_to(ROOT / "site")
             t.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(f, t)
+    if shared:
+        ix = out / "index.html"
+        h = ix.read_text(encoding="utf-8").replace('href="assets/theme.css"', 'href="../assets/theme.css"')
+        h = h.replace('href="https://programylekowe.info.pl/"', 'href="../"').replace('href="https://programylekowe.info.pl/przegladarka/"', 'href="../przegladarka/"')
+        ix.write_text(h, encoding="utf-8")
+    summary = {"wygenerowano": data["wygenerowano"], "postepowania": len(recs),
+               "otwarte": sum(1 for r in recs if r["s"] == "Ogłoszone"), "oddzialy_ok": sum(1 for o in ows if o["ok"])}
+    (out / "meta.json").write_text(json.dumps(summary, ensure_ascii=False), encoding="utf-8")
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     if (ROOT / "docs" / "pliki").exists() and not (out / "pliki").exists():
         shutil.copytree(ROOT / "docs" / "pliki", out / "pliki", ignore=shutil.ignore_patterns("*.txt"))
@@ -86,4 +96,5 @@ def build(out: Path):
 
 
 if __name__ == "__main__":
-    build(Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_site")
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    build(Path(args[0]) if args else ROOT / "_site", shared="--shared" in sys.argv)
