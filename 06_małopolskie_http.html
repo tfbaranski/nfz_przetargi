@@ -1,0 +1,360 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head id="hHeader"><link href="App_Themes/CLTheme/base.css" type="text/css" rel="stylesheet" /><link href="App_Themes/CLTheme/base_ajax.css" type="text/css" rel="stylesheet" /><link href="App_Themes/CLTheme/base_prn.css" type="text/css" rel="stylesheet" /><title>
+	Portal Publiczny
+</title><meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link href="App_Themes/CLTheme/base.css" type="text/css" rel="stylesheet" /><link href="App_Themes/CLTheme/base_ajax.css" type="text/css" rel="stylesheet" />
+    <script type="text/javascript" language="javascript">
+        function openWindow(url, name, width, height) {
+            var dim = "width=" + width + ", height=" + height;
+            handle = window.open(url, name, 'toolbar=1, status=1, location=1, directories=1, menubar=1, resizable=1, left=0, top=0, scrollbars=1, ' + dim);
+        }
+
+
+
+    </script>
+    
+</head>
+<body id="MainBody">
+    <form method="post" action="./Main.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="smAjaxNetManager_HiddenField" id="smAjaxNetManager_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJNjE4Njk3ODA1DxYGHg1HNVdlYkZvcm1QYXJzFgAeEkc1V2ViRm9ybVJldERhdGFJZGQeEEc1V2ViRm9ybVJldERhdGEWABYCZg9kFgICBA9kFgJmD2QWDAIDDxYCHgVzdHlsZQXVAWJhY2tncm91bmQtcmVwZWF0Om5vLXJlcGVhdDtib3JkZXI6MnB4IHNvbGlkICMyMjIyMjI7d2lkdGg6OTcxcHg7YmFja2dyb3VuZC1pbWFnZTp1cmwoQXBwX1RoZW1lcy9DTFRoZW1lL2ltZy90aXRsZS1mdWxsLTEwMjQuanBnKTtoZWlnaHQ6OTVweDtwb3NpdGlvbjpyZWxhdGl2ZTtiYWNrZ3JvdW5kLWNvbG9yOmluaGVyaXQ7bWFyZ2luOmF1dG87bWFyZ2luLXRvcDoxMnB4OxYUAgEPFgIfAwXAAWZvbnQtZmFtaWx5OlRyZWJ1Y2hldCBNUzt0ZXh0LWFsaWduOmxlZnQ7d2lkdGg6MTAwcHg7dmVydGljYWwtYWxpZ246dGV4dC1ib3R0b207Zm9udC13ZWlnaHQ6Ym9sZDtsZWZ0OjIzcHg7cG9zaXRpb246YWJzb2x1dGU7YmFja2dyb3VuZC1jb2xvcjpUcmFuc3BhcmVudDtjb2xvcjojRjNGOEZGO3RvcDoxNXB4O2ZvbnQtc2l6ZToxNXB4O2QCAw8WAh8DBeEBZm9udC1mYW1pbHk6IlRyZWJ1Y2hldCBNUyI7dGV4dC1hbGlnbjpib3R0b207d2lkdGg6NzAwcHg7dmVydGljYWwtYWxpZ246dGV4dC1ib3R0b207Zm9udC13ZWlnaHQ6Ym9sZDtsZWZ0OjIycHg7aGVpZ2h0OjUwcHg7cG9zaXRpb246YWJzb2x1dGU7YmFja2dyb3VuZC1jb2xvcjpUcmFuc3BhcmVudDtjb2xvcjojRjNGOEZGO3RvcDozNnB4O292ZXJmbG93OnZpc2libGU7Zm9udC1zaXplOjQycHg7FgQCAQ8WAh4EVGV4dAUQUG9ydGFsIFB1YmxpY3pueWQCAw8PFgIfBAUaJm5ic3A7Jm5ic3A7MjAyNS4wNi4xLjMwMTFkZAIFDxYEHwMFlgF0ZXh0LWFsaWduOnJpZ2h0O3dpZHRoOjEwMHB4O3ZlcnRpY2FsLWFsaWduOmJvdHRvbTtmbG9hdDpyaWdodDtoZWlnaHQ6MjBweDtjb2xvcjpXaGl0ZTtiYWNrZ3JvdW5kLWNvbG9yOlRyYW5zcGFyZW50O21hcmdpbi1yaWdodDo4NHB4O21hcmdpbi10b3A6MzJweDseB1Zpc2libGVoFgICAQ8PFgIfBWhkZAIHDw8WAh8FaGRkAgkPDxYCHwVoZGQCCw8PFgIfBWhkZAINDw8WAh8FaGRkAg8PDxYCHwVoZGQCEQ8PFgIfBWhkZAITDw8WAh8FaGRkAgUPZBYCAgMPFgIfBWgWAmYPZBYCAgEPDxYGHglGb3JlQ29sb3IKTh4HRW5hYmxlZGgeBF8hU0ICBGRkAgcPDxYCHwVoZGQCEQ8PFgYfBAUkTWHFgm9wb2xza2kgT2RkemlhxYIgV29qZXfDs2R6a2kgTkZaHgdUb29sVGlwBT5NYcWCb3BvbHNraSBPZGR6aWHFgiBXb2pld8OzZHpraSBORlosIENpZW1uYSA2LCAzMS0wNTMgS3Jha8Ozdx4NT25DbGllbnRDbGljawUyamF2YXNjcmlwdDpvcGVuV2luZG93KCdodHRwOi8vd3d3Lm5mei1rcmFrb3cucGwnKTtkZAIVDw8WAh8KBbgBd2luZG93Lm9wZW4oJ2h0dHBzOi8vcG9ydGFsLm5mei1rcmFrb3cucGwvaGVscC9DTE8vQ0xPX1dPL2luZGV4Lmh0bWwnLCAnUG9tb2MnLCAnd2lkdGg9MTAwMCxoZWlnaHQ9NjAwLHRvcD03MCxsZWZ0PTMwLHRvb2xiYXJzPW5vLHNjcm9sbGJhcnM9eWVzLHN0YXR1cz1ubyxyZXNpemFibGU9bm8nKTsgcmV0dXJuIGZhbHNlO2RkAhsPPCsAEQMADxYEHgtfIURhdGFCb3VuZGceC18hSXRlbUNvdW50ZmQBEBYAFgAWAAwUKwAAZBgCBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WAQUbY3RsMDAkSXNOb3RQb2RtaW90UHVibGljem55BRRjdGwwMCRndkxvZ2luSGlzdG9yeQ88KwAMAQhmZAkDRYNpsgy1ft4Qizwcv6DeGiY5aMQbjhePXsgxn1z2" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/CLO_WO/WebResource.axd?d=dcGPX_KpmV8yr4aSvbC6KZA6b-Fz9c0RNzscV-h_BjLSKO59EOrjcOoohDpvQGyvazDI92wu0pQrm7LI4R5U1N9RobNfqeDFM8N6wHC6cUs1&amp;t=639319603518729781" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+var __cultureInfo = {"name":"pl-PL","numberFormat":{"CurrencyDecimalDigits":2,"CurrencyDecimalSeparator":",","IsReadOnly":true,"CurrencyGroupSizes":[3],"NumberGroupSizes":[3],"PercentGroupSizes":[3],"CurrencyGroupSeparator":" ","CurrencySymbol":"zł","NaNSymbol":"NaN","CurrencyNegativePattern":8,"NumberNegativePattern":1,"PercentPositivePattern":1,"PercentNegativePattern":1,"NegativeInfinitySymbol":"-∞","NegativeSign":"-","NumberDecimalDigits":2,"NumberDecimalSeparator":",","NumberGroupSeparator":" ","CurrencyPositivePattern":3,"PositiveInfinitySymbol":"∞","PositiveSign":"+","PercentDecimalDigits":2,"PercentDecimalSeparator":",","PercentGroupSeparator":" ","PercentSymbol":"%","PerMilleSymbol":"‰","NativeDigits":["0","1","2","3","4","5","6","7","8","9"],"DigitSubstitution":1},"dateTimeFormat":{"AMDesignator":"AM","Calendar":{"MinSupportedDateTime":"\/Date(-62135596800000)\/","MaxSupportedDateTime":"\/Date(253402297199999)\/","AlgorithmType":1,"CalendarType":1,"Eras":[1],"TwoDigitYearMax":2029,"IsReadOnly":true},"DateSeparator":".","FirstDayOfWeek":1,"CalendarWeekRule":2,"FullDateTimePattern":"dddd, d MMMM yyyy HH:mm:ss","LongDatePattern":"dddd, d MMMM yyyy","LongTimePattern":"HH:mm:ss","MonthDayPattern":"d MMMM","PMDesignator":"PM","RFC1123Pattern":"ddd, dd MMM yyyy HH\u0027:\u0027mm\u0027:\u0027ss \u0027GMT\u0027","ShortDatePattern":"dd.MM.yyyy","ShortTimePattern":"HH:mm","SortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd\u0027T\u0027HH\u0027:\u0027mm\u0027:\u0027ss","TimeSeparator":":","UniversalSortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd HH\u0027:\u0027mm\u0027:\u0027ss\u0027Z\u0027","YearMonthPattern":"MMMM yyyy","AbbreviatedDayNames":["niedz.","pon.","wt.","śr.","czw.","pt.","sob."],"ShortestDayNames":["niedz.","pon.","wt.","śr.","czw.","pt.","sob."],"DayNames":["niedziela","poniedziałek","wtorek","środa","czwartek","piątek","sobota"],"AbbreviatedMonthNames":["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru",""],"MonthNames":["styczeń","luty","marzec","kwiecień","maj","czerwiec","lipiec","sierpień","wrzesień","październik","listopad","grudzień",""],"IsReadOnly":true,"NativeCalendarName":"kalendarz gregoriański","AbbreviatedMonthGenitiveNames":["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru",""],"MonthGenitiveNames":["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia",""]},"eras":[1,"n.e.",null,0]};//]]>
+</script>
+
+<script src="/CLO_WO/ScriptResource.axd?d=C_Q6dLcmbd7cuHlZGSyrHuwkg6l14xekusi_PPS1bGLpmM2_iV-eGi2p1-wNU8lIyz3et_wCVZvDrt9uh83c3xCwN9hlIZbPyeiyPqxfZxkpTPz526yuXa4UTVnyD_hh0&amp;t=ffffffffec54f2d7" type="text/javascript"></script>
+<script src="/CLO_WO/ScriptResource.axd?d=XoeGxO9zvamBLcps9X0axE24uetUyv_wKjPf-cZ0FZeA0e7RC_uZll8oFp1RO7T46YFXcow4UUXTD4eUHzvO9d0rQ56k7k2InwWMF0v-pToGSthKDDN8VypTsCCFW1_8l_kwwiBH_BG_GYO1Yt2h0g2&amp;t=ffffffffec54f2d7" type="text/javascript"></script>
+<script src="/CLO_WO/Main.aspx?_TSM_HiddenField_=smAjaxNetManager_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.40412.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a1547e793-5b7e-48fe-8490-03a375b13a33%3ae4031945%3a475a4ef5%3aeffe2a26%3a1d3ed089%3a5546a2b%3a497ef277%3aa43b07eb%3a751cdd15%3adfad98a5%3a3cf12cf1" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+Sys.Services._AuthenticationService.DefaultWebServicePath = 'Authentication_JSON_AppService.axd';
+//]]>
+</script>
+
+<script src="Common/Scripts/cl.js?08112011" type="text/javascript"></script>
+<script src="Common/Scripts/HintWindow.js?08112011" type="text/javascript"></script>
+<script src="Common/Scripts/fields.js?08112011" type="text/javascript"></script>
+<script src="Common/Scripts/jquery-3.7.1.min.js" type="text/javascript"></script>
+<script src="Common/Scripts/DateTimeControl.js" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="371D1DCE" />
+	<input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="0" />
+	<input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdABJAp46BvyPDtgqLgNM+rGBJp0JC+pSQybnapWLw5umD33YaOGa9UPa9iaEZ3F55MAcOKWKwwDkkMSTXKsJRLEo7Om0mopY8d0FQamsgY8NssbeWA6rASmful49wGTPWgYaQ9/YWl526JV5zZ+QpBcLRy4bSg0N77cgyZldD5ckUNbo+xW9H8X22+nKEfDY9npGtmUsGgGsLxyLMkr5x9zKwkTeSA5xFG0TBlzh/KTMFEQpWFTbGIMhqsd/Lovkggy73KkHi3kg2J63+OKR8urEGAJHJcws5lz3uvgRlWXyAamUya484ChwYIMc10ap+n/e3S/Zo8Tp/NxximrC9iOnbwjz+rhLGUvHEcMn+ezdi1Pqdu19ntjW0YWn2Qg9CnPUNfwA6bQBsH3BhwHiRF/MR+Gthms9a75acv/cXPKag/w==" />
+</div>
+        <ul class="skipLinks">
+            <li><a href="#contrastChange" class="sr-only sr-only-focusable">Przejdź do zmiany kontrastu</a></li>
+            <!--All-->
+            <li><a href="#fontChange" class="sr-only sr-only-focusable">Przejdź do zmiany czcionki</a></li>
+            <!--All-->
+
+            <li><a href="#LinkPowrot" class="sr-only sr-only-focusable">Przejdź do przycisku Powrót</a></li>
+            <!--bez Main-->
+            <li><a href="#LinkPomoc" class="sr-only sr-only-focusable">Przejdź do przycisku Pomoc</a></li>
+            <!--bez Main-->
+            <li><a href="#Formularz" class="sr-only sr-only-focusable">Przejdź do formularza</a></li>
+            <!--tylko Postepowania-->
+            <li><a href="#PostepowaniaTable" class="sr-only sr-only-focusable">Przejdź do wyników wyszukiwania</a></li>
+            <!--tylko Postepowania-->
+
+            <li><a href="#tabMain" class="sr-only sr-only-focusable">Przejdź do zawartości </a></li>
+            <!--Dokumenty, Protesty, Kontakt-->
+
+            <li><a href="#ListaPostepowan" class="sr-only sr-only-focusable">Przejdź do listy postępowań</a></li>
+            <!--tylko Main-->
+            <li><a href="#footer" class="sr-only sr-only-focusable">Przejdź do stopki</a></li>
+            <!--All-->
+        </ul>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$smAjaxNetManager', 'form1', ['tctl00$upnlError','upnlError'], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+        <div id="containerWide">
+            <div id="customizedHeader" style="background-repeat:no-repeat;border:2px solid #222222;width:971px;background-image:url(App_Themes/CLTheme/img/title-full-1024.jpg);height:95px;position:relative;background-color:inherit;margin:auto;margin-top:12px;">
+                <div id="productName" style="font-family:Trebuchet MS;text-align:left;width:100px;vertical-align:text-bottom;font-weight:bold;left:23px;position:absolute;background-color:Transparent;color:#F3F8FF;top:15px;font-size:15px;">
+                </div>
+                <div id="appName" style="font-family:&quot;Trebuchet MS&quot;;text-align:bottom;width:700px;vertical-align:text-bottom;font-weight:bold;left:22px;height:50px;position:absolute;background-color:Transparent;color:#F3F8FF;top:36px;overflow:visible;font-size:42px;">
+                    Portal Publiczny
+                    <span id="lbAppVersion" style="font-size:10px;">&nbsp;&nbsp;2025.06.1.3011</span>
+                </div>
+                
+                <div class="contrast" id="contrastChange">
+                    <ul>
+                        <li>
+                            </li>
+                        <li>
+                            </li>
+                        <li>
+                            </li>
+                        <li>
+                            </li>
+                    </ul>
+                </div>
+                <div class="font" id="fontChange">
+                    <ul>
+                        <li>
+                            </li>
+                        <li>
+                            </li>
+                        <li>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+            <div id="ShadowTitleWide">
+                <div id="ShadowTitleLeft">
+                </div>
+                <div id="ShadowTitleRight">
+                </div>
+            </div>
+            <div id="mainWide">
+                
+<script type="text/javascript">
+    $('a[href="#ContentPlaceHolder1_btnReturn"], a[href="#ContentPlaceHolder1_albtPomoc"], a[href="#Formularz"], a[href="#PostepowaniaTable"], a[href="#tabMain"]').hide();
+</script>
+    <table id="tabMain" class="TableBody" style="width: 95%;">
+        <tr id="ContentPlaceHolder1_Tr1">
+	<td>
+                <div class="FormTextBlockWelcome">
+                    <table style="width: 100%">
+                        <tr>
+                            <td class="KonkursyImg">
+                            </td>
+                            <td id="ListaPostepowan">
+                                <table id="ContentPlaceHolder1_tbPostepowania" style="width: 100%">
+		<tr>
+			<td colspan="2">
+                                            <p class="FormSectionHeaderText">
+                                                Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia</p>
+                                        </td>
+		</tr>
+		<tr class="FunctionBlock">
+			<td class="ListArrowImg" style="width:3px;"></td>
+			<td><a id="ContentPlaceHolder1_lbtnPostepowania_2027" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lbtnPostepowania_2027&#39;,&#39;&#39;)">Informator o postępowaniach na rok 2027</a></td>
+		</tr>
+		<tr class="FunctionBlock">
+			<td class="ListArrowImg" style="width:3px;"></td>
+			<td><a id="ContentPlaceHolder1_lbtnPostepowania_2026" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lbtnPostepowania_2026&#39;,&#39;&#39;)">Informator o postępowaniach na rok 2026</a></td>
+		</tr>
+		<tr class="FunctionBlock">
+			<td class="ListArrowImg" style="width:3px;"></td>
+			<td><a id="ContentPlaceHolder1_lbtnPostepowania_2025" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lbtnPostepowania_2025&#39;,&#39;&#39;)">Informator o postępowaniach na rok 2025</a></td>
+		</tr>
+		<tr class="FunctionBlock">
+			<td class="ListArrowImg" style="width:3px;"></td>
+			<td><a id="ContentPlaceHolder1_lbtnPostepowania_2024" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lbtnPostepowania_2024&#39;,&#39;&#39;)">Informator o postępowaniach na rok 2024</a></td>
+		</tr>
+		<tr class="FunctionBlock">
+			<td class="ListArrowImg" style="width:3px;"></td>
+			<td><a id="ContentPlaceHolder1_lbtnPostepowania_2023" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lbtnPostepowania_2023&#39;,&#39;&#39;)">Informator o postępowaniach na rok 2023</a></td>
+		</tr>
+		<tr class="FunctionBlock">
+			<td class="ListArrowImg" style="width:3px;"></td>
+			<td><a id="ContentPlaceHolder1_lbtnPostepowania_2022" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lbtnPostepowania_2022&#39;,&#39;&#39;)">Informator o postępowaniach na rok 2022</a></td>
+		</tr>
+		<tr class="FunctionBlock">
+			<td class="ListArrowImg" style="width:3px;"></td>
+			<td><a id="ContentPlaceHolder1_lbtnPostepowania_2021" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lbtnPostepowania_2021&#39;,&#39;&#39;)">Informator o postępowaniach na rok 2021</a></td>
+		</tr>
+		<tr>
+			<td class="TableSmallRowSpacer" colspan="2"></td>
+		</tr>
+		<tr>
+			<td class="TableSmallRowSpacer" colspan="2"></td>
+		</tr>
+	</table>
+	
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </td>
+</tr>
+
+        
+    </table>
+    <div style="margin-top: 5px; margin-bottom: 10px; text-align: center;">
+        
+    </div>
+
+            </div>
+            <div id="ShadowMainWide">
+                <div id="ShadowMainLeft">
+                </div>
+                <div id="ShadowMainRight">
+                </div>
+            </div>
+            <div id="footer">
+                <p class="footer_menu">
+                    
+                    <a id="lbMain" href="javascript:__doPostBack(&#39;ctl00$lbMain&#39;,&#39;&#39;)">Strona główna</a>
+                     | 
+                    <a id="lbKontakt" href="javascript:__doPostBack(&#39;ctl00$lbKontakt&#39;,&#39;&#39;)">Kontakt</a>
+                     | 
+                    <a onclick="javascript:openWindow(&#39;http://www.nfz-krakow.pl&#39;);" id="lbOW" title="Małopolski Oddział Wojewódzki NFZ, Ciemna 6, 31-053 Kraków" href="javascript:__doPostBack(&#39;ctl00$lbOW&#39;,&#39;&#39;)">Małopolski Oddział Wojewódzki NFZ</a>
+                    |
+                <span> Copyright © Kamsoft </span>
+                    |
+                <a onclick="window.open(&#39;https://portal.nfz-krakow.pl/help/CLO/CLO_WO/index.html&#39;, &#39;Pomoc&#39;, &#39;width=1000,height=600,top=70,left=30,toolbars=no,scrollbars=yes,status=no,resizable=no&#39;); return false;" id="lbtnHelp" href="javascript:__doPostBack(&#39;ctl00$lbtnHelp&#39;,&#39;&#39;)">Dokumentacja aplikacji</a>
+                </p>
+            </div>
+        </div>
+        <div id="toolTipSwiadcz" class="tooltipEx">
+            <input type="hidden" name="ctl00$hfToolTipEnabled" id="hfToolTipEnabled" value="false" />
+            <div id="b1">
+                <h3>Historia logowań</h3>
+                <div style="color: Red">
+                    
+                </div>
+                <div>
+
+</div>
+            </div>
+        </div>
+        <script language="javascript" type="text/javascript">
+            function add_tooltip(sender, tooltip) {
+
+                sender.mouseover(function (kmouse) {
+                    tooltip.css({ opacity: 0.8, display: "none", left: kmouse.pageX + 15, top: kmouse.pageY + 15 }).fadeIn(400);
+                }).mouseout(function () {
+                    tooltip.fadeOut(400);
+                });
+            }
+            /*.mousemove(function (kmouse) {
+            tooltip.css({ left: kmouse.pageX + 15, top: kmouse.pageY + 15 });
+            })*/
+            $(document).ready(function () {
+
+                var toolTipSwiadczEnabled = $("input[id$=hfToolTipEnabled]").val();
+
+                if (toolTipSwiadczEnabled != null && toolTipSwiadczEnabled.toString() == "true") {
+                    var sender = $("span[id$=_lbAppVersion]");
+                    var toolTip = $("#toolTipSwiadcz");
+                    add_tooltip(sender, toolTip);
+                    var sender2 = $("span[id$=_lLoginLast]");
+                    if (sender2 != null) {
+                        add_tooltip(sender2, toolTip);
+                    }
+                }
+            });
+        </script>
+
+
+        <input type="hidden" name="ctl00$hfEmailESPPopup" id="hfEmailESPPopup" />
+        <div id="pnlEmailESP" class="FloatPanel" style="width:750px;padding: 25px; display: none;">
+	
+            <center>
+                <h3>Prosimy o uzupełnienie danych – adresów elektronicznych na które będzie doręczana korespondencja
+                    <br />
+                    w celu realizacji zadań, o których mowa w dziale IIIA i art. 173 ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych </h3>
+            </center>
+            <hr />
+            <div id="upnlError">
+		
+
+                    <br />
+                    
+                
+	</div>
+            <br />
+            <div>
+                <span id="LbEmail" style="display:inline-block;width:250px;">Adres e-mail</span>
+                <input name="ctl00$EmailInput" type="text" id="EmailInput" class="FormText" style="width:450px;" />
+            </div>
+            <br />
+            <br />
+            <div>
+                <span id="LbEsp" style="display:inline-block;width:250px;">Adres elektronicznej skrzynki podawczej (wymagane dla podmiotów publicznych)</span>
+                <input name="ctl00$EspInput" type="text" id="EspInput" class="FormText" style="width:450px;" />
+            </div>
+            <br />
+            <br />
+            <div>
+                <input id="IsNotPodmiotPubliczny" type="checkbox" name="ctl00$IsNotPodmiotPubliczny" /><label for="IsNotPodmiotPubliczny">Oświadczam, że nie jestem podmiotem publicznym w rozumieniu art. 2 Ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne</label>
+            </div>
+            <br />
+            <hr />
+            <div>
+                <strong>Po jednorazowym przesłaniu danych możliwość ich edycji w portalu zostanie zablokowana. W przypadku potrzeby zmiany tej informacji prosimy o kontakt z Oddziałem Wojewódzkim NFZ.
+                </strong>
+
+            </div>
+            <br />
+
+            <div>
+                Narodowy Fundusz Zdrowia zastrzega sobie prawo wykorzystywania otrzymanych adresów elektronicznych również do komunikacji wykraczającej poza ramy doręczania korespondencji
+                    w celu realizacji zadań, o których mowa w dziale IIIA i art. 173 ustawy.                    
+            </div>
+            <br />
+            <div>
+                Podstawa prawna:
+                    <ul>
+                        <li>Dział IIIA i art. 173 ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (t.j. Dz.U. z 2019 r. poz. 1373)</li>
+                        <li>Ustawa o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw z dnia 21 lutego 2019 r. (Dz.U. z 2019 r. poz. 399)</li>
+                    </ul>
+            </div>
+            <div style="text-align: right;">
+                <input type="submit" name="ctl00$BtnZapiszDane" value="Zapisz" id="BtnZapiszDane" disabled="disabled" class="aspNetDisabled" style="width:80px;" />
+            </div>
+            <br />
+        
+</div>
+        
+
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("smAjaxNetManager_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();
+theForm.oldSubmit = theForm.submit;
+theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+theForm.oldOnSubmit = theForm.onsubmit;
+theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"ModalPopupBackground","PopupControlID":"pnlEmailESP","dynamicServicePath":"/CLO_WO/Main.aspx","id":"mpeEmailESPPopup"}, null, null, $get("hfEmailESPPopup"));
+});
+//]]>
+</script>
+</form>
+    <iframe style="width: 0px; height: 0px; border: 0px;" src="https://portal.nfz-krakow.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"></iframe>
+
+
+
+
+
+</body>
+</html>

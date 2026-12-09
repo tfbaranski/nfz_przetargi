@@ -1,0 +1,1273 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="pl"><head id="hHeader"><link href="../App_Themes/CLTheme/base.css" type="text/css" rel="stylesheet"><link href="../App_Themes/CLTheme/base_ajax.css" type="text/css" rel="stylesheet"><link href="../App_Themes/CLTheme/base_prn.css" type="text/css" rel="stylesheet"><title>
+	Portal Publiczny
+</title><meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link href="../App_Themes/CLTheme/base.css" type="text/css" rel="stylesheet"><link href="../App_Themes/CLTheme/base_ajax.css" type="text/css" rel="stylesheet">
+    <script type="text/javascript" language="javascript">
+        function openWindow(url, name, width, height) {
+            var dim = "width=" + width + ", height=" + height;
+            handle = window.open(url, name, 'toolbar=1, status=1, location=1, directories=1, menubar=1, resizable=1, left=0, top=0, scrollbars=1, ' + dim);
+        }
+
+
+
+    </script>
+    
+<link href="/CLO_WO/WebResource.axd?d=0ltODrXmw1zL3Ug2tWqTCpOIHmj82vsLdwNFzQuAZnbyq6UZElJHAVz6XEtICOU_OjhXqeREU5HvuT5QixCPo0cxb7lXBoJqsthcNXxhqn-YvXdNbONjtRfgSClkVCdbFz-zGSe6jgLhOPms0syJbg2&amp;t=638865021450850000" type="text/css" rel="stylesheet"></head>
+<body id="MainBody">
+    <form method="post" action="./Postepowania.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="smAjaxNetManager_HiddenField" id="smAjaxNetManager_HiddenField" value=";;AjaxControlToolkit, Version=3.5.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e:en-US:1547e793-5b7e-48fe-8490-03a375b13a33:e4031945:475a4ef5:addc6819:5546a2b:d2e10b12:effe2a26:37e2e5c9:5a682656:c7029a2:e9e598a9:1d3ed089:92dce611:497ef277:a43b07eb:751cdd15:dfad98a5:3cf12cf1">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJMzEzNjYyMTAyDxYGHg1HNVdlYkZvcm1QYXJzFgEC6g8eEkc1V2ViRm9ybVJldERhdGFJZGQeEEc1V2ViRm9ybVJldERhdGEWABYCZg9kFgICBA9kFgJmD2QWDAIDDxYCHgVzdHlsZQXYAWJhY2tncm91bmQtcmVwZWF0Om5vLXJlcGVhdDtib3JkZXI6MnB4IHNvbGlkICMyMjIyMjI7d2lkdGg6OTcxcHg7YmFja2dyb3VuZC1pbWFnZTp1cmwoLi4vQXBwX1RoZW1lcy9DTFRoZW1lL2ltZy90aXRsZS1mdWxsLTEwMjQuanBnKTtoZWlnaHQ6OTVweDtwb3NpdGlvbjpyZWxhdGl2ZTtiYWNrZ3JvdW5kLWNvbG9yOmluaGVyaXQ7bWFyZ2luOmF1dG87bWFyZ2luLXRvcDoxMnB4OxYGAgEPFgIfAwXAAWZvbnQtZmFtaWx5OlRyZWJ1Y2hldCBNUzt0ZXh0LWFsaWduOmxlZnQ7d2lkdGg6MTAwcHg7dmVydGljYWwtYWxpZ246dGV4dC1ib3R0b207Zm9udC13ZWlnaHQ6Ym9sZDtsZWZ0OjIzcHg7cG9zaXRpb246YWJzb2x1dGU7YmFja2dyb3VuZC1jb2xvcjpUcmFuc3BhcmVudDtjb2xvcjojRjNGOEZGO3RvcDoxNXB4O2ZvbnQtc2l6ZToxNXB4O2QCAw8WAh8DBeEBZm9udC1mYW1pbHk6IlRyZWJ1Y2hldCBNUyI7dGV4dC1hbGlnbjpib3R0b207d2lkdGg6NzAwcHg7dmVydGljYWwtYWxpZ246dGV4dC1ib3R0b207Zm9udC13ZWlnaHQ6Ym9sZDtsZWZ0OjIycHg7aGVpZ2h0OjUwcHg7cG9zaXRpb246YWJzb2x1dGU7YmFja2dyb3VuZC1jb2xvcjpUcmFuc3BhcmVudDtjb2xvcjojRjNGOEZGO3RvcDozNnB4O292ZXJmbG93OnZpc2libGU7Zm9udC1zaXplOjQycHg7FgQCAQ8WAh4EVGV4dAUQUG9ydGFsIFB1YmxpY3pueWQCAw8PFgIfBAUfJm5ic3A7Jm5ic3A7MjAyNS4wNi4xLjMwMTEgfCBQMGRkAgUPFgQfAwWWAXRleHQtYWxpZ246cmlnaHQ7d2lkdGg6MTAwcHg7dmVydGljYWwtYWxpZ246Ym90dG9tO2Zsb2F0OnJpZ2h0O2hlaWdodDoyMHB4O2NvbG9yOldoaXRlO2JhY2tncm91bmQtY29sb3I6VHJhbnNwYXJlbnQ7bWFyZ2luLXJpZ2h0Ojg0cHg7bWFyZ2luLXRvcDozMnB4Ox4HVmlzaWJsZWgWAgIBDw8WAh8FaGRkAgUPZBYMAgEPD2QPEBYBZhYBFgIeDlBhcmFtZXRlclZhbHVlZBYBAgNkZAIFD2QWAmYPZBYCAgEPD2QWAh4Hb25DbGljawXnAXdpbmRvdy5vcGVuKCdodHRwOi8vYXBsaWthY2plLm5mei13cm9jbGF3LnBsL0hFTFBfS1MvQ0xPL0NMT19XTy85Rl80RF9CMl81MV9DOF9BQ18yRF8xMV9BOV9DMV81N185NF9FQl9BQV8xNF82Mi5odG0nLCAnUG9tb2MnLCAnd2lkdGg9MTAwMCxoZWlnaHQ9NjAwLHRvcD03MCxsZWZ0PTMwLHRvb2xiYXJzPW5vLHNjcm9sbGJhcnM9eWVzLHN0YXR1cz1ubyxyZXNpemFibGU9bm8nKTsgcmV0dXJuIGZhbHNlO2QCBw8WAh8FaGQCCQ9kFgJmD2QWEgIDDxAPFgYeDURhdGFUZXh0RmllbGQFBFRFWFQeDkRhdGFWYWx1ZUZpZWxkBQVWQUxVRR4LXyFEYXRhQm91bmRnZBAVBQlXc3p5c3RraWUKT2fFgm9zem9uZQ9Sb3pzdHJ6eWduacSZdGUNVW5pZXdhxbxuaW9uZQlPZHdvxYJhbmUVBQNBTEwUMjIsMjMsMjQsMjUsMjYsMjcsMjgCNDACNTACNjAUKwMFZ2dnZ2dkZAIVDxAPFgYfCAUEVEVYVB8JBQVWQUxVRR8KZ2QQFQwJV3N6eXN0a2llJEFNQlVMQVRPUllKTkEgT1BJRUtBIFNQRUNKQUxJU1RZQ1pOQSNJTk5FIFVTxYFVR0kgUkVBTElaT1dBTkUgVyBBUFRFS0FDSBhMRUNaRU5JRSBTVE9NQVRPTE9HSUNaTkUSTEVDWkVOSUUgU1pQSVRBTE5FLU9QSUVLQSBQU1lDSElBVFJZQ1pOQSBJIExFQ1pFTklFIFVaQUxFxbtOSUXFgxtQT0RTVEFXT1dBIE9QSUVLQSBaRFJPV09UTkEhUFJPRklMQUtUWUNaTkUgUFJPR1JBTVkgWkRST1dPVE5FFFBST0dSQU1ZIFBJTE9UQcW7T1dFFFJBVE9XTklDVFdPIE1FRFlDWk5FKcWaV0lBRENaRU5JQSBQSUVMxJhHTkFDWUpORSBJIE9QSUVLVcWDQ1pFHlpBT1BBVFJaRU5JRSBXIFdZUk9CWSBNRURZQ1pORRUMA0FMTAQwNDAyBDA0MjEEMDQwNwQwNDAzBDA0MDQEMDQwMQQwNDEwBDA0MTgEMDQxNgQwNDE0BDA0MTIUKwMMZ2dnZ2dnZ2dnZ2dnFgFmZAIZDxAPFgYfCAUEVEVYVB8JBQVWQUxVRR8KZ2QQFQ4JV3N6eXN0a2llXkFNQlVMQVRPUllKTkEgT1BJRUtBIFNQRUNKQUxJU1RZQ1pOQSAtIEFNQlVMQVRPUllKTkUgxZpXSUFEQ1pFTklBIERJQUdOT1NUWUNaTkUgS09TWlRPQ0jFgU9OTkUYTEVDWkVOSUUgU1RPTUFUT0xPR0lDWk5FKExFQ1pFTklFIFNaUElUQUxORSAtIE9ERFpJQcWBWSBTWlBJVEFMTkUkTEVDWkVOSUUgU1pQSVRBTE5FIC0gUFJPR1JBTVkgTEVLT1dFdUxFQ1pFTklFIFNaUElUQUxORSAtIMWaV0lBRENaRU5JQSBQT0RTVEFXT1dFR08gU1pQSVRBTE5FR08gU1lTVEVNVSBaQUJFWlBJRUNaRU5JQSDFmldJQURDWkXFgyBPUElFS0kgWkRST1dPVE5FSiAoUFNaKS1PUElFS0EgUFNZQ0hJQVRSWUNaTkEgSSBMRUNaRU5JRSBVWkFMRcW7TklFxYMbUE9EU1RBV09XQSBPUElFS0EgWkRST1dPVE5BIVBST0ZJTEFLVFlDWk5FIFBST0dSQU1ZIFpEUk9XT1RORRdQUk9HUkFNIFBJTE9UQcW7T1dZIENaUBRSQVRPV05JQ1RXTyBNRURZQ1pORTRSRUFMSVpBQ0pBIFpBTEVDQU5ZQ0ggU1pDWkVQSUXFgyBPQ0hST05OWUNIIFcgQVBURUNFKcWaV0lBRENaRU5JQSBQSUVMxJhHTkFDWUpORSBJIE9QSUVLVcWDQ1pFHlpBT1BBVFJaRU5JRSBXIFdZUk9CWSBNRURZQ1pORRUOA0FMTAQwMi8zBDA3LzEEMDMvMQQwMy81BDAzLzgEMDQvMQQwMTEzBDEwLzEEMTgvNAQxNi8xBDIxLzEEMTQvMQQxMi8yFCsDDmdnZ2dnZ2dnZ2dnZ2dnFgFmZAIlD2QWAgIBDw8WAh4DUk9LAuoPZBYCZg9kFgJmD2QWAgIPDzwrABEDAA8WBB8KZx4LXyFJdGVtQ291bnQC/QpkARAWABYAFgAMFCsAABYCZg9kFhYCAQ9kFgRmD2QWAgIBDw8WAh8EBQ4wMS4wMDAwLjE1OS4xNGRkAgEPZBYCAgEPDxYCHwQF5wHFmldJQURDWkVOSUEgTk9DTkVKIEkgxZpXScSEVEVDWk5FSiBPUElFS0kgWkRST1dPVE5FSiBVRFpJRUxBTkUgVyBXQVJVTktBQ0ggQU1CVUxBVE9SWUpOWUNIIEkgVyBNSUVKU0NVIFpBTUlFU1pLQU5JQSBMVUIgUE9CWVRVIMWaV0lBRENaRU5JT0JJT1JDWSBOQSBPQlNaQVJaRSBaQUJFWlBJRUNaRU5JQSBETyA1MCBUWVMuIMWaV0lBRENaRU5JT0JJT1JDw5NXIFcgWkFLUkVTSUUgUE9EU1RBV09XWU0tVUVkZAICD2QWBGYPZBYCAgEPDxYCHwQFDjAxLjAwMDAuMTU5LjE2ZGQCAQ9kFgICAQ8PFgIfBAXjAcWaV0lBRENaRU5JQSBOT0NORUogSSDFmldJxIRURUNaTkVKIE9QSUVLSSBaRFJPV09UTkVKIFVEWklFTEFORSBXIFdBUlVOS0FDSCBBTUJVTEFUT1JZSk5ZQ0ggSSBXIE1JRUpTQ1UgWkFNSUVTWktBTklBIExVQiBQT0JZVFUgxZpXSUFEQ1pFTklPQklPUkNZIE5BIE9CU1pBUlpFIFpBQkVaUElFQ1pFTkEgRE8gNTAgVFlTLiDFmldJQURDWkVOSU9CSU9SQ8OTVyBXIFpBS1JFU0lFIFBPRFNUQVdPV1lNZGQCAw9kFgRmD2QWAgIBDw8WAh8EBQ4wMS4wMDAwLjE2MC4xNGRkAgEPZBYCAgEPDxYCHwQF6QHFmldJQURDWkVOSUEgTk9DTkVKIEkgxZpXScSEVEVDWk5FSiBPUElFS0kgWkRST1dPVE5FSiBVRFpJRUxBTkUgVyBXQVJVTktBQ0ggQU1CVUxBVE9SWUpOWUNIIEkgVyBNSUVKU0NVIFpBTUlFU1pLQU5JQSBMVUIgUE9CWVRVIMWaV0lBRENaRU5JT0JJT1JDWSBOQSBPQlNaQVJaRSBaQUJFWlBJRUNaRU5JQSBETyA1MCBUWVMuIMWaV0lBRENaRU5JT0JJT1JDw5NXIFcgWkFLUkVTSUUgVVpVUEXFgU5JT05ZTS1VRWRkAgQPZBYEZg9kFgICAQ8PFgIfBAUOMDEuMDAwMC4xNjAuMTZkZAIBD2QWAgIBDw8WAh8EBeYBxZpXSUFEQ1pFTklBIE5PQ05FSiBJIMWaV0nEhFRFQ1pORUogT1BJRUtJIFpEUk9XT1RORUogVURaSUVMQU5FIFcgV0FSVU5LQUNIIEFNQlVMQVRPUllKTllDSCBJIFcgTUlFSlNDVSBaQU1JRVNaS0FOSUEgTFVCIFBPQllUVSDFmldJQURDWkVOSU9CSU9SQ1kgTkEgT0JTWkFSWkUgWkFCRVpQSUVDWkVOSUEgRE8gNTAgVFlTLiDFmldJQURDWkVOSU9CSU9SQ8OTVyBXIFpBS1JFU0lFIFVaVVBFxYFOSU9OWU1kZAIFD2QWBGYPZBYCAgEPDxYCHwQFDjAxLjAwMDAuMTYxLjE0ZGQCAQ9kFgICAQ8PFgIfBAXvAcWaV0lBRENaRU5JQSBOT0NORUogSSDFmldJxIRURUNaTkVKIE9QSUVLSSBaRFJPV09UTkVKIFVEWklFTEFORSBXIFdBUlVOS0FDSCBBTUJVTEFUT1JZSk5ZQ0ggSSBXIE1JRUpTQ1UgWkFNSUVTWktBTklBIExVQiBQT0JZVFUgxZpXSUFEQ1pFTklPQklPUkNZIE5BIE9CU1pBUlpFIFpBQkVaUElFQ1pFTklBIFBPV1nFu0VKIDUwIFRZUy4gxZpXSUFEQ1pFTklPQklPUkPDk1cgVyBaQUtSRVNJRSBQT0RTVEFXT1dZTSAtIFVFZGQCBg9kFgRmD2QWAgIBDw8WAh8EBQ4wMS4wMDAwLjE2MS4xNmRkAgEPZBYCAgEPDxYCHwQF6gHFmldJQURDWkVOSUEgTk9DTkVKIEkgxZpXScSEVEVDWk5FSiBPUElFS0kgWkRST1dPVE5FSiBVRFpJRUxBTkUgVyBXQVJVTktBQ0ggQU1CVUxBVE9SWUpOWUNIIEkgVyBNSUVKU0NVIFpBTUlFU1pLQU5JQSBMVUIgUE9CWVRVIMWaV0lBRENaRU5JT0JJT1JDWSBOQSBPQlNaQVJaRSBaQUJFWlBJRUNaRU5JQSBQT1dZxbtFSiA1MCBUWVMuIMWaV0lBRENaRU5JT0JJT1JDw5NXIFcgWkFLUkVTSUUgUE9EU1RBV09XWU1kZAIHD2QWBGYPZBYCAgEPDxYCHwQFDjAxLjAwMDAuMTYyLjE0ZGQCAQ9kFgICAQ8PFgIfBAXxAcWaV0lBRENaRU5JQSBOT0NORUogSSDFmldJxIRURUNaTkVKIE9QSUVLSSBaRFJPV09UTkVKIFVEWklFTEFORSBXIFdBUlVOS0FDSCBBTUJVTEFUT1JZSk5ZQ0ggSSBXIE1JRUpTQ1UgWkFNSUVTWktBTklBIExVQiBQT0JZVFUgxZpXSUFEQ1pFTklPQklPUkNZIE5BIE9CU1pBUlpFIFpBQkVaUElFQ1pFTklBIFBPV1nFu0VKIDUwIFRZUy4gxZpXSUFEQ1pFTklPQklPUkPDk1cgVyBaQUtSRVNJRSBVWlVQRcWBTklPTllNIC0gVUVkZAIID2QWBGYPZBYCAgEPDxYCHwQFDjAxLjAwMDAuMTYyLjE2ZGQCAQ9kFgICAQ8PFgIfBAXsAcWaV0lBRENaRU5JQSBOT0NORUogSSDFmldJxIRURUNaTkVKIE9QSUVLSSBaRFJPV09UTkVKIFVEWklFTEFORSBXIFdBUlVOS0FDSCBBTUJVTEFUT1JZSk5ZQ0ggSSBXIE1JRUpTQ1UgWkFNSUVTWktBTklBIExVQiBQT0JZVFUgxZpXSUFEQ1pFTklPQklPUkNZIE5BIE9CU1pBUlpFIFpBQkVaUElFQ1pFTklBIFBPV1nFu0VKIDUwIFRZUy4gxZpXSUFEQ1pFTklPQklPUkPDk1cgVyBaQUtSRVNJRSBVWlVQRcWBTklPTllNZGQCCQ9kFgRmD2QWAgIBDw8WAh8EBQ4wMS4wMDEwLjA5NC4wMWRkAgEPZBYCAgEPDxYCHwQFGMWaV0lBRENaRU5JQSBMRUtBUlpBIFBPWmRkAgoPZBYEZg9kFgICAQ8PFgIfBAUOMDEuMDAxMC4xMDcuMTFkZAIBD2QWAgIBDw8WAh8EBUDFmldJQURDWkVOSUEgTEVLQVJaQSBXIFBPWiBXIFJBTUFDSCBSRUFMSVpBQ0pJIFBST0ZJTEFLVFlLSSBDaFVLZGQCCw8PFgIfBWhkZAIxD2QWAgIBD2QWAmYPZBYCZg9kFgQCDw8WAh8FaGQCEQ88KwARAwAPFgQfCmcfDAIeZAEQFgAWABYADBQrAAAWAmYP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LnBsJyk7ZGQCFQ8PFgIfEgW+AXdpbmRvdy5vcGVuKCdodHRwOi8vYXBsaWthY2plLm5mei13cm9jbGF3LnBsL0hFTFBfS1MvQ0xPL0NMT19XTy9pbmRleC5odG1sJywgJ1BvbW9jJywgJ3dpZHRoPTEwMDAsaGVpZ2h0PTYwMCx0b3A9NzAsbGVmdD0zMCx0b29sYmFycz1ubyxzY3JvbGxiYXJzPXllcyxzdGF0dXM9bm8scmVzaXphYmxlPW5vJyk7IHJldHVybiBmYWxzZTtkZAIbDzwrABECARAWABYAFgAMFCsAAGQYBgU2Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSR1Y1Rlcnl0R21pbmFEaWN0JGd2S2NTbFRlcnl0DzwrAAwBCAKpA2QFN2N0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkdWNUZXJ5dFBvd2lhdERpY3QkZ3ZLY1NsVGVyeXQPPCsADAEIAgNkBTVjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJHVjVXNsdWdpRGljdCRndktjU2xVc2x1Z1YwMQ88KwAMAQgCjQFkBRRjdGwwMCRndkxvZ2luSGlzdG9yeQ9nZAUoY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYQ88KwAMAQgCA2QFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYZBSFjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGliQ2FsT2QFIWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkaWJDYWxEbwUnY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRpYlpha3Jlc1VzbHVnBSRjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGNiUHJvdGVzdHkFOWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3ZQb3N0ZXBvd2FuaWEkY3RsMDIkaWJQcm90ZXN0eQU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYSRjdGwwMyRpYlByb3Rlc3R5BTljdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGd2UG9zdGVwb3dhbmlhJGN0bDA0JGliUHJvdGVzdHkFOWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3ZQb3N0ZXBvd2FuaWEkY3RsMDUkaWJQcm90ZXN0eQU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYSRjdGwwNiRpYlByb3Rlc3R5BTljdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGd2UG9zdGVwb3dhbmlhJGN0bDA3JGliUHJvdGVzdHkFOWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3ZQb3N0ZXBvd2FuaWEkY3RsMDgkaWJQcm90ZXN0eQU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYSRjdGwwOSRpYlByb3Rlc3R5BTljdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGd2UG9zdGVwb3dhbmlhJGN0bDEwJGliUHJvdGVzdHkFOWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3ZQb3N0ZXBvd2FuaWEkY3RsMTEkaWJQcm90ZXN0eQU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYSRjdGwxMiRpYlByb3Rlc3R5BTljdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGd2UG9zdGVwb3dhbmlhJGN0bDEzJGliUHJvdGVzdHkFOWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3ZQb3N0ZXBvd2FuaWEkY3RsMTQkaWJQcm90ZXN0eQU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYSRjdGwxNSRpYlByb3Rlc3R5BTljdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGd2UG9zdGVwb3dhbmlhJGN0bDE2JGliUHJvdGVzdHkFOWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3ZQb3N0ZXBvd2FuaWEkY3RsMTckaWJQcm90ZXN0eQU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYSRjdGwxOCRpYlByb3Rlc3R5BTljdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGd2UG9zdGVwb3dhbmlhJGN0bDE5JGliUHJvdGVzdHkFOWN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3ZQb3N0ZXBvd2FuaWEkY3RsMjAkaWJQcm90ZXN0eQU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRndlBvc3RlcG93YW5pYSRjdGwyMSRpYlByb3Rlc3R5BRtjdGwwMCRJc05vdFBvZG1pb3RQdWJsaWN6bnkiHwdWsvvNmGM9me2AqFaMrqioqT7F/2e5/URhg1OmtQ==">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/CLO_WO/WebResource.axd?d=Ka7mXnRNB7EmR7R-B8jAnPxp8OoglIMhji48qbGuZm31x3accgi7woOalZuEcjAJXkjg5S1v9vcIblkfLxCKrPSGe41en5OCAisn0FID-EM1&amp;t=639320137590353778" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+var __cultureInfo = {"name":"pl-PL","numberFormat":{"CurrencyDecimalDigits":2,"CurrencyDecimalSeparator":",","IsReadOnly":true,"CurrencyGroupSizes":[3],"NumberGroupSizes":[3],"PercentGroupSizes":[3],"CurrencyGroupSeparator":" ","CurrencySymbol":"zł","NaNSymbol":"NaN","CurrencyNegativePattern":8,"NumberNegativePattern":1,"PercentPositivePattern":1,"PercentNegativePattern":1,"NegativeInfinitySymbol":"-∞","NegativeSign":"-","NumberDecimalDigits":2,"NumberDecimalSeparator":",","NumberGroupSeparator":" ","CurrencyPositivePattern":3,"PositiveInfinitySymbol":"∞","PositiveSign":"+","PercentDecimalDigits":2,"PercentDecimalSeparator":",","PercentGroupSeparator":" ","PercentSymbol":"%","PerMilleSymbol":"‰","NativeDigits":["0","1","2","3","4","5","6","7","8","9"],"DigitSubstitution":1},"dateTimeFormat":{"AMDesignator":"AM","Calendar":{"MinSupportedDateTime":"\/Date(-62135596800000)\/","MaxSupportedDateTime":"\/Date(253402297199999)\/","AlgorithmType":1,"CalendarType":1,"Eras":[1],"TwoDigitYearMax":2029,"IsReadOnly":true},"DateSeparator":".","FirstDayOfWeek":1,"CalendarWeekRule":2,"FullDateTimePattern":"dddd, d MMMM yyyy HH:mm:ss","LongDatePattern":"dddd, d MMMM yyyy","LongTimePattern":"HH:mm:ss","MonthDayPattern":"d MMMM","PMDesignator":"PM","RFC1123Pattern":"ddd, dd MMM yyyy HH\u0027:\u0027mm\u0027:\u0027ss \u0027GMT\u0027","ShortDatePattern":"dd.MM.yyyy","ShortTimePattern":"HH:mm","SortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd\u0027T\u0027HH\u0027:\u0027mm\u0027:\u0027ss","TimeSeparator":":","UniversalSortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd HH\u0027:\u0027mm\u0027:\u0027ss\u0027Z\u0027","YearMonthPattern":"MMMM yyyy","AbbreviatedDayNames":["niedz.","pon.","wt.","śr.","czw.","pt.","sob."],"ShortestDayNames":["nie","pon","wto","śro","czw","pią","sob"],"DayNames":["niedziela","poniedziałek","wtorek","środa","czwartek","piątek","sobota"],"AbbreviatedMonthNames":["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru",""],"MonthNames":["styczeń","luty","marzec","kwiecień","maj","czerwiec","lipiec","sierpień","wrzesień","październik","listopad","grudzień",""],"IsReadOnly":true,"NativeCalendarName":"kalendarz gregoriański","AbbreviatedMonthGenitiveNames":["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru",""],"MonthGenitiveNames":["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia",""]},"eras":[1,"n.e.",null,0]};//]]>
+</script>
+
+<script src="/CLO_WO/ScriptResource.axd?d=Nbb1scwfsRzgcqQqwQ1zk670AyQfHP4IMRBxunLETFlz2FynD8pHy_i3aEhCzqeXZ4siXdtZBcbni2wlsChYWo_sPGrSkxA_EP-aTkHK-nVjBbBgU1VDjjszfCG_tBFV0&amp;t=ffffffffec54f2d7" type="text/javascript"></script>
+<script src="/CLO_WO/ScriptResource.axd?d=eRXZYREB-25Ng3Pvl0RLzlrlkrT1urty9TlvndW303A8drQhG2qkguDuFO-MJ4FVBHwZm2FuJFgrFNSe2zbXmHfnSdCfWlHHJgbtV_qRqAVIeU5bYnUEh1zH3O5S9nDgIQgvadtPMdPxGkySgz2_7A2&amp;t=ffffffffec54f2d7" type="text/javascript"></script>
+<script src="/CLO_WO/Konkurs/Postepowania.aspx?_TSM_HiddenField_=smAjaxNetManager_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.40412.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a1547e793-5b7e-48fe-8490-03a375b13a33%3ae4031945%3a475a4ef5%3aaddc6819%3a5546a2b%3ad2e10b12%3aeffe2a26%3a37e2e5c9%3a5a682656%3ac7029a2%3ae9e598a9%3a1d3ed089%3a92dce611%3a497ef277%3aa43b07eb%3a751cdd15%3adfad98a5%3a3cf12cf1" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+Sys.Services._AuthenticationService.DefaultWebServicePath = '../Authentication_JSON_AppService.axd';
+//]]>
+</script>
+
+<script src="../Common/Scripts/cl.js?08112011" type="text/javascript"></script>
+<script src="../Common/Scripts/HintWindow.js?08112011" type="text/javascript"></script>
+<script src="../Common/Scripts/fields.js?08112011" type="text/javascript"></script>
+<script src="../Common/Scripts/jquery-3.7.1.min.js" type="text/javascript"></script>
+<script src="../Common/Scripts/DateTimeControl.js" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="6E519F25">
+	<input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="0">
+	<input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0">
+</div>
+        <ul class="skipLinks">
+            <li><a href="#contrastChange" class="sr-only sr-only-focusable">Przejdź do zmiany kontrastu</a></li>
+            <!--All-->
+            <li><a href="#fontChange" class="sr-only sr-only-focusable">Przejdź do zmiany czcionki</a></li>
+            <!--All-->
+
+            <li><a href="#LinkPowrot" class="sr-only sr-only-focusable">Przejdź do przycisku Powrót</a></li>
+            <!--bez Main-->
+            <li><a href="#LinkPomoc" class="sr-only sr-only-focusable">Przejdź do przycisku Pomoc</a></li>
+            <!--bez Main-->
+            <li><a href="#Formularz" class="sr-only sr-only-focusable">Przejdź do formularza</a></li>
+            <!--tylko Postepowania-->
+            <li><a href="#PostepowaniaTable" class="sr-only sr-only-focusable">Przejdź do wyników wyszukiwania</a></li>
+            <!--tylko Postepowania-->
+
+            <li><a href="#tabMain" class="sr-only sr-only-focusable" style="display: none;">Przejdź do zawartości </a></li>
+            <!--Dokumenty, Protesty, Kontakt-->
+
+            <li><a href="#ListaPostepowan" class="sr-only sr-only-focusable" style="display: none;">Przejdź do listy postępowań</a></li>
+            <!--tylko Main-->
+            <li><a href="#footer" class="sr-only sr-only-focusable">Przejdź do stopki</a></li>
+            <!--All-->
+        </ul>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$smAjaxNetManager', 'form1', ['tctl00$ContentPlaceHolder1$upnlPomoc','ContentPlaceHolder1_upnlPomoc','fctl00$ContentPlaceHolder1$upnlWyszukiwanie','ContentPlaceHolder1_upnlWyszukiwanie','tctl00$ContentPlaceHolder1$ucUslugiDict$upnlHierarchicalDictionary','ContentPlaceHolder1_ucUslugiDict_upnlHierarchicalDictionary','tctl00$ContentPlaceHolder1$ucTerytPowiatDict$upnlHierarchicalDictionary','ContentPlaceHolder1_ucTerytPowiatDict_upnlHierarchicalDictionary','tctl00$ContentPlaceHolder1$ucTerytGminaDict$upnlHierarchicalDictionary','ContentPlaceHolder1_ucTerytGminaDict_upnlHierarchicalDictionary','tctl00$ContentPlaceHolder1$upnlPostepowania','ContentPlaceHolder1_upnlPostepowania','tctl00$upnlError','upnlError'], ['ctl00$ContentPlaceHolder1$ddlRodzajSwiadczenia','ContentPlaceHolder1_ddlRodzajSwiadczenia','ctl00$ContentPlaceHolder1$ddlTypUmowy','ContentPlaceHolder1_ddlTypUmowy','ctl00$ContentPlaceHolder1$btnClear','ContentPlaceHolder1_btnClear'], ['ctl00$ContentPlaceHolder1$btnSearch','ContentPlaceHolder1_btnSearch'], 90, 'ctl00');
+//]]>
+</script>
+
+        <div id="containerWide">
+            <div id="customizedHeader" style="background-repeat:no-repeat;border:2px solid #222222;width:971px;background-image:url(../App_Themes/CLTheme/img/title-full-1024.jpg);height:95px;position:relative;background-color:inherit;margin:auto;margin-top:12px;">
+                <div id="productName" style="font-family:Trebuchet MS;text-align:left;width:100px;vertical-align:text-bottom;font-weight:bold;left:23px;position:absolute;background-color:Transparent;color:#F3F8FF;top:15px;font-size:15px;">
+                </div>
+                <div id="appName" style="font-family:&quot;Trebuchet MS&quot;;text-align:bottom;width:700px;vertical-align:text-bottom;font-weight:bold;left:22px;height:50px;position:absolute;background-color:Transparent;color:#F3F8FF;top:36px;overflow:visible;font-size:42px;">
+                    Portal Publiczny
+                    <span id="lbAppVersion" style="font-size:10px;">&nbsp;&nbsp;2025.06.1.3011 | P0</span>
+                </div>
+                
+                <div class="contrast" id="contrastChange">
+                    <ul>
+                        <li>
+                            <a id="Lbtn_contrastWB" class="contr_1" href="javascript:__doPostBack('ctl00$Lbtn_contrastWB','')">Kontrast biało-czarny</a></li>
+                        <li>
+                            <a id="Lbtn_contrastBW" class="contr_2" href="javascript:__doPostBack('ctl00$Lbtn_contrastBW','')">Kontrast czarno-biały</a></li>
+                        <li>
+                            <a id="Lbtn_contrastYB" class="contr_3" href="javascript:__doPostBack('ctl00$Lbtn_contrastYB','')">Kontrast żółto-czarny</a></li>
+                        <li>
+                            <a id="Lbtn_contrastBY" class="contr_4" href="javascript:__doPostBack('ctl00$Lbtn_contrastBY','')">Kontrast czarno-żółty</a></li>
+                    </ul>
+                </div>
+                <div class="font" id="fontChange">
+                    <ul>
+                        <li>
+                            <a id="Lbtn_fontS" class="fontDefault" href="javascript:__doPostBack('ctl00$Lbtn_fontS','')">Czcionka domyślna</a></li>
+                        <li>
+                            <a id="Lbtn_fontM" class="fontBigger" href="javascript:__doPostBack('ctl00$Lbtn_fontM','')">Czcionka średnia</a></li>
+                        <li>
+                            <a id="Lbtn_fontL" class="fontBig" href="javascript:__doPostBack('ctl00$Lbtn_fontL','')">Czcionka duża</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="ShadowTitleWide">
+                <div id="ShadowTitleLeft">
+                </div>
+                <div id="ShadowTitleRight">
+                </div>
+            </div>
+            <div id="mainWide">
+                
+    <script type="text/javascript">
+        $('a[href="#tabMain"], a[href="#ListaPostepowan"]').hide();
+</script>
+    
+    <table id="tabMain" class="TableBody" style="width: 95%">
+        <tbody><tr>
+            <td>
+                <div class="PageHeaderText">
+                    Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td style="height: 66px; width: 919px;">
+                <div class="PanelTextBlock">
+                    <table class="FunctionBlock" style="width: 100%">
+                        <tbody><tr>
+                            <td class="FunctionArrowImg">
+                            </td>
+                            <td style="width: 8%" id="LinkPowrot">
+                                <a id="ContentPlaceHolder1_btnReturn" title="Link do poprzedniej strony" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$btnReturn','')">Powrót</a>
+                            </td>
+                            <td class="FunctionArrowImg">
+                            </td>
+                            <td id="LinkPomoc">
+                                <div id="ContentPlaceHolder1_upnlPomoc">
+	
+                                        <a onclick="window.open('http://aplikacje.nfz-wroclaw.pl/HELP_KS/CLO/CLO_WO/9F_4D_B2_51_C8_AC_2D_11_A9_C1_57_94_EB_AA_14_62.htm', 'Pomoc', 'width=1000,height=600,top=70,left=30,toolbars=no,scrollbars=yes,status=no,resizable=no'); return false;" id="ContentPlaceHolder1_albtPomoc" title="Link do pomocy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$albtPomoc','')">Pomoc</a>
+                                    
+</div>
+                            </td>
+                        </tr>
+                    </tbody></table>
+                </div>
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="TableRowSpacer" style="width: 100%">
+        </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="FormTextBlock">
+                    <table class="InnerTable" style="width: 100%">
+                        <tbody><tr>
+                            <td class="SearchImg">
+                            </td>
+                            <td id="Formularz">
+                                <div id="ContentPlaceHolder1_upnlWyszukiwanie">
+	
+                                        <label for="ContentPlaceHolder1_txtDataDo" id="ContentPlaceHolder1_Label1" class="sr-only"> Data ogłoszenia (do): </label><table class="InnerTable" style="width: 100%">
+                                            <tbody><tr>
+                                                <td colspan="7">
+                                                    <p class="FormSectionHeaderText">
+                                                        Wyszukiwanie postępowań</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="7">
+                                                    <p class="FormTextBottomMargin">
+                                                        Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk "Szukaj" w celu odświeżenia listy postępowań.</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="TableRowSpacer" colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="width: 22%;">
+                                                    <label for="ContentPlaceHolder1_ddlStatus">Status postępowania: </label>
+                                                </td>
+                                                <td style="width: 33%;">
+                                                    <select name="ctl00$ContentPlaceHolder1$ddlStatus" id="ContentPlaceHolder1_ddlStatus" style="width:95%;">
+		<option selected="selected" value="ALL">Wszystkie</option>
+		<option value="22,23,24,25,26,27,28">Ogłoszone</option>
+		<option value="40">Rozstrzygnięte</option>
+		<option value="50">Unieważnione</option>
+		<option value="60">Odwołane</option>
+
+	</select>
+                                                </td>
+                                                <td style="width: 18%;">
+                                                <label for="ContentPlaceHolder1_txtDataOd"> Data ogłoszenia (od): </label>
+                                                   </td>
+                                                <td style="width: 10%;">
+                                                    <input name="ctl00$ContentPlaceHolder1$txtDataOd" type="text" id="ContentPlaceHolder1_txtDataOd" title="Podaj datę w formacie DD.MM.RRRR" style="width:90%;">
+                                                </td>
+                                                <td style="width: 5%;vertical-align:middle; text-align: center;">
+                                                    <input type="image" name="ctl00$ContentPlaceHolder1$ibCalOd" id="ContentPlaceHolder1_ibCalOd" tabindex="-1" src="../App_Themes/CLTheme/img/icon-date-w.png">&nbsp;-&nbsp;
+                                                    
+                                                </td>
+                                                
+                                                <td style="width: 10%;">
+                                                    <input name="ctl00$ContentPlaceHolder1$txtDataDo" type="text" id="ContentPlaceHolder1_txtDataDo" title="Podaj datę w formacie DD.MM.RRRR" style="width:90%;">
+                                             
+                                                </td>
+                                                <td style="width: 5%; vertical-align:middle; text-align: center;">
+                                                    <input type="image" name="ctl00$ContentPlaceHolder1$ibCalDo" id="ContentPlaceHolder1_ibCalDo" tabindex="-1" src="../App_Themes/CLTheme/img/icon-date-w.png">
+                                                    
+                                                </td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <label for="ddlRodzajSwiadczenia">Rodzaj świadczenia: </label></td>
+                                                <td colspan="2">
+                                                    <select name="ctl00$ContentPlaceHolder1$ddlRodzajSwiadczenia" id="ContentPlaceHolder1_ddlRodzajSwiadczenia" style="width:98%;">
+		<option selected="selected" value="ALL">Wszystkie</option>
+		<option value="0402">AMBULATORYJNA OPIEKA SPECJALISTYCZNA</option>
+		<option value="0421">INNE USŁUGI REALIZOWANE W APTEKACH</option>
+		<option value="0407">LECZENIE STOMATOLOGICZNE</option>
+		<option value="0403">LECZENIE SZPITALNE</option>
+		<option value="0404">OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ</option>
+		<option value="0401">PODSTAWOWA OPIEKA ZDROWOTNA</option>
+		<option value="0410">PROFILAKTYCZNE PROGRAMY ZDROWOTNE</option>
+		<option value="0418">PROGRAMY PILOTAŻOWE</option>
+		<option value="0416">RATOWNICTWO MEDYCZNE</option>
+		<option value="0414">ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE</option>
+		<option value="0412">ZAOPATRZENIE W WYROBY MEDYCZNE</option>
+
+	</select>
+                                                </td>
+                                                <td colspan="4">
+                                                <label for="ContentPlaceHolder1_ddlRodzajSwiadczenia">(wybierz rodzaj świadczenia)</label>
+                                                    </td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <label for="ddlTypUmowy">Przedmiot umowy:</label></td>
+                                                <td colspan="2">
+                                                    <select name="ctl00$ContentPlaceHolder1$ddlTypUmowy" id="ContentPlaceHolder1_ddlTypUmowy" style="width:98%;">
+		<option selected="selected" value="ALL">Wszystkie</option>
+		<option value="02/3">AMBULATORYJNA OPIEKA SPECJALISTYCZNA - AMBULATORYJNE ŚWIADCZENIA DIAGNOSTYCZNE KOSZTOCHŁONNE</option>
+		<option value="07/1">LECZENIE STOMATOLOGICZNE</option>
+		<option value="03/1">LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE</option>
+		<option value="03/5">LECZENIE SZPITALNE - PROGRAMY LEKOWE</option>
+		<option value="03/8">LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ)</option>
+		<option value="04/1">OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ</option>
+		<option value="0113">PODSTAWOWA OPIEKA ZDROWOTNA</option>
+		<option value="10/1">PROFILAKTYCZNE PROGRAMY ZDROWOTNE</option>
+		<option value="18/4">PROGRAM PILOTAŻOWY CZP</option>
+		<option value="16/1">RATOWNICTWO MEDYCZNE</option>
+		<option value="21/1">REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE</option>
+		<option value="14/1">ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE</option>
+		<option value="12/2">ZAOPATRZENIE W WYROBY MEDYCZNE</option>
+
+	</select>
+                                                </td>
+                                                <td colspan="4">
+                                                    <label for="ContentPlaceHolder1_ddlTypUmowy">(wybierz przedmiot umowy)</label></td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7" style="height: 5px">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <label for="ContentPlaceHolder1_txtNazwaUslugi">Zakres świadczeń:</label></td>
+                                                <td colspan="5">
+                                                    <input name="ctl00$ContentPlaceHolder1$txtKodUslugi" type="text" id="ContentPlaceHolder1_txtKodUslugi" class="invisible">
+                                                    <input name="ctl00$ContentPlaceHolder1$txtNazwaUslugi" type="text" readonly="readonly" id="ContentPlaceHolder1_txtNazwaUslugi" style="width:99%;"></td>
+                                                <td>
+                                                    <input type="image" name="ctl00$ContentPlaceHolder1$ibZakresUslug" id="ContentPlaceHolder1_ibZakresUslug" src="../App_Themes/CLTheme/img/icon-edit-c.gif" alt="Wybierz zakres usług">
+                                                    <div id="ContentPlaceHolder1_pnlUslugiDic" class="FloatPanel" style="width: 550px; display: none; visibility: hidden; position: absolute;">
+		
+                                                        <div id="ContentPlaceHolder1_ucUslugiDict_upnlHierarchicalDictionary">
+			
+        
+        <table width="100%" class="InnerTable">
+            <tbody><tr>
+                <td colspan="3" align="right">
+                    <a id="ContentPlaceHolder1_ucUslugiDict_lbtnClose" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$lbtnClose','')"><img id="ContentPlaceHolder1_ucUslugiDict_imClose" src="../App_Themes/CLTheme/img/details_close.gif" alt="Zamknij okno" align="absbottom"></a>
+                </td>
+            </tr>
+            <tr>
+                <td style="width:50px">
+                    <label for="ContentPlaceHolder1_ucUslugiDict_txtCode">Kod:</label>&nbsp;
+                </td>
+                <td style="vertical-align:bottom">
+                    <input name="ctl00$ContentPlaceHolder1$ucUslugiDict$txtCode" type="text" id="ContentPlaceHolder1_ucUslugiDict_txtCode" class="EmptyField" onfocus="javascript:clearField(this,'txtCode')" style="width:100px;">
+                </td>
+                
+            </tr>
+            <tr>
+                <td>
+                    <label for="ContentPlaceHolder1_ucUslugiDict_txtName">Nazwa:</label>&nbsp;
+                </td>
+                <td style="vertical-align:bottom">
+                    <input name="ctl00$ContentPlaceHolder1$ucUslugiDict$txtName" type="text" id="ContentPlaceHolder1_ucUslugiDict_txtName" class="EmptyField" onfocus="javascript:clearField(this,'txtName')" style="width:100%;">
+                </td>
+                <td align="right" style="width:30px">
+                    <a id="ContentPlaceHolder1_ucUslugiDict_lbtnSearch" title="Wyszukaj" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$lbtnSearch','')"><img id="ContentPlaceHolder1_ucUslugiDict_imSearch" src="../App_Themes/CLTheme/img/icon-search-w.png" alt="Wyszukaj" align="absmiddle"></a>
+                </td>
+            </tr>
+        </tbody></table>
+        <div>
+				<table class="gvNormal" cellspacing="0" cellpadding="0" rules="rows" border="1" id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01" style="width:100%;border-collapse:collapse;">
+					<tbody><tr>
+						<th scope="col">
+                               <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_LinkButton1" title="Sortuj według kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl01$LinkButton1','')">Kod</a>
+                   </th><th scope="col">
+                                                <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_LinkButton2" title="Sortuj według nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl01$LinkButton2','')">Nazwa</a>
+                                           </th>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_0" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl02$lbtnKod','')">01.0000.159.14</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_0" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl02$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENIA DO 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE PODSTAWOWYM-UE</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_1" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl03$lbtnKod','')">01.0000.159.16</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_1" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl03$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENA DO 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE PODSTAWOWYM</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_2" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl04$lbtnKod','')">01.0000.160.14</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_2" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl04$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENIA DO 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE UZUPEŁNIONYM-UE</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_3" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl05$lbtnKod','')">01.0000.160.16</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_3" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl05$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENIA DO 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE UZUPEŁNIONYM</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_4" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl06$lbtnKod','')">01.0000.161.14</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_4" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl06$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENIA POWYŻEJ 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE PODSTAWOWYM - UE</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_5" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl07$lbtnKod','')">01.0000.161.16</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_5" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl07$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENIA POWYŻEJ 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE PODSTAWOWYM</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_6" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl08$lbtnKod','')">01.0000.162.14</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_6" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl08$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENIA POWYŻEJ 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE UZUPEŁNIONYM - UE</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_7" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl09$lbtnKod','')">01.0000.162.16</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_7" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl09$lbtnNazwa','')">ŚWIADCZENIA NOCNEJ I ŚWIĄTECZNEJ OPIEKI ZDROWOTNEJ UDZIELANE W WARUNKACH AMBULATORYJNYCH I W MIEJSCU ZAMIESZKANIA LUB POBYTU ŚWIADCZENIOBIORCY NA OBSZARZE ZABEZPIECZENIA POWYŻEJ 50 TYS. ŚWIADCZENIOBIORCÓW W ZAKRESIE UZUPEŁNIONYM</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_8" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl10$lbtnKod','')">01.0010.094.01</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_8" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl10$lbtnNazwa','')">ŚWIADCZENIA LEKARZA POZ</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnKod_9" title="Wybierz zakres świadczenia za pomocą kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl11$lbtnKod','')">01.0010.107.11</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucUslugiDict_gvKcSlUslugV01_lbtnNazwa_9" title="Wybierz zakres świadczenia za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01$ctl11$lbtnNazwa','')">ŚWIADCZENIA LEKARZA W POZ W RAMACH REALIZACJI PROFILAKTYKI ChUK</a>
+                    </td>
+					</tr><tr class="Pager">
+						<td colspan="2"><table>
+							<tbody><tr>
+								<td><span>1</span></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$2')">2</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$3')">3</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$4')">4</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$5')">5</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$6')">6</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$7')">7</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$8')">8</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$9')">9</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$10')">10</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucUslugiDict$gvKcSlUslugV01','Page$11')">...</a></td>
+							</tr>
+						</tbody></table></td>
+					</tr>
+				</tbody></table>
+			</div>
+    
+		</div>
+                                                    
+	</div>
+                                                    
+                                                </td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <label for="ContentPlaceHolder1_txtTerytNazwa">Obszar objęty postępowaniem:</label></td>
+                                                <td>
+                                                    <input name="ctl00$ContentPlaceHolder1$txtTerytKod" type="text" id="ContentPlaceHolder1_txtTerytKod" class="invisible">
+                                                    <input name="ctl00$ContentPlaceHolder1$txtTerytNazwa" type="text" readonly="readonly" id="ContentPlaceHolder1_txtTerytNazwa" style="width:98%;"></td>
+                                                <td colspan="4" style="vertical-align:middle;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                                    <input type="button" name="ctl00$ContentPlaceHolder1$btnPowiat" value="Wybierz powiat" onclick="javascript:__doPostBack('ctl00$ContentPlaceHolder1$btnPowiat','')" id="ContentPlaceHolder1_btnPowiat">&nbsp;
+                                                    <div id="ContentPlaceHolder1_pnlTerytPowiatDict" class="FloatPanel" style="width: 550px; display: none; visibility: hidden; position: absolute;">
+		
+                                                        <div id="ContentPlaceHolder1_ucTerytPowiatDict_upnlHierarchicalDictionary">
+			
+        
+        <table width="100%" class="InnerTable">
+            <tbody><tr>
+                <td colspan="3" align="right">
+                    <a id="ContentPlaceHolder1_ucTerytPowiatDict_lbtnClose" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$lbtnClose','')"><img id="ContentPlaceHolder1_ucTerytPowiatDict_imClose" src="../App_Themes/CLTheme/img/details_close.gif" alt="Zamknij okno" align="absbottom"></a>
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 50px">
+                    <label for="ContentPlaceHolder1_ucTerytPowiatDict_txtCode">Kod:</label>&nbsp;
+                </td>
+                <td style="vertical-align: bottom">
+                    <input name="ctl00$ContentPlaceHolder1$ucTerytPowiatDict$txtCode" type="text" id="ContentPlaceHolder1_ucTerytPowiatDict_txtCode" class="EmptyField" onfocus="javascript:clearField(this,'txtCode')" style="width:100px;">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="ContentPlaceHolder1_ucTerytPowiatDict_txtName" id="ContentPlaceHolder1_ucTerytPowiatDict_Label1">Nazwa:</label>&nbsp;
+                </td>
+                <td style="vertical-align: bottom">
+                    <input name="ctl00$ContentPlaceHolder1$ucTerytPowiatDict$txtName" type="text" id="ContentPlaceHolder1_ucTerytPowiatDict_txtName" class="EmptyField" onfocus="javascript:clearField(this,'txtName')" style="width:100%;">
+                </td>
+                <td align="right" style="width: 30px">
+                    <a id="ContentPlaceHolder1_ucTerytPowiatDict_lbtnSearch" title="Wyszukaj" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$lbtnSearch','')"><img id="ContentPlaceHolder1_ucTerytPowiatDict_imSearch" src="../App_Themes/CLTheme/img/icon-search-w.png" alt="Wyszukaj" align="absmiddle"></a>
+                </td>
+            </tr>
+            <tr>
+                
+                <td>
+                </td>
+            </tr>
+        </tbody></table>
+        <div>
+				<table class="gvNormal" cellspacing="0" cellpadding="0" rules="rows" border="1" id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt" style="width:100%;border-collapse:collapse;">
+					<tbody><tr>
+						<th scope="col">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_LinkButton1" title="Sortuj według kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl01$LinkButton1','')">Kod</a>
+                    </th><th scope="col">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_LinkButton2" title="Sortuj według nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl01$LinkButton2','')">Nazwa</a>
+                    </th>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_0" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl02$lbtnKod','')">0201</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_0" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl02$lbtnNazwa','')">bolesławiecki</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_1" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl03$lbtnKod','')">0202</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_1" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl03$lbtnNazwa','')">dzierżoniowski</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_2" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl04$lbtnKod','')">0203</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_2" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl04$lbtnNazwa','')">głogowski</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_3" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl05$lbtnKod','')">0204</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_3" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl05$lbtnNazwa','')">górowski</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_4" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl06$lbtnKod','')">0205</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_4" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl06$lbtnNazwa','')">jaworski</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_5" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl07$lbtnKod','')">0206</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_5" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl07$lbtnNazwa','')">karkonoski</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_6" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl08$lbtnKod','')">0207</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_6" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl08$lbtnNazwa','')">kamiennogórski</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_7" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl09$lbtnKod','')">0208</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_7" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl09$lbtnNazwa','')">kłodzki</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_8" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl10$lbtnKod','')">0209</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_8" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl10$lbtnNazwa','')">legnicki</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnKod_9" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl11$lbtnKod','')">0210</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytPowiatDict_gvKcSlTeryt_lbtnNazwa_9" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt$ctl11$lbtnNazwa','')">lubański</a>
+                    </td>
+					</tr><tr class="Pager">
+						<td colspan="2"><table>
+							<tbody><tr>
+								<td><span>1</span></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt','Page$2')">2</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytPowiatDict$gvKcSlTeryt','Page$3')">3</a></td>
+							</tr>
+						</tbody></table></td>
+					</tr>
+				</tbody></table>
+			</div>
+    
+		</div>
+
+                                                    
+	</div>
+                                                    
+                                                    <input type="button" name="ctl00$ContentPlaceHolder1$btnGmina" value="Wybierz gminę" onclick="javascript:__doPostBack('ctl00$ContentPlaceHolder1$btnGmina','')" id="ContentPlaceHolder1_btnGmina">
+                                                    <div id="ContentPlaceHolder1_pnlTerytGminaDict" class="FloatPanel" style="width: 550px; display: none; visibility: hidden; position: absolute;">
+		
+                                                        <div id="ContentPlaceHolder1_ucTerytGminaDict_upnlHierarchicalDictionary">
+			
+        
+        <table width="100%" class="InnerTable">
+            <tbody><tr>
+                <td colspan="3" align="right">
+                    <a id="ContentPlaceHolder1_ucTerytGminaDict_lbtnClose" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$lbtnClose','')"><img id="ContentPlaceHolder1_ucTerytGminaDict_imClose" src="../App_Themes/CLTheme/img/details_close.gif" alt="Zamknij okno" align="absbottom"></a>
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 50px">
+                    <label for="ContentPlaceHolder1_ucTerytGminaDict_txtCode">Kod:</label>&nbsp;
+                </td>
+                <td style="vertical-align: bottom">
+                    <input name="ctl00$ContentPlaceHolder1$ucTerytGminaDict$txtCode" type="text" id="ContentPlaceHolder1_ucTerytGminaDict_txtCode" class="EmptyField" onfocus="javascript:clearField(this,'txtCode')" style="width:100px;">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="ContentPlaceHolder1_ucTerytGminaDict_txtName" id="ContentPlaceHolder1_ucTerytGminaDict_Label1">Nazwa:</label>&nbsp;
+                </td>
+                <td style="vertical-align: bottom">
+                    <input name="ctl00$ContentPlaceHolder1$ucTerytGminaDict$txtName" type="text" id="ContentPlaceHolder1_ucTerytGminaDict_txtName" class="EmptyField" onfocus="javascript:clearField(this,'txtName')" style="width:100%;">
+                </td>
+                <td align="right" style="width: 30px">
+                    <a id="ContentPlaceHolder1_ucTerytGminaDict_lbtnSearch" title="Wyszukaj" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$lbtnSearch','')"><img id="ContentPlaceHolder1_ucTerytGminaDict_imSearch" src="../App_Themes/CLTheme/img/icon-search-w.png" alt="Wyszukaj" align="absmiddle"></a>
+                </td>
+            </tr>
+            <tr>
+                
+                <td>
+                </td>
+            </tr>
+        </tbody></table>
+        <div>
+				<table class="gvNormal" cellspacing="0" cellpadding="0" rules="rows" border="1" id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt" style="width:100%;border-collapse:collapse;">
+					<tbody><tr>
+						<th scope="col">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_LinkButton1" title="Sortuj według kodu" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl01$LinkButton1','')">Kod</a>
+                    </th><th scope="col">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_LinkButton2" title="Sortuj według nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl01$LinkButton2','')">Nazwa</a>
+                    </th>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_0" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl02$lbtnKod','')">0223052</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_0" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl02$lbtnNazwa','')">Kobierzyce</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_1" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl03$lbtnKod','')">0223062</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_1" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl03$lbtnNazwa','')">Mietków</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_2" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl04$lbtnKod','')">0223074</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_2" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl04$lbtnNazwa','')">Sobótka</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_3" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl05$lbtnKod','')">0223092</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_3" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl05$lbtnNazwa','')">Żórawina</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_4" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl06$lbtnKod','')">0223075</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_4" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl06$lbtnNazwa','')">Sobótka</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_5" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl07$lbtnKod','')">0224014</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_5" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl07$lbtnNazwa','')">Bardo</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_6" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl08$lbtnKod','')">0224042</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_6" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl08$lbtnNazwa','')">Stoszowice</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_7" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl09$lbtnKod','')">0224054</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_7" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl09$lbtnNazwa','')">Ząbkowice Śląskie</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_8" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl10$lbtnKod','')">0224074</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_8" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl10$lbtnNazwa','')">Złoty Stok</a>
+                    </td>
+					</tr><tr>
+						<td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnKod_9" title="Wybierz miejscowość/powiat za pomocą kodu terytorialnego" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl11$lbtnKod','')">0224015</a>
+                    </td><td align="left">
+                        <a id="ContentPlaceHolder1_ucTerytGminaDict_gvKcSlTeryt_lbtnNazwa_9" title="Wybierz miejscowość/powiat za pomocą nazwy" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt$ctl11$lbtnNazwa','')">Bardo</a>
+                    </td>
+					</tr><tr class="Pager">
+						<td colspan="2"><table>
+							<tbody><tr>
+								<td><span>1</span></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$2')">2</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$3')">3</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$4')">4</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$5')">5</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$6')">6</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$7')">7</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$8')">8</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$9')">9</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$10')">10</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ucTerytGminaDict$gvKcSlTeryt','Page$11')">...</a></td>
+							</tr>
+						</tbody></table></td>
+					</tr>
+				</tbody></table>
+			</div>
+    
+		</div>
+
+                                                    
+	</div>
+                                                    
+                                                </td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <label for="ContentPlaceHolder1_ddlTryb">Tryb postępowania:</label></td>
+                                                <td>
+                                                    <select name="ctl00$ContentPlaceHolder1$ddlTryb" id="ContentPlaceHolder1_ddlTryb" style="width:93%;">
+		<option selected="selected" value="ALL">Wszystkie</option>
+		<option value="1">Konkurs ofert</option>
+		<option value="8">Konkurs ofert na podstawie art. 161b ustawy</option>
+		<option value="14">Objęcie umową na wykonywanie szczepień w aptekach</option>
+		<option value="12">Objęcie umową PSZ świad. opieki kompleksowej</option>
+		<option value="6">Postępowanie na podstawie art. 159</option>
+		<option value="13">Program pilotażowy realizowany na podstawie art. 48e ustawy o świadczeniach</option>
+		<option value="2">Rokowania art. 144 pkt. 1</option>
+		<option value="3">Rokowania art. 144 pkt. 2</option>
+		<option value="4">Rokowania art. 144 pkt. 3</option>
+		<option value="9">Rokowania na podstawie art. 144 pkt 1 w związku z art. 161b ustawy</option>
+		<option value="10">Rokowania na podstawie art. 144 pkt 3 w związku z art. 161b ustawy</option>
+		<option value="11">Rokowania na podstawie art. 154 ust. 7 ustawy</option>
+		<option value="7">Umowy niewygasające</option>
+		<option value="5">Ustalenie kwoty zobowiązania na kolejny okres rozliczeniowy</option>
+
+	</select>
+                                                </td>
+                                                <td>
+                                                    &nbsp;&nbsp;<label for="ContentPlaceHolder1_txtNumerPostepowania">Numer postępowania:</label></td>
+                                                <td colspan="4" style="height: 33px">
+                                                    <input name="ctl00$ContentPlaceHolder1$txtNumerPostepowania" type="text" id="ContentPlaceHolder1_txtNumerPostepowania" style="width:93%;">
+                                                </td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <label for="ContentPlaceHolder1_ddlOferenci">Oferenci:</label></td>
+                                                <td>
+                                                    <select name="ctl00$ContentPlaceHolder1$ddlOferenci" id="ContentPlaceHolder1_ddlOferenci" style="width:150%;">
+		<option selected="selected" value="ALL">Wszyscy</option>
+		<option value="T">Nadzorowani przez MON, MSWiA lub MS</option>
+		<option value="N">Nie nadzorowanych przez MON, MSWiA lub MS</option>
+		<option value="X">Brak ograniczeń</option>
+
+	</select>
+                                                </td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr class="TableSmallRowSpacer">
+                                                <td colspan="7">
+                                                </td>
+                                            </tr>      
+                                            <tr>
+                                                <td></td>
+                                                <td colspan="6" align="left">
+                                                    <input id="ContentPlaceHolder1_cbProtesty" type="checkbox" name="ctl00$ContentPlaceHolder1$cbProtesty"><label for="ContentPlaceHolder1_cbProtesty">Postępowania mające protesty/odwołania</label>  </td>                                                                                                                               
+                                            </tr>
+                                            <tr>
+                                                <td></td>
+                                                <td colspan="6" align="left">
+                                                      </td>                                                                                                                               
+                                            </tr>
+                                            <tr>
+                                                <td class="TableLinearBrake" colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="TableRowSpacer" colspan="7">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="FormText" style="text-align: right" colspan="7">
+                                                    <input type="submit" name="ctl00$ContentPlaceHolder1$btnClear" value="Wyczyść filtry" id="ContentPlaceHolder1_btnClear" title="Ustaw domyślne warunki wyszukiwania" style="width:120px;">
+                                                    <input type="submit" name="ctl00$ContentPlaceHolder1$btnSearch" value="Szukaj" id="ContentPlaceHolder1_btnSearch" style="width:80px;">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="TableRowSpacer" colspan="7">
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+                                    
+</div>
+                            </td>
+                        </tr>
+                    </tbody></table>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p class="FunctionDescText">
+                    Liczba znalezionych postępowań spełniających kryteria: 41
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td id="PostepowaniaTable">
+                <div id="ContentPlaceHolder1_upnlPostepowania">
+	
+                        <div>
+		<table class="gvNormal" cellspacing="0" rules="rows" border="1" id="ContentPlaceHolder1_gvPostepowania" style="border-collapse:collapse;">
+			<tbody><tr>
+				<th scope="col">
+                                       <a title="Sortuj według numeru postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl01$ctl00','')">Numer postępowania</a>
+                                   </th><th scope="col">
+                                       <a title="Sortuj według statusu postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl01$ctl01','')">Status postępowania</a>
+                                   </th><th scope="col">
+                                       <a title="Sortuj według opisu postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl01$ctl02','')">Opis postępowania</a>
+                                   </th><th scope="col">Przedmiot postępowania</th><th scope="col">Obszar konkursu</th><th scope="col">Uwagi do obszaru objętego postępowaniem</th><th align="center" scope="col">Okres umów (od-do)</th>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_0" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl02$lbNumer','')">01-26-000015/SPO/14/1/14.5160.026.04/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl02$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_0" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        SPO_KO_2026/1
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_0" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl02$lbPrzedmiotPostepowania','')">ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_0" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl02$lbObszar','')">Powiat</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.02.2026 - 30.06.2026</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_1" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl03$lbNumer','')">01-26-000047/LSZ/03/1/03.4604.022.02/03</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl03$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_1" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Ogłoszenie
+                                   </td><td style="width:15%;">
+                                        RO_LSZ_2026_1
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_1" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl03$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_1" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl03$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">21.12.2026 - 28.02.2033</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_2" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl04$lbNumer','')">01-26-000004/RTM/16/1/02/01/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl04$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_2" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        RO02/01 - Rejon Wrocławski
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_2" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl04$lbPrzedmiotPostepowania','')">RATOWNICTWO MEDYCZNE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_2" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl04$lbObszar','')">Inny</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.01.2026 - 31.12.2027</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_3" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl05$lbNumer','')">01-26-000009/ZPO/12/2/12.2970.033.09/6</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl05$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_3" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        ZAOPATRZENIE W PRZEDMIOTY ORTOPEDYCZNE
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_3" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl05$lbPrzedmiotPostepowania','')">ZAOPATRZENIE W WYROBY MEDYCZNE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_3" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl05$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.01.2026 - 30.06.2027</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_4" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl06$lbNumer','')">01-26-000010/ZPO/12/2/12.2971.033.09/6</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl06$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_4" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        ZAOPATRZENIE W ŚRODKI POMOCNICZE Z WYŁĄCZENIEM ŚRODKÓW POMOCNICZYCH Z ZAKRESU PROTETYKI SŁUCHU I OPTYKI OKULAROWEJ 
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_4" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl06$lbPrzedmiotPostepowania','')">ZAOPATRZENIE W WYROBY MEDYCZNE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_4" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl06$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.01.2026 - 30.06.2027</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_5" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl07$lbNumer','')">01-26-000011/ZPO/12/2/12.2972.033.09/6</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl07$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_5" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        ZAOPATRZENIE W ZAKRESIE OPTYKI OKULAROWEJ
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_5" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl07$lbPrzedmiotPostepowania','')">ZAOPATRZENIE W WYROBY MEDYCZNE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_5" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl07$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.01.2026 - 30.06.2027</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_6" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl08$lbNumer','')">01-26-000012/ZPO/12/2/12.2973.033.09/6</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl08$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_6" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        ZAOPATRZENIE W ZAKRESIE PROTETYKI SŁUCHU
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_6" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl08$lbPrzedmiotPostepowania','')">ZAOPATRZENIE W WYROBY MEDYCZNE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_6" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl08$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.01.2026 - 30.06.2027</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_7" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl09$lbNumer','')">01-26-000033/PRO/10/1/10.0000.170.02/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl09$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_7" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Odwołane
+                                   </td><td style="width:15%;">
+                                        PRO_KO_2026/1
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_7" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl09$lbPrzedmiotPostepowania','')">PROFILAKTYCZNE PROGRAMY ZDROWOTNE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_7" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl09$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.10.2026 - 30.06.2034</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_8" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl10$lbNumer','')">01-26-000028/LSZ/03/8/03.4100.500.02/12</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl10$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_8" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        KOS-Zawał_2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_8" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl10$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ)</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_8" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl10$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.07.2026 - 30.06.2027</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_9" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl11$lbNumer','')">01-26-000024/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl11$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_9" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        2026_KO_LSZ-PL_01.09.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_9" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl11$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_9" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl11$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.09.2026 - 30.06.2029</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_10" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl12$lbNumer','')">01-26-000025/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl12$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_10" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        2026_KO_LSZ-PL_01.09.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_10" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl12$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_10" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl12$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.09.2026 - 30.06.2029</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_11" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl13$lbNumer','')">01-26-000026/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl13$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_11" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        2026_KO_LSZ-PL_01.09.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_11" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl13$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_11" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl13$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.09.2026 - 30.06.2029</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_12" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl14$lbNumer','')">01-26-000027/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl14$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_12" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        2026_KO_LSZ-PL_01.09.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_12" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl14$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_12" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl14$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.09.2026 - 30.06.2029</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_13" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl15$lbNumer','')">01-26-000001/LSZ/03/8/03.4240.010.02/12</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl15$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_13" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        KON-Pierś_2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_13" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl15$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ)</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_13" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl15$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.01.2026 - 31.12.2026</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_14" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl16$lbNumer','')">01-26-000002/LSZ/03/8/03.4240.011.02/12</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl16$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_14" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        KON-JG_2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_14" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl16$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ)</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_14" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl16$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.01.2026 - 31.12.2026</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_15" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl17$lbNumer','')">01-26-000018/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl17$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_15" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        LSZ-PL_KO_01.02.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_15" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl17$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_15" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl17$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.02.2026 - 30.06.2029</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_16" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl18$lbNumer','')">01-26-000019/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl18$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_16" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        LSZ-PL_KO_01.02.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_16" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl18$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_16" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl18$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.02.2026 - 30.06.2029</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_17" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl19$lbNumer','')">01-26-000041/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl19$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_17" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        2026_KO_LSZ-PL_01.12.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_17" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl19$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_17" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl19$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.12.2026 - 30.06.2029</td>
+			</tr><tr>
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_18" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl20$lbNumer','')">01-26-000042/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl20$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_18" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        2026_KO_LSZ-PL_01.12.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_18" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl20$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_18" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl20$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.12.2026 - 30.06.2029</td>
+			</tr><tr class="odd">
+				<td style="width:14%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbNumer_19" title="Przejdź do postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl21$lbNumer','')">01-26-000043/LSZ/03/5/01</a>
+                                        <input type="image" name="ctl00$ContentPlaceHolder1$gvPostepowania$ctl21$ibProtesty" id="ContentPlaceHolder1_gvPostepowania_ibProtesty_19" title="Protesty/odwołania" src="../App_Themes/CLTheme/img/icon_protesty.gif" alt="Link do strony Protesty/Odwołania">    
+                                    </td><td style="width:8%;">
+                                    Rozstrzygnięte
+                                   </td><td style="width:15%;">
+                                        2026_KO_LSZ-PL_01.12.2026
+                                    </td><td style="width:20%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbPrzedmiotPostepowania_19" title="Wyświetl przedmiot postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl21$lbPrzedmiotPostepowania','')">LECZENIE SZPITALNE - PROGRAMY LEKOWE</a>
+                                        
+                                    </td><td style="width:15%;">
+                                        <a id="ContentPlaceHolder1_gvPostepowania_lbObszar_19" title="Wyświetl obszar postępowania" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania$ctl21$lbObszar','')">Brak podziału - cały obszar OW</a>
+                                        
+                                    </td><td>&nbsp;</td><td align="center" style="width:7%;">01.12.2026 - 30.06.2029</td>
+			</tr><tr class="Pager">
+				<td colspan="7"><table>
+					<tbody><tr>
+						<td><span>1</span></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania','Page$2')">2</a></td><td><a href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$gvPostepowania','Page$3')">3</a></td>
+					</tr>
+				</tbody></table></td>
+			</tr>
+		</tbody></table>
+	</div>
+                    
+</div>
+            </td>
+        </tr>
+    </tbody></table>
+
+            </div>
+            <div id="ShadowMainWide">
+                <div id="ShadowMainLeft">
+                </div>
+                <div id="ShadowMainRight">
+                </div>
+            </div>
+            <div id="footer">
+                <p class="footer_menu">
+                    
+                    <a id="lbMain" href="javascript:__doPostBack('ctl00$lbMain','')">Strona główna</a>
+                     | 
+                    <a id="lbKontakt" href="javascript:__doPostBack('ctl00$lbKontakt','')">Kontakt</a>
+                     | 
+                    <a onclick="javascript:openWindow('http://www.nfz-wroclaw.pl');" id="lbOW" title="Dolnośląski Oddział Wojewódzki Narodowego Funduszu Zdrowia, Joannitów 6, 50-525 Wrocław" href="javascript:__doPostBack('ctl00$lbOW','')">Dolnośląski Oddział Wojewódzki Narodowego Funduszu Zdrowia</a>
+                    |
+                <span> Copyright © Kamsoft </span>
+                    |
+                <a onclick="window.open('http://aplikacje.nfz-wroclaw.pl/HELP_KS/CLO/CLO_WO/index.html', 'Pomoc', 'width=1000,height=600,top=70,left=30,toolbars=no,scrollbars=yes,status=no,resizable=no'); return false;" id="lbtnHelp" href="javascript:__doPostBack('ctl00$lbtnHelp','')">Dokumentacja aplikacji</a>
+                </p>
+            </div>
+        </div>
+        <div id="toolTipSwiadcz" class="tooltipEx">
+            <input type="hidden" name="ctl00$hfToolTipEnabled" id="hfToolTipEnabled" value="false">
+            <div id="b1">
+                <h3>Historia logowań</h3>
+                <div style="color: Red">
+                    
+                </div>
+                <div>
+
+</div>
+            </div>
+        </div>
+        <script language="javascript" type="text/javascript">
+            function add_tooltip(sender, tooltip) {
+
+                sender.mouseover(function (kmouse) {
+                    tooltip.css({ opacity: 0.8, display: "none", left: kmouse.pageX + 15, top: kmouse.pageY + 15 }).fadeIn(400);
+                }).mouseout(function () {
+                    tooltip.fadeOut(400);
+                });
+            }
+            /*.mousemove(function (kmouse) {
+            tooltip.css({ left: kmouse.pageX + 15, top: kmouse.pageY + 15 });
+            })*/
+            $(document).ready(function () {
+
+                var toolTipSwiadczEnabled = $("input[id$=hfToolTipEnabled]").val();
+
+                if (toolTipSwiadczEnabled != null && toolTipSwiadczEnabled.toString() == "true") {
+                    var sender = $("span[id$=_lbAppVersion]");
+                    var toolTip = $("#toolTipSwiadcz");
+                    add_tooltip(sender, toolTip);
+                    var sender2 = $("span[id$=_lLoginLast]");
+                    if (sender2 != null) {
+                        add_tooltip(sender2, toolTip);
+                    }
+                }
+            });
+        </script>
+
+
+        <input type="hidden" name="ctl00$hfEmailESPPopup" id="hfEmailESPPopup">
+        <div id="pnlEmailESP" class="FloatPanel" style="width: 750px; padding: 25px; display: none; position: fixed;">
+	
+            <center>
+                <h3>Prosimy o uzupełnienie danych – adresów elektronicznych na które będzie doręczana korespondencja
+                    <br>
+                    w celu realizacji zadań, o których mowa w dziale IIIA i art. 173 ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych </h3>
+            </center>
+            <hr>
+            <div id="upnlError">
+		
+
+                    <br>
+                    
+                
+	</div>
+            <br>
+            <div>
+                <span id="LbEmail" style="display:inline-block;width:250px;">Adres e-mail</span>
+                <input name="ctl00$EmailInput" type="text" id="EmailInput" class="FormText" style="width:450px;">
+            </div>
+            <br>
+            <br>
+            <div>
+                <span id="LbEsp" style="display:inline-block;width:250px;">Adres elektronicznej skrzynki podawczej (wymagane dla podmiotów publicznych)</span>
+                <input name="ctl00$EspInput" type="text" id="EspInput" class="FormText" style="width:450px;">
+            </div>
+            <br>
+            <br>
+            <div>
+                <input id="IsNotPodmiotPubliczny" type="checkbox" name="ctl00$IsNotPodmiotPubliczny"><label for="IsNotPodmiotPubliczny">Oświadczam, że nie jestem podmiotem publicznym w rozumieniu art. 2 Ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne</label>
+            </div>
+            <br>
+            <hr>
+            <div>
+                <strong>Po jednorazowym przesłaniu danych możliwość ich edycji w portalu zostanie zablokowana. W przypadku potrzeby zmiany tej informacji prosimy o kontakt z Oddziałem Wojewódzkim NFZ.
+                </strong>
+
+            </div>
+            <br>
+
+            <div>
+                Narodowy Fundusz Zdrowia zastrzega sobie prawo wykorzystywania otrzymanych adresów elektronicznych również do komunikacji wykraczającej poza ramy doręczania korespondencji
+                    w celu realizacji zadań, o których mowa w dziale IIIA i art. 173 ustawy.                    
+            </div>
+            <br>
+            <div>
+                Podstawa prawna:
+                    <ul>
+                        <li>Dział IIIA i art. 173 ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (t.j. Dz.U. z 2019 r. poz. 1373)</li>
+                        <li>Ustawa o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw z dnia 21 lutego 2019 r. (Dz.U. z 2019 r. poz. 399)</li>
+                    </ul>
+            </div>
+            <div style="text-align: right;">
+                <input type="submit" name="ctl00$BtnZapiszDane" value="Zapisz" id="BtnZapiszDane" disabled="disabled" class="aspNetDisabled" style="width:80px;">
+            </div>
+            <br>
+        
+</div>
+        
+
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("smAjaxNetManager_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();
+theForm.oldSubmit = theForm.submit;
+theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+theForm.oldOnSubmit = theForm.onsubmit;
+theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.CalendarBehavior, {"button":$get("ContentPlaceHolder1_ibCalOd"),"cssClass":"AjaxCalendar","format":"dd.MM.yyyy","id":"ContentPlaceHolder1_ceDataOd"}, null, null, $get("ContentPlaceHolder1_txtDataOd"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.CalendarBehavior, {"button":$get("ContentPlaceHolder1_ibCalDo"),"cssClass":"AjaxCalendar","format":"dd.MM.yyyy","id":"ContentPlaceHolder1_ceDataDo"}, null, null, $get("ContentPlaceHolder1_txtDataDo"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.PopupControlBehavior, {"OffsetX":-500,"PopupControlID":"ContentPlaceHolder1_pnlUslugiDic","dynamicServicePath":"/CLO_WO/Konkurs/Postepowania.aspx","id":"ContentPlaceHolder1_pceUslugiDict"}, null, null, $get("ContentPlaceHolder1_ibZakresUslug"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.PopupControlBehavior, {"OffsetX":-500,"PopupControlID":"ContentPlaceHolder1_pnlTerytPowiatDict","dynamicServicePath":"/CLO_WO/Konkurs/Postepowania.aspx","id":"ContentPlaceHolder1_pceTerytPowiatDict"}, null, null, $get("ContentPlaceHolder1_btnPowiat"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.PopupControlBehavior, {"OffsetX":-500,"PopupControlID":"ContentPlaceHolder1_pnlTerytGminaDict","dynamicServicePath":"/CLO_WO/Konkurs/Postepowania.aspx","id":"ContentPlaceHolder1_pceTerytGminaDict"}, null, null, $get("ContentPlaceHolder1_btnGmina"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"ModalPopupBackground","PopupControlID":"pnlEmailESP","dynamicServicePath":"/CLO_WO/Konkurs/Postepowania.aspx","id":"mpeEmailESPPopup"}, null, null, $get("hfEmailESPPopup"));
+});
+//]]>
+</script>
+<div id="mpeEmailESPPopup_backgroundElement" class="ModalPopupBackground" style="display: none; position: fixed; left: 0px; top: 0px;"></div></form>
+    <iframe style="width: 0px; height: 0px; border: 0px;" src="https://aplikacje.nfz-wroclaw.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"></iframe>
+
+
+
+
+
+
+
+<div id="hintbox"></div></body></html>

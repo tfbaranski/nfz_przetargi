@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Przeglądarka postępowań</title>
+<style type="text/css">
+
+body {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	overflow-y: scroll;
+	background-color: #808080;
+	color: #FFF;
+	font-family: lucida sans unicode;
+	font-weight: 400;
+}
+
+body div#loading {
+	width: 100%;
+	text-align: center;
+	margin-top: 100px;
+}
+</style>
+<script type="text/javascript">
+	function loading() {
+		setTimeout(function() {
+			document.location.href = 'user/pst/welcome@default';
+		}, 100);
+		setTimeout(function() {
+			console.log()
+			document.getElementById('loading').innerHTML = 'Proszę czekać, trwa ładowanie...'
+		}, 500);
+	}
+</script>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-2">
+<!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=edge" /><![endif]-->
+<meta name="robots" content="noindex,nofollow">
+<meta name="description"
+	content="Przeglądarka postępowań">
+<meta name="keywords" content="Przeglądarka postępowań">
+</head>
+<body onload="loading()" >
+	<div id="loading"></div>
+<script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1042955126" async></script></body>
+</html>
+

@@ -1,0 +1,643 @@
+[
+ {
+  "ow": "01",
+  "woj": "dolnośląskie",
+  "system": "kamsoft",
+  "url": "https://aplikacje.nfz-wroclaw.pl/CLO_WO/",
+  "http_status": 200,
+  "http_bytes": 24837,
+  "http_class": "incapsula",
+  "http_seconds": 0.9,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "incapsula",
+  "pw_bytes": 24504,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 | P0 Kontrast biało-czarny Kontrast czarno-biały Kontrast żółto-czarny Kontrast czarno-żółty Czcionka domyślna Czcionka średnia Czcionka duża Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok ",
+  "pw_2026_url": "https://aplikacje.nfz-wroclaw.pl/CLO_WO/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 | P0 Kontrast biało-czarny Kontrast czarno-biały Kontrast żółto-czarny Kontrast czarno-żółty Czcionka domyślna Czcionka średnia Czcionka duża Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA INNE USŁUGI REALIZOWANE W APTEKACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE PROGRAMY PILOTAŻOWE RATOWNICTWO MEDYCZNE ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE ZAOPATRZENIE W WYROBY MEDYCZNE (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - AMBULATORYJNE ŚWIADCZENIA DIAGNOSTYCZNE KOSZTOCHŁONNE LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDR",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-wroclaw.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-wroclaw.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://aplikacje.nfz-wroclaw.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-wroclaw.pl/CLO_WO/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-wroclaw.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   }
+  ]
+ },
+ {
+  "ow": "02",
+  "woj": "kujawsko-pomorskie",
+  "system": "ap-pubpst",
+  "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/",
+  "http_error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='serwer-ks.nfz-bydgoszcz.pl', port=443): Max retries exceeded with url: /ap-pubpst/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='serwer-ks.nfz-bydgoszcz.pl', port=443) at 0x723f15c92930>, 'Connection to serwer-ks.nfz-bydgoszcz.pl timed ",
+  "pw_error": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\n  - navigating to \"https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/\", waiting until \"networkidle\"\\n')",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://serwer-ks.nfz-bydgoszcz.pl/ap-pubpst/"
+   }
+  ]
+ },
+ {
+  "ow": "03",
+  "woj": "lubelskie",
+  "system": "ap-pubpst",
+  "url": "https://www-2.nfz-lublin.pl/ap-pubpst/",
+  "http_error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www-2.nfz-lublin.pl', port=443): Max retries exceeded with url: /ap-pubpst/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www-2.nfz-lublin.pl', port=443) at 0x723f15cc0a10>, 'Connection to www-2.nfz-lublin.pl timed out. (connect timeout",
+  "pw_error": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\n  - navigating to \"https://www-2.nfz-lublin.pl/ap-pubpst/\", waiting until \"networkidle\"\\n')",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://www-2.nfz-lublin.pl/ap-pubpst/"
+   }
+  ]
+ },
+ {
+  "ow": "04",
+  "woj": "lubuskie",
+  "system": "kamsoft",
+  "url": "https://portal.nfz-zielonagora.pl/CLO_WO/",
+  "http_status": 200,
+  "http_bytes": 23682,
+  "http_class": "aspnet-webforms",
+  "http_seconds": 1.4,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "aspnet-webforms",
+  "pw_bytes": 23464,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok 2024 Informator o postępowaniach na rok 2023 Informator o postępowaniach na rok 2022 Informator o postępowaniach na rok 2021 Strona główna | K",
+  "pw_2026_url": "https://portal.nfz-zielonagora.pl/CLO_WO/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA INNE USŁUGI REALIZOWANE W APTEKACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE PROGRAMY PILOTAŻOWE RATOWNICTWO MEDYCZNE REHABILITACJA LECZNICZA ZAOPATRZENIE W WYROBY MEDYCZNE (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - ŚWIADCZENIA W PORADNIACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) LECZENIE SZPITALNE - TELERADIOTERAPIA, BRACHYTERAPIA, TERAPIA IZOTOPOWA, TERAPIA PROTONOWA OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE PROGRAM PILOTAŻOWY CZP RATOWNICTWO MEDYCZNE REALIZACJA",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-zielonagora.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-zielonagora.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://portal.nfz-zielonagora.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-zielonagora.pl/CLO_WO/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-zielonagora.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   }
+  ]
+ },
+ {
+  "ow": "05",
+  "woj": "łódzkie",
+  "system": "kamsoft",
+  "url": "https://aplikacje.nfz-lodz.pl/CLO_WO/",
+  "http_status": 200,
+  "http_bytes": 23672,
+  "http_class": "aspnet-webforms",
+  "http_seconds": 1.0,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "aspnet-webforms",
+  "pw_bytes": 23448,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok 2024 Informator o postępowaniach na rok 2023 Informator o postępowaniach na rok 2022 Informator o postępowaniach na rok 2021 Strona główna | K",
+  "pw_2026_url": "https://aplikacje.nfz-lodz.pl/CLO_WO/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie 0401 Podstawowa opieka zdrowotna 0402 Ambulatoryjna opieka specjalistyczna 0403 Leczenie szpitalne 0404 Opieka psychiatryczna i leczenie uzależnień 0407 Leczenie stomatologiczne 0410 Profilaktyczne programy zdrowotne 0412 Zaopatrzenie w wyroby medyczne 0414 Świadczenia pielęgnacyjne i opiekuńcze 0416 Ratownictwo medyczne 0418 Programy pilotażowe 0421 Inne usługi realizowane w aptekach (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - AMBULATORYJNE ŚWIADCZENIA DIAGNOSTYCZNE KOSZTOCHŁONNE AMBULATORYJNA OPIEKA SPECJALISTYCZNA - ŚWIADCZENIA W PORADNIACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - CHEMIOTERAPIA LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOW",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-lodz.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-lodz.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://aplikacje.nfz-lodz.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-lodz.pl/CLO_WO/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-lodz.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   }
+  ]
+ },
+ {
+  "ow": "06",
+  "woj": "małopolskie",
+  "system": "kamsoft",
+  "url": "https://portal.nfz-krakow.pl/CLO_WO/Main.aspx",
+  "http_status": 200,
+  "http_bytes": 23554,
+  "http_class": "aspnet-webforms",
+  "http_seconds": 0.8,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "aspnet-webforms",
+  "pw_bytes": 23336,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok 2024 Informator o postępowaniach na rok 2023 Informator o postępowaniach na rok 2022 Informator o postępowaniach na rok 2021 Strona główna | K",
+  "pw_2026_url": "https://portal.nfz-krakow.pl/CLO_WO/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA INNE USŁUGI REALIZOWANE W APTEKACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE RATOWNICTWO MEDYCZNE REHABILITACJA LECZNICZA ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE ŚWIADCZENIA ZDROWOTNE KONTRAKTOWANE ODRĘBNIE ZAOPATRZENIE W WYROBY MEDYCZNE (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - ŚWIADCZENIA W PORADNIACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE RATOWNICTWO MEDYCZNE REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE REHABILI",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-krakow.pl/CLO_WO/Main.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-krakow.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://portal.nfz-krakow.pl/CLO_WO/Main.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-krakow.pl/CLO_WO/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://portal.nfz-krakow.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   }
+  ]
+ },
+ {
+  "ow": "07",
+  "woj": "mazowieckie",
+  "system": "ap-pubpst",
+  "url": "https://snrl.nfz-warszawa.pl/ap-pubpst/",
+  "http_status": 200,
+  "http_bytes": 1175,
+  "http_class": "incapsula",
+  "http_seconds": 0.8,
+  "pw_title": "Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej.",
+  "pw_class": "content",
+  "pw_bytes": 6339,
+  "pw_text_sample": "System: Sikch (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W WARSZAWIE Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej. System umożliwia: przeględanie listy postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej szybkie dotarcie do informacji o postępowaniach, będęcych w kręgu zainteresowania oferenta (zakres świadczeń, obszar terytorialny), dzięki opcji wyszukiwania oraz filtrowania listy postępowań pobieranie opublikowanych dokumentów/informacji, dotyczęcych wybranego postępowania, ",
+  "pw_list_class": "content",
+  "pw_list_text_sample": "System: Sikch (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W WARSZAWIE Lista postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej Rok 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bieżący status -- wszystkie -- ogłoszone rozstrzygnięte unieważnione odwołane Data ogłoszenia: Data ogłoszenia od - Data ogłoszenia do Tryb postępowania ---------- wybierz ---------- Przedmiot postępowania -- wszystkie -- rodzaj świadczeń typ umowy zakres świadczeń Obejmujące obszar -- wszystkie -- województwo powiat gmina miejsce wyczekiwania dzielnica rejon operacyjny miejscowość Postępowanie ma protestyTak Postępowanie ma odwołaniaTak Numer postępowania Zacznij od Zawiera Zakończ na Dokładnie Bieżący zakres pozycji: 1 - 20 Lp. Status Numer postępowania Tryb postępowania Przedmiot postępowania Obszar Wielkość populacji Umowy na okres od Umowy na okres do 1. OGŁOSZONE ogłoszenia, zapytania ofertowe 07-26-000029/APT/21/1/06 Data publikacji: 2025-12-16 Art. 159 ust. REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE zakresy świadczeń Grupa powiatów GRUPA WARSZAWA lista powiatów O: - D: - P: 2026-01-01 K: 2026-12-31 2. OGŁOSZONE ogłoszenia, zapytania ofertowe 07-26-000030/APT/21/1/06 Data publikacji: 2025-12-16 Art. 159 ust. REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE zakresy świadczeń Grupa powiatów GRUPA OSTROŁĘKA lista powiatów O: - D: - P: 2026-01-01 K: 2026-12-31 3. OGŁOSZONE ogłoszenia, zapytania ofertowe 07-26-000031/APT/21/1/",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://snrl.nfz-warszawa.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://snrl.nfz-warszawa.pl/ap-pubpst/user/pst/welcome@default"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://snrl.nfz-warszawa.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://snrl.nfz-warszawa.pl/ap-pubpst/app/blank.html"
+   }
+  ]
+ },
+ {
+  "ow": "08",
+  "woj": "opolskie",
+  "system": "kamsoft",
+  "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO_WO/Main.aspx",
+  "http_status": 200,
+  "http_bytes": 23580,
+  "http_class": "aspnet-webforms",
+  "http_seconds": 0.9,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "aspnet-webforms",
+  "pw_bytes": 23364,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok 2024 Informator o postępowaniach na rok 2023 Informator o postępowaniach na rok 2022 Informator o postępowaniach na rok 2021 Strona główna | K",
+  "pw_2026_url": "https://swiadczeniodawcy.nfz-opole.pl/CLO_WO/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA INNE USŁUGI REALIZOWANE W APTEKACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE RATOWNICTWO MEDYCZNE ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE ŚWIADCZENIA ZDROWOTNE KONTRAKTOWANE ODRĘBNIE ZAOPATRZENIE W WYROBY MEDYCZNE (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - ŚWIADCZENIA W PORADNIACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - CHEMIOTERAPIA LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE RATOWNICTWO MEDYCZNE REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE ŚWIADCZENIA ZDROWOTNE KONTRAKTOWANE ODRĘBNIE ŚWIADCZENIA ZDROWOTNE KONTRAKTOWANE ODRĘB",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO_WO/Main.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO_WO/Main.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO_WO/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   }
+  ]
+ },
+ {
+  "ow": "09",
+  "woj": "podkarpackie",
+  "system": "kamsoft",
+  "url": "https://konkurs.nfz-rzeszow.pl/",
+  "http_status": 200,
+  "http_bytes": 23816,
+  "http_class": "aspnet-webforms",
+  "http_seconds": 0.7,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "aspnet-webforms",
+  "pw_bytes": 23596,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok 2024 Informator o postępowaniach na rok 2023 Informator o postępowaniach na rok 2022 Informator o postępowaniach na rok 2021 Strona główna | K",
+  "pw_2026_url": "https://konkurs.nfz-rzeszow.pl/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA INNE USŁUGI REALIZOWANE W APTEKACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE OPIEKA PALIATYWNA I HOSPICYJNA PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE RATOWNICTWO MEDYCZNE REHABILITACJA LECZNICZA ŚWIADCZENIA PIELĘGNACYJNE I OPIEKUŃCZE ZAOPATRZENIE W WYROBY MEDYCZNE (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - AMBULATORYJNE ŚWIADCZENIA DIAGNOSTYCZNE KOSZTOCHŁONNE AMBULATORYJNA OPIEKA SPECJALISTYCZNA - ŚWIADCZENIA W PORADNIACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) OPIEKA PALIATYWNA I HOSPICYJNA PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE RATOWNICTWO MEDYCZNE REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRON",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz-rzeszow.pl/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://externalidentityserver.nfz-rzeszow.pl/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://konkurs.nfz-rzeszow.pl/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz-rzeszow.pl/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://externalidentityserver.nfz-rzeszow.pl/KeepAlive/KeepAlive"
+   }
+  ]
+ },
+ {
+  "ow": "10",
+  "woj": "podlaskie",
+  "system": "ap-pubpst",
+  "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/",
+  "http_status": 403,
+  "http_bytes": 864,
+  "http_class": "incapsula",
+  "http_seconds": 0.7,
+  "pw_title": "",
+  "pw_class": "incapsula",
+  "pw_bytes": 891,
+  "pw_text_sample": "",
+  "pw_list_class": "incapsula",
+  "pw_list_text_sample": "",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/_Incapsula_Resource?CWUDNSAI=23&xinfo=1-1843238-0%200NNN%20RT%281796811245247%2091%29%20q%280%20-1%20-1%200%29%20r%280%20-1%29%20B16%20U18&incident_id=1385000810082774897-14376694444528705&edet=16&cinfo=ffffffff&rpinfo=0&cip=128.85.198.234&mth=GET"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sdsikch.nfz-bialystok.pl/_Incapsula_Resource?CWUDNSAI=23&xinfo=14-16659710-0%200NNN%20RT%281796811245588%203996%29%20q%280%20-1%20-1%20-1%29%20r%280%20-1%29%20B16%20U18&incident_id=1385000810082774897-108441138266444878&edet=16&cinfo=ffffffff&rpinfo=0&cip=128.85.198.234&mth=GET"
+   }
+  ]
+ },
+ {
+  "ow": "11",
+  "woj": "pomorskie",
+  "system": "kamsoft",
+  "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/",
+  "http_status": 200,
+  "http_bytes": 25202,
+  "http_class": "aspnet-webforms",
+  "http_seconds": 1.2,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "aspnet-webforms",
+  "pw_bytes": 24862,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 Kontrast biało-czarny Kontrast czarno-biały Kontrast żółto-czarny Kontrast czarno-żółty Czcionka domyślna Czcionka średnia Czcionka duża Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok 2024 ",
+  "pw_2026_url": "https://konkurs.nfz-gdansk.pl/CLO_WO/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 Kontrast biało-czarny Kontrast czarno-biały Kontrast żółto-czarny Kontrast czarno-żółty Czcionka domyślna Czcionka średnia Czcionka duża Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA INNE USŁUGI REALIZOWANE W APTEKACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE OPIEKA PALIATYWNA I HOSPICYJNA OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA PROFILAKTYCZNE PROGRAMY ZDROWOTNE RATOWNICTWO MEDYCZNE REHABILITACJA LECZNICZA ZAOPATRZENIE W WYROBY MEDYCZNE (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - AMBULATORYJNE ŚWIADCZENIA DIAGNOSTYCZNE KOSZTOCHŁONNE AMBULATORYJNA OPIEKA SPECJALISTYCZNA - ŚWIADCZENIA W PORADNIACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) OPIEKA PAL",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "fetch",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/rb_154f68fb-aedf-484f-a563-3f14fb5fde20?type=js3&sn=v_4_srv_4_sn_B17212DA82E0BAD0FC30AE20CD3DA5DB_perc_100000_ol_0_mul_1_app-3A81bc0dacbe07aacb_1&svrid=4&flavor=post&vi=JVJPPKTSIDHKCVEPMNNHAUEHLGMCJSMN-0&modifiedSince=1796725147522&bp=3&app=81bc0dacbe07aacb&crc=4109449243&en=0ha1ftjf&end=1"
+   },
+   {
+    "method": "POST",
+    "type": "fetch",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/rb_154f68fb-aedf-484f-a563-3f14fb5fde20?type=js3&sn=v_4_srv_4_sn_B17212DA82E0BAD0FC30AE20CD3DA5DB_perc_100000_ol_0_mul_1_app-3A81bc0dacbe07aacb_1&svrid=4&flavor=post&vi=JVJPPKTSIDHKCVEPMNNHAUEHLGMCJSMN-0&modifiedSince=1796725147522&bp=3&app=81bc0dacbe07aacb&crc=288703157&en=0ha1ftjf&end=1"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO.External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "fetch",
+    "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/rb_154f68fb-aedf-484f-a563-3f14fb5fde20?type=js3&sn=v_4_srv_4_sn_B17212DA82E0BAD0FC30AE20CD3DA5DB_perc_100000_ol_0_mul_1_app-3A81bc0dacbe07aacb_1&svrid=4&flavor=post&vi=JVJPPKTSIDHKCVEPMNNHAUEHLGMCJSMN-0&modifiedSince=1796725147522&bp=3&app=81bc0dacbe07aacb&crc=4202796471&en=0ha1ftjf&end=1"
+   }
+  ]
+ },
+ {
+  "ow": "12",
+  "woj": "śląskie",
+  "system": "kamsoft",
+  "url": "https://ps.nfz-katowice.pl/CLO_WO/",
+  "http_status": 200,
+  "http_bytes": 23671,
+  "http_class": "aspnet-webforms",
+  "http_seconds": 1.7,
+  "pw_title": "Portal Publiczny",
+  "pw_class": "aspnet-webforms",
+  "pw_bytes": 23451,
+  "pw_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do listy postępowań Przejdź do stopki Portal Publiczny 2025.06.1.3011 | PS-1 Informator o postępowaniach na udzielanie świadczeń opieki zdrowotnej refundowanych przez Narodowy Fundusz Zdrowia Informator o postępowaniach na rok 2027 Informator o postępowaniach na rok 2026 Informator o postępowaniach na rok 2025 Informator o postępowaniach na rok 2024 Informator o postępowaniach na rok 2023 Informator o postępowaniach na rok 2022 Informator o postępowaniach na rok 2021 Strona głó",
+  "pw_2026_url": "https://ps.nfz-katowice.pl/CLO_WO/Konkurs/Postepowania.aspx",
+  "pw_2026_text_sample": "Przejdź do zmiany kontrastu Przejdź do zmiany czcionki Przejdź do przycisku Powrót Przejdź do przycisku Pomoc Przejdź do formularza Przejdź do wyników wyszukiwania Przejdź do stopki Portal Publiczny 2025.06.1.3011 | PS-1 Lista postępowań w sprawie zawarcia umów o udzielenie świadczeń opieki zdrowotnej Powrót Pomoc Data ogłoszenia (do): Wyszukiwanie postępowań Ustaw odpowiednie warunki wyszukiwania i przyciśnij przycisk \"Szukaj\" w celu odświeżenia listy postępowań. Status postępowania: Wszystkie Ogłoszone Rozstrzygnięte Unieważnione Odwołane Data ogłoszenia (od): - Rodzaj świadczenia: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA INNE USŁUGI REALIZOWANE W APTEKACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA POMOC DORAŹNA I TRANSPORT SANITARNY OD 2009 PROFILAKTYCZNE PROGRAMY ZDROWOTNE PROGRAMY PILOTAŻOWE RATOWNICTWO MEDYCZNE REHABILITACJA LECZNICZA ZAOPATRZENIE W WYROBY MEDYCZNE (wybierz rodzaj świadczenia) Przedmiot umowy: Wszystkie AMBULATORYJNA OPIEKA SPECJALISTYCZNA - ŚWIADCZENIA W PORADNIACH LECZENIE STOMATOLOGICZNE LECZENIE SZPITALNE - CHEMIOTERAPIA LECZENIE SZPITALNE - ODDZIAŁY SZPITALNE LECZENIE SZPITALNE - PROGRAMY LEKOWE LECZENIE SZPITALNE - ŚWIADCZENIA PODSTAWOWEGO SZPITALNEGO SYSTEMU ZABEZPIECZENIA ŚWIADCZEŃ OPIEKI ZDROWOTNEJ (PSZ) OPIEKA PSYCHIATRYCZNA I LECZENIE UZALEŻNIEŃ PODSTAWOWA OPIEKA ZDROWOTNA POMOC DORAŹNA I TRANSPORT SANITARNY OD 2009 PROFILAKTYCZNE PROGRAMY ZDROWOTNE PROGRAM PILOTAŻ",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://ps.nfz-katowice.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://ps.nfz-katowice.pl/CLO_External.IdentityServer/KeepAlive/KeepAlive"
+   },
+   {
+    "method": "POST",
+    "type": "document",
+    "url": "https://ps.nfz-katowice.pl/CLO_WO/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://ps.nfz-katowice.pl/CLO_WO/Konkurs/Postepowania.aspx"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://ps.nfz-katowice.pl/CLO_External.IdentityServer/KeepAlive/KeepAlive"
+   }
+  ]
+ },
+ {
+  "ow": "13",
+  "woj": "świętokrzyskie",
+  "system": "ap-pubpst",
+  "url": "https://aplikacje.nfz-kielce.pl/ap-pubpst/",
+  "http_status": 200,
+  "http_bytes": 1042,
+  "http_class": "other",
+  "http_seconds": 0.8,
+  "pw_title": "Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej.",
+  "pw_class": "content",
+  "pw_bytes": 9640,
+  "pw_text_sample": "System: Przeglądarka postępowań (wersja: 2025.04.28.1) Lista postępowań Inne oddziały System OW NFZ W KIELCACH Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej. Informacja o planowanych przerwach w dostępie systemu Od 2026-12-09 (środa) 22:00 - do 2026-12-10 (czwartek) 08:15 Uprzejmie informujemy, że w związku z koniecznością przeprowadzenia cyklicznych prac serwisowych systemu informatycznego Świętokrzyskiego OW NFZ nastąpi przerwa w dostępie do systemów: SZOI/SNRL/Przeglądarka postępowań. Od 2026-12-10 (czwartek) 22:00 - do 20",
+  "pw_list_class": "content",
+  "pw_list_text_sample": "System: Przeglądarka postępowań (wersja: 2025.04.28.1) Lista postępowań Inne oddziały System OW NFZ W KIELCACH Lista postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej Rok 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bieżący status -- wszystkie -- ogłoszone rozstrzygnięte unieważnione odwołane Data ogłoszenia: Data ogłoszenia od - Data ogłoszenia do Tryb postępowania ---------- wybierz ---------- Przedmiot postępowania -- wszystkie -- rodzaj świadczeń typ umowy zakres świadczeń Obejmujące obszar -- wszystkie -- województwo powiat gmina miejsce wyczekiwania dzielnica rejon operacyjny miejscowość Postępowanie ma protestyTak Postępowanie ma odwołaniaTak Numer postępowania Zacznij od Zawiera Zakończ na Dokładnie Bieżący zakres pozycji: 1 - 20 Lp. Status Numer postępowania Tryb postępowania Przedmiot postępowania Obszar Wielkość populacji Umowy na okres od Umowy na okres do 1. OGŁOSZONE ogłoszenia, zapytania ofertowe 13-26-000018/ZPO/12/2/06 Data publikacji: 2025-11-25 Art. 159 ust. ZAOPATRZENIE W WYROBY MEDYCZNE zakresy świadczeń Województwo ŚWIĘTOKRZYSKIE O: - D: - P: 2026-01-01 K: 2027-06-30 2. OGŁOSZONE ogłoszenia, zapytania ofertowe 13-26-000028/APT/21/1/06 Data publikacji: 2025-12-15 Art. 159 ust. REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE zakresy świadczeń Województwo ŚWIĘTOKRZYSKIE O: - D: - P: 2026-01-01 K: 2028-10-31 3. OGŁOSZONE ogłoszenia, zapytania ofertowe 13-26-000095/POZ/0113/06 Data publikacji: 2026-07-30 Art. 159 u",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-kielce.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-kielce.pl/ap-pubpst/user/pst/welcome@default"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-kielce.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://aplikacje.nfz-kielce.pl/ap-pubpst/app/blank.html"
+   }
+  ]
+ },
+ {
+  "ow": "14",
+  "woj": "warmińsko-mazurskie",
+  "system": "ap-pubpst",
+  "url": "https://sds.nfz-olsztyn.pl/ap-pubpst/",
+  "http_status": 200,
+  "http_bytes": 1176,
+  "http_class": "incapsula",
+  "http_seconds": 0.7,
+  "pw_title": "Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej.",
+  "pw_class": "content",
+  "pw_bytes": 8666,
+  "pw_text_sample": "System: Sikch (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W OLSZTYNIE Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej. Informacja o planowanych przerwach w dostępie systemu 2026-12-10 (czwartek) 04:30 - do 05:10 Przerwa techniczna 2026-12-11 (piątek) 04:30 - do 05:10 Przerwa techniczna System umożliwia: przeględanie listy postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej szybkie dotarcie do informacji o postępowaniach, będęcych w kręgu zainteresowania oferenta (zakres świadczeń,",
+  "pw_list_class": "content",
+  "pw_list_text_sample": "System: Sikch (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W OLSZTYNIE Lista postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej Rok 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bieżący status -- wszystkie -- ogłoszone rozstrzygnięte unieważnione odwołane Data ogłoszenia: Data ogłoszenia od - Data ogłoszenia do Tryb postępowania ---------- wybierz ---------- Przedmiot postępowania -- wszystkie -- rodzaj świadczeń typ umowy zakres świadczeń Obejmujące obszar -- wszystkie -- województwo powiat gmina miejsce wyczekiwania dzielnica rejon operacyjny miejscowość Postępowanie ma protestyTak Postępowanie ma odwołaniaTak Numer postępowania Zacznij od Zawiera Zakończ na Dokładnie Bieżący zakres pozycji: 1 - 20 Lp. Status Numer postępowania Tryb postępowania Przedmiot postępowania Obszar Wielkość populacji Umowy na okres od Umowy na okres do 1. OGŁOSZONE ogłoszenia, zapytania ofertowe 14-26-000019/APT/21/1/06 Data publikacji: 2025-12-11 Art. 159 ust. REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE zakresy świadczeń Województwo WARMIŃSKO-MAZURSKIE O: - D: - P: 2026-01-01 K: 2028-10-31 2. OGŁOSZONE ogłoszenia, zapytania ofertowe 14-26-000250/POZ/0113/06 Data publikacji: 2026-08-10 Art. 159 ust. PODSTAWOWA OPIEKA ZDROWOTNA zakresy świadczeń Grupa powiatów POZ ODDZIAŁ OLSZTYN lista powiatów O: - D: - P: 2026-01-01 K: nieoznaczona 3. OGŁOSZONE ogłoszenia, zapytania ofertowe 14-26-000251/POZ/0113/06 Data publikacji: 2026-08-10 ",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sds.nfz-olsztyn.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sds.nfz-olsztyn.pl/ap-pubpst/user/pst/welcome@default"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sds.nfz-olsztyn.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://sds.nfz-olsztyn.pl/ap-pubpst/app/blank.html"
+   }
+  ]
+ },
+ {
+  "ow": "15",
+  "woj": "wielkopolskie",
+  "system": "ap-pubpst",
+  "url": "https://szoi.nfz.poznan.pl/ap-pubpst/",
+  "http_error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'szoi.nfz.poznan.pl\\', port=443): Max retries exceeded with url: /ap-pubpst/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'szoi.nfz.poznan.pl\\', port=443): Failed to resolve \\'szoi.nfz.poznan.pl\\' ([Errno -3] Temporary failure in name",
+  "pw_error": "Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at https://szoi.nfz.poznan.pl/ap-pubpst/\\nCall log:\\n  - navigating to \"https://szoi.nfz.poznan.pl/ap-pubpst/\", waiting until \"networkidle\"\\n')",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz.poznan.pl/ap-pubpst/"
+   }
+  ]
+ },
+ {
+  "ow": "16",
+  "woj": "zachodniopomorskie",
+  "system": "ap-pubpst",
+  "url": "https://szoi.nfz-szczecin.pl/ap-pubpst/",
+  "http_status": 200,
+  "http_bytes": 1175,
+  "http_class": "incapsula",
+  "http_seconds": 0.6,
+  "pw_title": "Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej.",
+  "pw_class": "content",
+  "pw_bytes": 6360,
+  "pw_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W SZCZECINIE Witamy w Publikatorze informacji o postępowaniach w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej. System umożliwia: przeględanie listy postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej szybkie dotarcie do informacji o postępowaniach, będęcych w kręgu zainteresowania oferenta (zakres świadczeń, obszar terytorialny), dzięki opcji wyszukiwania oraz filtrowania listy postępowań pobieranie opublikowanych dokumentów/informacji, dotyczęcych wybra",
+  "pw_list_class": "content",
+  "pw_list_text_sample": "System: Przeglądarka postępowań (wersja: 2025.11.04.1) Lista postępowań Inne oddziały System OW NFZ W SZCZECINIE Lista postępowań w sprawie zawarcia umów o udzielanie świadczeń opieki zdrowotnej Rok 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bieżący status -- wszystkie -- ogłoszone rozstrzygnięte unieważnione odwołane Data ogłoszenia: Data ogłoszenia od - Data ogłoszenia do Tryb postępowania ---------- wybierz ---------- Przedmiot postępowania -- wszystkie -- rodzaj świadczeń typ umowy zakres świadczeń Obejmujące obszar -- wszystkie -- województwo powiat gmina miejsce wyczekiwania dzielnica rejon operacyjny miejscowość Postępowanie ma protestyTak Postępowanie ma odwołaniaTak Numer postępowania Zacznij od Zawiera Zakończ na Dokładnie Bieżący zakres pozycji: 1 - 20 Lp. Status Numer postępowania Tryb postępowania Przedmiot postępowania Obszar Wielkość populacji Umowy na okres od Umowy na okres do 1. OGŁOSZONE ogłoszenia, zapytania ofertowe 16-26-000002/ZPO/12/2/06 Data publikacji: 2025-10-31 Art. 159 ust. ZAOPATRZENIE W WYROBY MEDYCZNE zakresy świadczeń Województwo ZACHODNIOPOMORSKIE O: - D: - P: 2026-01-01 K: 2030-12-31 2. OGŁOSZONE ogłoszenia, zapytania ofertowe 16-26-000006/APT/21/1/06 Data publikacji: 2025-12-15 Art. 159 ust. REALIZACJA ZALECANYCH SZCZEPIEŃ OCHRONNYCH W APTECE zakresy świadczeń Województwo ZACHODNIOPOMORSKIE O: - D: - P: 2026-01-01 K: 2028-10-31 3. OGŁOSZONE ogłoszenia, zapytania ofertowe 16-26-000052/POZ/0113/06 Data publikacji: 2026-08-17 ",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz-szczecin.pl/ap-pubpst/"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz-szczecin.pl/ap-pubpst/user/pst/welcome@default"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz-szczecin.pl/ap-pubpst/user/pst/pstlst@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://szoi.nfz-szczecin.pl/ap-pubpst/app/blank.html"
+   }
+  ]
+ },
+ {
+  "ow": "00",
+  "woj": "centrala-publikator",
+  "system": "ap-pubpst",
+  "url": "https://konkurs.nfz.gov.pl/ap-pubpst/user/pst/oddzialy@default+start",
+  "http_status": 200,
+  "http_bytes": 9246,
+  "http_class": "incapsula",
+  "http_seconds": 0.6,
+  "pw_title": "",
+  "pw_class": "incapsula",
+  "pw_bytes": 913,
+  "pw_text_sample": "",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz.gov.pl/ap-pubpst/user/pst/oddzialy@default+start"
+   },
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://konkurs.nfz.gov.pl/_Incapsula_Resource?CWUDNSAI=23&xinfo=14-16667048-0%200NNN%20RT%281796811336557%20126%29%20q%280%20-1%20-1%201%29%20r%280%20-1%29%20B15%284%2c201%2c0%29%20U18&incident_id=1385000810082848848-108495538322216014&edet=15&cinfo=04000000&rpinfo=0&cip=128.85.198.234&mth=GET"
+   }
+  ]
+ },
+ {
+  "ow": "00",
+  "woj": "api-umowy",
+  "system": "api",
+  "url": "https://api.nfz.gov.pl/app-umw-api/available-years",
+  "http_status": 200,
+  "http_bytes": 35,
+  "http_class": "other",
+  "http_seconds": 0.5,
+  "pw_title": "",
+  "pw_class": "other",
+  "pw_bytes": 2983,
+  "pw_text_sample": "This XML file does not appear to have any style information associated with it. The document tree is shown below. <available-years xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://schemas.datacontract.org/2004/07/AppUmw.Infrastructure.DTO\"> <start-year>2008</start-year> <end-year>2027</end-year> </available-years>",
+  "requests": [
+   {
+    "method": "GET",
+    "type": "document",
+    "url": "https://api.nfz.gov.pl/app-umw-api/available-years"
+   }
+  ]
+ }
+]
