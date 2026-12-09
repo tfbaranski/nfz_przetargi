@@ -32,7 +32,11 @@
      "rozmiar": 248581,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.180",
+   "program_kod_nfz": "03.0000.480.02",
+   "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "09-27-001086/LSZ/03/5/01",
@@ -57,7 +61,11 @@
      "rozmiar": 248536,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.182",
+   "program_kod_nfz": "03.0000.482.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-27-001085/LSZ/03/5/01",
@@ -82,7 +90,11 @@
      "rozmiar": 248646,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.183",
+   "program_kod_nfz": "03.0000.483.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-27-001084/LSZ/03/5/01",
@@ -114,7 +126,11 @@
      "rozmiar": 239546,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.180",
+   "program_kod_nfz": "03.0000.480.02",
+   "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-27-001083/LSZ/03/5/01",
@@ -139,7 +155,11 @@
      "rozmiar": 248665,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.181",
+   "program_kod_nfz": "03.0000.481.02",
+   "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000206/LSZ/03/5/03.0000.462.02/01",
@@ -164,7 +184,11 @@
      "rozmiar": 248799,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.162",
+   "program_kod_nfz": "03.0000.462.02",
+   "program_nazwa_mz": "Leczenie pacjentów z kardiomiopatią",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "09-26-000202/LSZ/03/5/01",
@@ -199,7 +223,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18",
+   "program_nr": "B.162",
+   "program_kod_nfz": "03.0000.462.02",
+   "program_nazwa_mz": "Leczenie pacjentów z kardiomiopatią",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000201/LSZ/03/5/01",
@@ -231,7 +259,11 @@
      "rozmiar": 239571,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.162",
+   "program_kod_nfz": "03.0000.462.02",
+   "program_nazwa_mz": "Leczenie pacjentów z kardiomiopatią",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000198/LSZ/03/5/03.0000.462.02/01",
@@ -263,7 +295,11 @@
      "rozmiar": 250028,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.162",
+   "program_kod_nfz": "03.0000.462.02",
+   "program_nazwa_mz": "Leczenie pacjentów z kardiomiopatią",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "09-26-000167/LSZ/03/5/03.0000.365.02/01",
@@ -298,7 +334,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Oddział Onkohematologii Dziecięcej 4249-162 Rzeszowie, 09R/010046 Rzeszów ul. Lwowska 60"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Oddział Onkohematologii Dziecięcej 4249-162 Rzeszowie, 09R/010046 Rzeszów ul. Lwowska 60",
+   "program_nr": "B.65",
+   "program_kod_nfz": "03.0000.365.02",
+   "program_nazwa_mz": "Leczenie chorych na ostrą białaczkę limfoblastyczną",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "09-26-000166/LSZ/03/5/03.0000.365.02/01",
@@ -330,7 +370,11 @@
      "rozmiar": 239570,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.65",
+   "program_kod_nfz": "03.0000.365.02",
+   "program_nazwa_mz": "Leczenie chorych na ostrą białaczkę limfoblastyczną",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "09-26-000161/LSZ/03/5/01",
@@ -365,7 +409,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18",
+   "program_nr": "B.31",
+   "program_kod_nfz": "03.0000.331.02",
+   "program_nazwa_mz": "Leczenie tętniczego nadciśnienia płucnego (TNP)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000160/LSZ/03/5/01",
@@ -390,7 +438,11 @@
      "rozmiar": 248888,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000154/LSZ/03/5/01",
@@ -426,7 +478,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 Poradnia reumatologiczna Przemyśl 1280-093 ul. Monte Cassino 18 2 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 PORADNIA REUMATOLOGICZNA 1280-178 09R/010040 Krosno ul. Korczyńska 57 3 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ REUMATOLOGICZNY 4280-017 Przemyśl ul. Monte Cassino 18 4 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 ODDZIAŁ REUMATOLOGICZNY 4280-025 09R/010040 Krosno ul. Korczyńska 57"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 Poradnia reumatologiczna Przemyśl 1280-093 ul. Monte Cassino 18 2 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 PORADNIA REUMATOLOGICZNA 1280-178 09R/010040 Krosno ul. Korczyńska 57 3 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ REUMATOLOGICZNY 4280-017 Przemyśl ul. Monte Cassino 18 4 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 ODDZIAŁ REUMATOLOGICZNY 4280-025 09R/010040 Krosno ul. Korczyńska 57",
+   "program_nr": "B.150",
+   "program_kod_nfz": "03.0000.450.02",
+   "program_nazwa_mz": "Leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000153/LSZ/03/5/01",
@@ -458,7 +514,11 @@
      "rozmiar": 239590,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.31",
+   "program_kod_nfz": "03.0000.331.02",
+   "program_nazwa_mz": "Leczenie tętniczego nadciśnienia płucnego (TNP)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000131/LSZ/03/5/01",
@@ -493,7 +553,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Poradnia Neurologiczna Rzeszów 1220-028 Rzeszowie, 09R/010046 ul. Lwowska 60 2 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Klinika Neurologii z Pododdziałem 4220-005 Rzeszowie, 09R/010046 Leczenia Udaru Mózgu Rzeszów ul. Lwowska 60"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Poradnia Neurologiczna Rzeszów 1220-028 Rzeszowie, 09R/010046 ul. Lwowska 60 2 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Klinika Neurologii z Pododdziałem 4220-005 Rzeszowie, 09R/010046 Leczenia Udaru Mózgu Rzeszów ul. Lwowska 60",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "09-26-000130/LSZ/03/5/01",
@@ -518,7 +582,11 @@
      "rozmiar": 248854,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w dokumencie"
   }
  ]
 }

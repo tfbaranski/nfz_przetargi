@@ -32,7 +32,11 @@
      "rozmiar": 250374,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.155",
+   "program_kod_nfz": "03.0000.455.02",
+   "program_nazwa_mz": "Leczenie chorych z nerwiakowłókniakami splotowatymi w przebiegu neurofibromatozy typu 1 (NF1)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-27-000004/LSZ/03/5/01",
@@ -57,7 +61,11 @@
      "rozmiar": 250220,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000098/LSZ/03/5/03.0000.323.02/02",
@@ -92,7 +100,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089",
+   "program_nr": "B.23",
+   "program_kod_nfz": "03.0000.323.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą Gauchera typu I oraz typu III",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000097/LSZ/03/5/03.0000.450.02/01",
@@ -127,7 +139,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 PORADNIA REUMATOLOGICZNA 1280-009 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 2 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-003 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 3 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-002 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 PORADNIA REUMATOLOGICZNA 1280-009 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 2 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-003 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 3 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-002 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11",
+   "program_nr": "B.150",
+   "program_kod_nfz": "03.0000.450.02",
+   "program_nazwa_mz": "Leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000096/LSZ/03/5/03.0000.479.02/01",
@@ -163,7 +179,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Okręgowy Szpital Kolejowy w Katowicach SPZOZ, 121/100229 Katowice Panewnicka 65 Poradnia Okulistyczna Katowice ul. 1600-028 Panewnicka 65 2 Uniwersyteckie Centrum Kliniczne im. prof. K. Gibińskiego Katowice Ceglana 35 PRZYKLINICZNA PORADNIA 1600-003 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101004 OKULISTYCZNA Katowice ul. Ceglana 35 3 Uniwersyteckie Centrum Kliniczne im. prof. K. Gibińskiego Katowice Ceglana 35 PRZYKLINICZNA PORADNIA 1601-042 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101004 OKULISTYCZNA DLA DZIECI Katowice ul. Ceglana 35"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Okręgowy Szpital Kolejowy w Katowicach SPZOZ, 121/100229 Katowice Panewnicka 65 Poradnia Okulistyczna Katowice ul. 1600-028 Panewnicka 65 2 Uniwersyteckie Centrum Kliniczne im. prof. K. Gibińskiego Katowice Ceglana 35 PRZYKLINICZNA PORADNIA 1600-003 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101004 OKULISTYCZNA Katowice ul. Ceglana 35 3 Uniwersyteckie Centrum Kliniczne im. prof. K. Gibińskiego Katowice Ceglana 35 PRZYKLINICZNA PORADNIA 1601-042 Śląskiego Uniwersytetu Medycznego w Katowicach, 121/101004 OKULISTYCZNA DLA DZIECI Katowice ul. Ceglana 35",
+   "program_nr": "B.179",
+   "program_kod_nfz": "03.0000.479.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000095/LSZ/03/5/03.0000.404.02/01",
@@ -198,7 +218,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ PEDIATRII I 4221-003 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego NEUROLOGII WIEKU Uniwersytetu Medycznego w Katowicach, 121/101006 ROZWOJOWEGO KATOWICE ul. Medyków 16"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ PEDIATRII I 4221-003 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego NEUROLOGII WIEKU Uniwersytetu Medycznego w Katowicach, 121/101006 ROZWOJOWEGO KATOWICE ul. Medyków 16",
+   "program_nr": "B.104",
+   "program_kod_nfz": "03.0000.404.02",
+   "program_nazwa_mz": "Leczenie choroby Fabry’ego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000081/LSZ/03/5/03.0000.323.02/01",
@@ -223,7 +247,11 @@
      "rozmiar": 249205,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.23",
+   "program_kod_nfz": "03.0000.323.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą Gauchera typu I oraz typu III",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000079/LSZ/03/5/03.0000.404.02/01",
@@ -255,7 +283,11 @@
      "rozmiar": 239693,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.104",
+   "program_kod_nfz": "03.0000.404.02",
+   "program_nazwa_mz": "Leczenie choroby Fabry’ego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000077/LSZ/03/5/03.0000.461.02/01",
@@ -291,7 +323,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ DERMATOLOGICZNY 4200-045 Cieszyn ul. Bielska 4 2 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA DERMATOLOGICZNA 1200-050 Cieszyn ul. Bielska 4 3 Szpital Specjalistyczny w Zabrzu Spółka z ograniczoną Zabrze Marii Curie-Skłodowskiej 10 KLINICZNY ODDZIAŁ CHORÓB 4200-004 odpowiedzialnością, 126/100372 WEWNĘTRZNYCH, DERMATOLOGII I ALERGOLOGII Zabrze ul. Marii Curie-Skłodowskiej 10 4 Szpital Specjalistyczny w Zabrzu Spółka z ograniczoną Zabrze Marii Curie-Skłodowskiej 10 PORADNIA DERMATOLOGICZNA 1200-006 odpowiedzialnością, 126/100372 Zabrze ul. Marii Curie-Skłodowskiej 10"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ DERMATOLOGICZNY 4200-045 Cieszyn ul. Bielska 4 2 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA DERMATOLOGICZNA 1200-050 Cieszyn ul. Bielska 4 3 Szpital Specjalistyczny w Zabrzu Spółka z ograniczoną Zabrze Marii Curie-Skłodowskiej 10 KLINICZNY ODDZIAŁ CHORÓB 4200-004 odpowiedzialnością, 126/100372 WEWNĘTRZNYCH, DERMATOLOGII I ALERGOLOGII Zabrze ul. Marii Curie-Skłodowskiej 10 4 Szpital Specjalistyczny w Zabrzu Spółka z ograniczoną Zabrze Marii Curie-Skłodowskiej 10 PORADNIA DERMATOLOGICZNA 1200-006 odpowiedzialnością, 126/100372 Zabrze ul. Marii Curie-Skłodowskiej 10",
+   "program_nr": "B.161",
+   "program_kod_nfz": "03.0000.461.02",
+   "program_nazwa_mz": "Leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000076/LSZ/03/5/03.0000.323.02/01",
@@ -316,7 +352,11 @@
      "rozmiar": 249168,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.23",
+   "program_kod_nfz": "03.0000.323.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą Gauchera typu I oraz typu III",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000072/LSZ/03/5/01",
@@ -348,7 +388,11 @@
      "rozmiar": 240538,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.161",
+   "program_kod_nfz": "03.0000.461.02",
+   "program_nazwa_mz": "Leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000071/LSZ/03/5/01",
@@ -383,7 +427,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ GASTROENTEROLOGII I 4051-018 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego PEDIATRII KATOWICE ul. Uniwersytetu Medycznego w Katowicach, 121/101006 Medyków 16 2 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA 1051-031 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego GASTROENTEROLOGICZNA Uniwersytetu Medycznego w Katowicach, 121/101006 KATOWICE ul. Medyków 16"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ GASTROENTEROLOGII I 4051-018 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego PEDIATRII KATOWICE ul. Uniwersytetu Medycznego w Katowicach, 121/101006 Medyków 16 2 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA 1051-031 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego GASTROENTEROLOGICZNA Uniwersytetu Medycznego w Katowicach, 121/101006 KATOWICE ul. Medyków 16",
+   "program_nr": "B.152.FM",
+   "program_kod_nfz": "03.0000.452.02",
+   "program_nazwa_mz": "Leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000055/LSZ/03/5/03.0000.464.02/01",
@@ -419,7 +467,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 PORADNIA ONKOLOGII I 1249-066 Szyszko SUM w Katowicach, 126/100036 HEMATOLOGII DZIECIĘCEJ Zabrze ul. 3 Maja 13-15 2 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Hematologii i Onkologii 4249-039 Szyszko SUM w Katowicach, 126/100036 Dzieciecej Zabrze ul. 3 Maja 13-15 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Szpitali Chorzów Strzelców Bytomskich 11 ODDZIAŁ KLINICZNY 4070-102 Miejskich , 121/100010 HEMATOLOGII I PROFILAKTYKI CHORÓB NOWOTWOROWYCH Chorzów ul. Strzelców Bytomskich 11 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Szpitali Chorzów Strzelców Bytomskich 11 PORADNIA HEMATOLOGICZNA 1070-103 Miejskich , 121/100010 Chorzów ul. Strzelców Bytomskich 11"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 PORADNIA ONKOLOGII I 1249-066 Szyszko SUM w Katowicach, 126/100036 HEMATOLOGII DZIECIĘCEJ Zabrze ul. 3 Maja 13-15 2 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Hematologii i Onkologii 4249-039 Szyszko SUM w Katowicach, 126/100036 Dzieciecej Zabrze ul. 3 Maja 13-15 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Szpitali Chorzów Strzelców Bytomskich 11 ODDZIAŁ KLINICZNY 4070-102 Miejskich , 121/100010 HEMATOLOGII I PROFILAKTYKI CHORÓB NOWOTWOROWYCH Chorzów ul. Strzelców Bytomskich 11 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Szpitali Chorzów Strzelców Bytomskich 11 PORADNIA HEMATOLOGICZNA 1070-103 Miejskich , 121/100010 Chorzów ul. Strzelców Bytomskich 11",
+   "program_nr": "B.164",
+   "program_kod_nfz": "03.0000.464.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zakrzepową plamicą małopłytkową",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000054/LSZ/03/5/01",
@@ -451,7 +503,11 @@
      "rozmiar": 240948,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.152.FM",
+   "program_kod_nfz": "03.0000.452.02",
+   "program_nazwa_mz": "Leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000053/LSZ/03/5/01",
@@ -490,7 +546,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ PEDIATRII I 4031-014 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego ENDOKRYNOLOGII DZIECIĘCEJ Z Uniwersytetu Medycznego w Katowicach, 121/101006 PODODDZIAŁEM ZABURZEŃ ROZWOJU PŁCI KATOWICE ul. Medyków 16 2 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 ODDZIAŁ KARDIOLOGII OGÓLNEJ 4100-067 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1 3 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ DIABETOLOGII 4021-128 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego DZIECIĘCEJ I PEDIATRII Uniwersytetu Medycznego w Katowicach, 121/101006 KATOWICE ul. Medyków 16 4 American Heart of Poland Spółka Akcyjna, 122/207776 Ustroń Sanatoryjna 1 ODDZIAŁ KARDIOLOGICZNY 4100-181 Bielsko-Biała ul. św. Andrzeja Boboli 20 5 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA DIABETOLOGICZNA 1021-021 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego KATOWICE ul. Medyków 16 Uniwersytetu Medycznego w Katowicach, 121/101006 6 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA LECZENIA OTYŁOŚCI 1009-078 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego ORAZ ZABURZEŃ LIPIDOWYCH U Uniwersytetu Medycznego w Katowicach, 121/101006 DZIECI I MŁODZIEŻY KATOWICE ul. Medyków 16 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 ODDZIAŁ KARDIOLOGICZNY 4100-086 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 8 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA KARDIOLOGICZNA 1100-021 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10 9 American Heart of Poland Spółka Akcyjna, 122/207776 Ustroń Sanatoryjna 1 PORADNIA KARDIOLOGICZNA 1100-184 Bielsko-Biała ul. św. Andrzeja Boboli 20 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 PORADNIA KARDIOLOGICZNA 1100-088 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 11 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Poradnia Kardiologiczna i Zaburzeń 1100-092 Sosnowcu, 125/100468 Rytmu Serca Sosnowiec ul. Plac Medyków 1 12 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ KARDIOLOGII Bytom ul. 4100-001 BYTOMIU, 121/100463 Aleja Legionów 10"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ PEDIATRII I 4031-014 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego ENDOKRYNOLOGII DZIECIĘCEJ Z Uniwersytetu Medycznego w Katowicach, 121/101006 PODODDZIAŁEM ZABURZEŃ ROZWOJU PŁCI KATOWICE ul. Medyków 16 2 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 ODDZIAŁ KARDIOLOGII OGÓLNEJ 4100-067 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1 3 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 ODDZIAŁ DIABETOLOGII 4021-128 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego DZIECIĘCEJ I PEDIATRII Uniwersytetu Medycznego w Katowicach, 121/101006 KATOWICE ul. Medyków 16 4 American Heart of Poland Spółka Akcyjna, 122/207776 Ustroń Sanatoryjna 1 ODDZIAŁ KARDIOLOGICZNY 4100-181 Bielsko-Biała ul. św. Andrzeja Boboli 20 5 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA DIABETOLOGICZNA 1021-021 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego KATOWICE ul. Medyków 16 Uniwersytetu Medycznego w Katowicach, 121/101006 6 Górnośląskie Centrum Zdrowia Dziecka im. św. Jana Pawła II Katowice Medyków 16 PORADNIA LECZENIA OTYŁOŚCI 1009-078 Samodzielny Publiczny Szpital Kliniczny Nr 6 Śląskiego ORAZ ZABURZEŃ LIPIDOWYCH U Uniwersytetu Medycznego w Katowicach, 121/101006 DZIECI I MŁODZIEŻY KATOWICE ul. Medyków 16 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 ODDZIAŁ KARDIOLOGICZNY 4100-086 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 8 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA KARDIOLOGICZNA 1100-021 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10 9 American Heart of Poland Spółka Akcyjna, 122/207776 Ustroń Sanatoryjna 1 PORADNIA KARDIOLOGICZNA 1100-184 Bielsko-Biała ul. św. Andrzeja Boboli 20 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 PORADNIA KARDIOLOGICZNA 1100-088 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 11 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Poradnia Kardiologiczna i Zaburzeń 1100-092 Sosnowcu, 125/100468 Rytmu Serca Sosnowiec ul. Plac Medyków 1 12 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ KARDIOLOGII Bytom ul. 4100-001 BYTOMIU, 121/100463 Aleja Legionów 10",
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000052/LSZ/03/5/01",
@@ -534,7 +594,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 2 Wielospecjalistyczny Szpital Powiatowy Spółka Akcyjna, Tarnowskie Góry Pyskowicka 47-51 Poradnia Neurologiczna Tarnowskie 1220-024 126/212109 Góry ul. Pyskowicka 47-51 3 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Oddział Neurologii Sosnowiec ul. 4220-010 Sosnowcu, 125/100468 Plac Medyków 1 4 NEUROKARD SPÓŁKA Z OGRANICZONĄ Żory Aleja Zjednoczonej Europy 37 Poradnia Neurologiczna Żory ul. 1220-001 ODPOWIEDZIALNOŚCIĄ, 124/214687 Aleja Zjednoczonej Europy 37 5 Szpital Wojewódzki w Bielsku-Białej, 122/100069 Bielsko-Biała Aleja Armii Krajowej PORADNIA NEUROLOGICZNA 1220-028 101 Bielsko-Biała ul. Al.Armii Krajowej 101 6 Szpital Świętego Łukasza Spółka Akcyjna, 122/212571 Bielsko-Biała Bystrzańska 94B Poradnia Neurologiczna 1220-017 Bielsko-Biała ul. Bystrzańska 94B 7 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 8 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA NEUROLOGICZNA 1220-058 Cieszyn ul. Bielska 4 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 Poradnia neurologiczna Rybnik ul. 1220-102 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Energetyków 46 10 Wielospecjalistyczny Szpital Powiatowy Spółka Akcyjna, Tarnowskie Góry Pyskowicka 47-51 ODDZIAŁ NEUROLOGICZNY Z 4220-003 126/212109 PODODDZIAŁEM UDAROWYM Tarnowskie Góry ul. Pyskowicka 47-51 11 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 ODDZIAŁ NEUROLOGICZNY 4220-085 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 12 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Neurologiczny Zabrze ul. 3 4220-016 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 13 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ NEUROLOGII Bytom ul. 4220-013 BYTOMIU, 121/100463 Aleja Legionów 10 14 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Poradnia Neurologiczna Zabrze ul. 3 1220-058 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 15 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA NEUROLOGICZNA 1220-029 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10 16 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ NEUROLOGICZNY 4220-006 Cieszyn ul. Bielska 4 17 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA NEUROLOGICZNA 1220-023 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 2 Wielospecjalistyczny Szpital Powiatowy Spółka Akcyjna, Tarnowskie Góry Pyskowicka 47-51 Poradnia Neurologiczna Tarnowskie 1220-024 126/212109 Góry ul. Pyskowicka 47-51 3 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Oddział Neurologii Sosnowiec ul. 4220-010 Sosnowcu, 125/100468 Plac Medyków 1 4 NEUROKARD SPÓŁKA Z OGRANICZONĄ Żory Aleja Zjednoczonej Europy 37 Poradnia Neurologiczna Żory ul. 1220-001 ODPOWIEDZIALNOŚCIĄ, 124/214687 Aleja Zjednoczonej Europy 37 5 Szpital Wojewódzki w Bielsku-Białej, 122/100069 Bielsko-Biała Aleja Armii Krajowej PORADNIA NEUROLOGICZNA 1220-028 101 Bielsko-Biała ul. Al.Armii Krajowej 101 6 Szpital Świętego Łukasza Spółka Akcyjna, 122/212571 Bielsko-Biała Bystrzańska 94B Poradnia Neurologiczna 1220-017 Bielsko-Biała ul. Bystrzańska 94B 7 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 8 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA NEUROLOGICZNA 1220-058 Cieszyn ul. Bielska 4 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 Poradnia neurologiczna Rybnik ul. 1220-102 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Energetyków 46 10 Wielospecjalistyczny Szpital Powiatowy Spółka Akcyjna, Tarnowskie Góry Pyskowicka 47-51 ODDZIAŁ NEUROLOGICZNY Z 4220-003 126/212109 PODODDZIAŁEM UDAROWYM Tarnowskie Góry ul. Pyskowicka 47-51 11 Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Rybnik Energetyków 46 ODDZIAŁ NEUROLOGICZNY 4220-085 Szpital Specjalistyczny nr 3 w Rybniku, 124/100443 Rybnik ul. Energetyków 46 12 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Neurologiczny Zabrze ul. 3 4220-016 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 13 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ NEUROLOGII Bytom ul. 4220-013 BYTOMIU, 121/100463 Aleja Legionów 10 14 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Poradnia Neurologiczna Zabrze ul. 3 1220-058 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 15 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA NEUROLOGICZNA 1220-029 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10 16 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ NEUROLOGICZNY 4220-006 Cieszyn ul. Bielska 4 17 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA NEUROLOGICZNA 1220-023 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1",
+   "program_nr": "B.133",
+   "program_kod_nfz": "03.0000.433.02",
+   "program_nazwa_mz": "Profilaktyczne leczenie chorych na migrenę przewlekłą",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000051/LSZ/03/5/01",
@@ -566,7 +630,11 @@
      "rozmiar": 240754,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.161",
+   "program_kod_nfz": "03.0000.461.02",
+   "program_nazwa_mz": "Leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000050/LSZ/03/5/01",
@@ -607,7 +675,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Chorób Płuc im.Św. Józefa w Pilchowicach, 126/100535 Pilchowice Dworcowa 31 Poradnia chorób płuc i gruźlicy 1270-004 Pilchowice ul. Dworcowa 31 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ CHORÓB 4280-002 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W WEWNĘTRZNYCH I KATOWICACH, 121/100089 REUMATOLOGII Katowice ul. Ziołowa 45-47 3 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ PNEUMONOLOGII 4272-166 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 4 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ GRUŹLICY I CHORÓB 4270-044 PŁUC Cieszyn ul. Bielska 4 5 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA GRUŹLICY I CHORÓB 1270-049 PŁUC Cieszyn ul. Bielska 4 6 Szpital Murcki Spółka z ograniczoną odpowiedzialnością, Katowice Alfreda Sokołowskiego 2 PORADNIA REUMATOLOGICZNA 1280-032 121/100685 Katowice ul. Alfreda Sokołowskiego 2 7 Szpital Chorób Płuc im.Św. Józefa w Pilchowicach, 126/100535 Pilchowice Dworcowa 31 ODDZIAŁ CHORÓB PŁUC Z 4270-001 ODCINKIEM ZAMKNIĘTYM LECZENIA GRUŹLICY I ODCINKIEM OTWARTYM DIAGNOSTYKI I CHEMIOTERAPII NOWOTWORÓW. Pilchowice ul. Dworcowa 31 8 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 KLINICZNY ODDZIAŁ 4280-014 Sosnowcu, 125/100468 REUMATOLOGII I IMMUNOLOGII KLINICZNEJ Sosnowiec ul. Plac Medyków 1 9 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 PORADNIA REUMATOLOGICZNA 1280-009 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 10 Szpital Murcki Spółka z ograniczoną odpowiedzialnością, Katowice Alfreda Sokołowskiego 2 ODDZIAŁ REUMATOLOGICZNY 4280-030 121/100685 Katowice ul. Alfreda Sokołowskiego 2 11 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA REUMATOLOGICZNA 1280-034 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 12 Szpital Specjalistyczny w Chorzowie, 121/100012 Chorzów Zjednoczenia 10 Oddział Pulmonologii i Nowotworów 4270-006 Płuc z Pododdziałem Ftyzjopneumonologii Chorzów ul. ul. Zjednoczenia 10 13 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-002 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 14 Szpital Specjalistyczny w Chorzowie, 121/100012 Chorzów Zjednoczenia 10 Poradnia Pulmonologii i Ftyzjatrii 1270-008 Chorzów ul. ul. Zjednoczenia 10 15 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA 1272-167 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W PNEUMONOLOGICZNA Katowice KATOWICACH, 121/100089 ul. Ziołowa 45-47 16 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA REUMATOLOGICZNA 1280-025 Sosnowcu, 125/100468 Sosnowi"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Chorób Płuc im.Św. Józefa w Pilchowicach, 126/100535 Pilchowice Dworcowa 31 Poradnia chorób płuc i gruźlicy 1270-004 Pilchowice ul. Dworcowa 31 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ CHORÓB 4280-002 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W WEWNĘTRZNYCH I KATOWICACH, 121/100089 REUMATOLOGII Katowice ul. Ziołowa 45-47 3 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ PNEUMONOLOGII 4272-166 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 4 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ GRUŹLICY I CHORÓB 4270-044 PŁUC Cieszyn ul. Bielska 4 5 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA GRUŹLICY I CHORÓB 1270-049 PŁUC Cieszyn ul. Bielska 4 6 Szpital Murcki Spółka z ograniczoną odpowiedzialnością, Katowice Alfreda Sokołowskiego 2 PORADNIA REUMATOLOGICZNA 1280-032 121/100685 Katowice ul. Alfreda Sokołowskiego 2 7 Szpital Chorób Płuc im.Św. Józefa w Pilchowicach, 126/100535 Pilchowice Dworcowa 31 ODDZIAŁ CHORÓB PŁUC Z 4270-001 ODCINKIEM ZAMKNIĘTYM LECZENIA GRUŹLICY I ODCINKIEM OTWARTYM DIAGNOSTYKI I CHEMIOTERAPII NOWOTWORÓW. Pilchowice ul. Dworcowa 31 8 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 KLINICZNY ODDZIAŁ 4280-014 Sosnowcu, 125/100468 REUMATOLOGII I IMMUNOLOGII KLINICZNEJ Sosnowiec ul. Plac Medyków 1 9 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 PORADNIA REUMATOLOGICZNA 1280-009 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 10 Szpital Murcki Spółka z ograniczoną odpowiedzialnością, Katowice Alfreda Sokołowskiego 2 ODDZIAŁ REUMATOLOGICZNY 4280-030 121/100685 Katowice ul. Alfreda Sokołowskiego 2 11 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA REUMATOLOGICZNA 1280-034 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 12 Szpital Specjalistyczny w Chorzowie, 121/100012 Chorzów Zjednoczenia 10 Oddział Pulmonologii i Nowotworów 4270-006 Płuc z Pododdziałem Ftyzjopneumonologii Chorzów ul. ul. Zjednoczenia 10 13 Śląskie Centrum Reumatologii im. gen. Jerzego Ziętka w Ustroniu Ustroń Szpitalna 11 ODDZIAŁ REUMATOLOGICZNY 4280-002 Spółka z ograniczoną odpowiedzialnością, 122/100115 Ustroń ul. Szpitalna 11 14 Szpital Specjalistyczny w Chorzowie, 121/100012 Chorzów Zjednoczenia 10 Poradnia Pulmonologii i Ftyzjatrii 1270-008 Chorzów ul. ul. Zjednoczenia 10 15 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA 1272-167 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W PNEUMONOLOGICZNA Katowice KATOWICACH, 121/100089 ul. Ziołowa 45-47 16 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA REUMATOLOGICZNA 1280-025 Sosnowcu, 125/100468 Sosnowi",
+   "program_nr": "B.135",
+   "program_kod_nfz": "03.0000.435.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą śródmiąższową płuc",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000031/LSZ/03/5/03.0000.478.02/01",
@@ -632,7 +704,11 @@
      "rozmiar": 249874,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000026/LSZ/03/5/03.0000.477.02/01",
@@ -667,7 +743,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 NARODOWY INSTYTUT ONKOLOGII IM.MARII Warszawa Wilhelma Konrada Poradnia Onkologiczna Gliwice ul. 1240-251 SKŁODOWSKIEJ-CURIE-PAŃSTWOWY INSTYTUT Roentgena 5 Wybrzeże Armii Krajowej 15 BADAWCZY, 126/100035 2 NARODOWY INSTYTUT ONKOLOGII IM.MARII Warszawa Wilhelma Konrada III Klinika Radioterapii i 4240-037 SKŁODOWSKIEJ-CURIE-PAŃSTWOWY INSTYTUT Roentgena 5 Chemioterapii Gliwice ul. Wybrzeże BADAWCZY, 126/100035 Armii Krajowej 15"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 NARODOWY INSTYTUT ONKOLOGII IM.MARII Warszawa Wilhelma Konrada Poradnia Onkologiczna Gliwice ul. 1240-251 SKŁODOWSKIEJ-CURIE-PAŃSTWOWY INSTYTUT Roentgena 5 Wybrzeże Armii Krajowej 15 BADAWCZY, 126/100035 2 NARODOWY INSTYTUT ONKOLOGII IM.MARII Warszawa Wilhelma Konrada III Klinika Radioterapii i 4240-037 SKŁODOWSKIEJ-CURIE-PAŃSTWOWY INSTYTUT Roentgena 5 Chemioterapii Gliwice ul. Wybrzeże BADAWCZY, 126/100035 Armii Krajowej 15",
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "12-26-000023/LSZ/03/5/01",
@@ -706,7 +786,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Oddział Neurologii Sosnowiec ul. 4220-010 Sosnowcu, 125/100468 Plac Medyków 1 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 3 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 4 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA NEUROLOGICZNA 1220-058 Cieszyn ul. Bielska 4 5 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Neurologiczny Zabrze ul. 3 4220-016 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 6 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ NEUROLOGII Bytom ul. 4220-013 BYTOMIU, 121/100463 Aleja Legionów 10 7 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Poradnia Neurologiczna Zabrze ul. 3 1220-058 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 8 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA NEUROLOGICZNA 1220-023 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1 9 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ NEUROLOGICZNY 4220-006 Cieszyn ul. Bielska 4 10 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA NEUROLOGICZNA 1220-029 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 Oddział Neurologii Sosnowiec ul. 4220-010 Sosnowcu, 125/100468 Plac Medyków 1 2 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 ODDZIAŁ NEUROLOGII Katowice 4220-005 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W ul. Ziołowa 45-47 KATOWICACH, 121/100089 3 GÓRNOŚLĄSKIE CENTRUM MEDYCZNE IM. PROF. LESZKA Katowice Ziołowa 45-47 PORADNIA NEUROLOGICZNA 1220-029 GIECA ŚLĄSKIEGO UNIWERSYTETU MEDYCZNEGO W Katowice ul. Ziołowa 45-47 KATOWICACH, 121/100089 4 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 PORADNIA NEUROLOGICZNA 1220-058 Cieszyn ul. Bielska 4 5 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Oddział Neurologiczny Zabrze ul. 3 4220-016 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 6 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 ODDZIAŁ NEUROLOGII Bytom ul. 4220-013 BYTOMIU, 121/100463 Aleja Legionów 10 7 Samodzielny Publiczny Szpital Kliniczny Nr 1 im Prof. Stanisława Zabrze 3 Maja 13-15 Poradnia Neurologiczna Zabrze ul. 3 1220-058 Szyszko SUM w Katowicach, 126/100036 Maja 13-15 8 Wojewódzki Szpital Specjalistyczny nr 5 im. Św. Barbary w Sosnowiec Medyków 1 PORADNIA NEUROLOGICZNA 1220-023 Sosnowcu, 125/100468 Sosnowiec ul. Plac Medyków 1 9 Zespół Zakładów Opieki Zdrowotnej w Cieszynie, 122/100178 Cieszyn Bielska 4 ODDZIAŁ NEUROLOGICZNY 4220-006 Cieszyn ul. Bielska 4 10 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W Bytom Aleja Legionów 10 PORADNIA NEUROLOGICZNA 1220-029 BYTOMIU, 121/100463 Bytom ul. Aleja Legionów 10",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "12-26-000022/LSZ/03/5/01",
@@ -738,7 +822,11 @@
      "rozmiar": 239656,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w dokumencie"
   }
  ]
 }

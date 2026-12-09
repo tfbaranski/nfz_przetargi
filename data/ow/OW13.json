@@ -41,7 +41,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.183",
+   "program_kod_nfz": "03.0000.483.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-27-000017/SZP/03/5/03.0000.482.02/01",
@@ -75,7 +79,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.182",
+   "program_kod_nfz": "03.0000.482.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-27-000016/SZP/03/5/03.0000.481.02/01",
@@ -109,7 +117,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.181",
+   "program_kod_nfz": "03.0000.481.02",
+   "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-27-000015/SZP/03/5/03.0000.480.02/01",
@@ -143,7 +155,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.180",
+   "program_kod_nfz": "03.0000.480.02",
+   "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000096/SZP/03/5/03.0000.479.02/01",
@@ -177,7 +193,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.179",
+   "program_kod_nfz": "03.0000.479.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000080/SZP/03/5/03.0000.457.02/01",
@@ -259,7 +279,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.157",
+   "program_kod_nfz": "03.0000.457.02",
+   "program_nazwa_mz": "Leczenie chorych z uogólnioną postacią miastenii",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000050/SZP/03/5/03.0000.478.02/01",
@@ -293,7 +317,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000049/SZP/03/5/03.0000.473.02/01",
@@ -327,7 +355,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.173",
+   "program_kod_nfz": "03.0000.473.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000048/SZP/03/5/03.0000.375.02/01",
@@ -409,7 +441,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:46:57+01:00",
    "ostatnia_zmiana": "2026-12-09T20:46:57+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "13-26-000021/SZP/03/5/03.0000.476.02/01",

@@ -32,7 +32,11 @@
      "rozmiar": 256035,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.39",
+   "program_kod_nfz": "03.0000.339.02",
+   "program_nazwa_mz": "Leczenie wtórnej nadczynności przytarczyc u pacjentów leczonych nerkozastępczo dializami",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "08-26-000047/LSZ/03/5/01",
@@ -67,7 +71,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26",
+   "program_nr": "B.18",
+   "program_kod_nfz": "03.0000.318.02",
+   "program_nazwa_mz": "Leczenie przedwczesnego dojrzewania płciowego u dzieci lub zagrażającej patologicznej niskorosłości na skutek szybko postępującego dojrzewania płciowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000045/LSZ/03/5/01",
@@ -102,7 +110,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 Oddział Kliniczny Hematologii, 4070-087 odpowiedzialnością, 08R/10063 Onkologii Hematologicznej i Chorób Wewnętrznych Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA HEMATOLOGICZNA 1070-035 odpowiedzialnością, 08R/10063 Opole ul. Katowicka 64"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 Oddział Kliniczny Hematologii, 4070-087 odpowiedzialnością, 08R/10063 Onkologii Hematologicznej i Chorób Wewnętrznych Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA HEMATOLOGICZNA 1070-035 odpowiedzialnością, 08R/10063 Opole ul. Katowicka 64",
+   "program_nr": "B.169",
+   "program_kod_nfz": "03.0000.469.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000044/LSZ/03/5/01",
@@ -137,7 +149,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26",
+   "program_nr": "B.19",
+   "program_kod_nfz": "03.0000.319.02",
+   "program_nazwa_mz": "Leczenie niskorosłych osób z somatotropinową niedoczynnością przysadki w okresie wzrastania",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000031/LSZ/03/5/03.0000.319.02/01",
@@ -169,7 +185,11 @@
      "rozmiar": 238958,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.19",
+   "program_kod_nfz": "03.0000.319.02",
+   "program_nazwa_mz": "Leczenie niskorosłych osób z somatotropinową niedoczynnością przysadki w okresie wzrastania",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "08-26-000030/LSZ/03/5/01",
@@ -194,7 +214,11 @@
      "rozmiar": 254949,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000029/LSZ/03/5/01",
@@ -219,7 +243,11 @@
      "rozmiar": 254967,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000027/LSZ/03/5/01",
@@ -244,7 +272,11 @@
      "rozmiar": 255301,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.39",
+   "program_kod_nfz": "03.0000.339.02",
+   "program_nazwa_mz": "Leczenie wtórnej nadczynności przytarczyc u pacjentów leczonych nerkozastępczo dializami",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000026/LSZ/03/5/01",
@@ -276,7 +308,11 @@
      "rozmiar": 238994,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.18",
+   "program_kod_nfz": "03.0000.318.02",
+   "program_nazwa_mz": "Leczenie przedwczesnego dojrzewania płciowego u dzieci lub zagrażającej patologicznej niskorosłości na skutek szybko postępującego dojrzewania płciowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000025/LSZ/03/5/01",
@@ -308,7 +344,11 @@
      "rozmiar": 238991,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.169",
+   "program_kod_nfz": "03.0000.469.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000021/LSZ/03/5/01",
@@ -333,7 +373,11 @@
      "rozmiar": 253736,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.168",
+   "program_kod_nfz": "03.0000.468.02",
+   "program_nazwa_mz": "Leczenie pacjentów z niereagującym lub opornym na leczenie zakażeniem wirusem cytomegalii (CMV)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000020/LSZ/03/5/01",
@@ -368,7 +412,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A KLINIKA ONKOLOGII Z 4242-002 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 ODCINKIEM DZIENNYM OPOLE ul. Katowicka 66A 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A PORADNIA CHEMIOTERAPII 1242-009 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 OPOLE ul. Katowicka 66A"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A KLINIKA ONKOLOGII Z 4242-002 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 ODCINKIEM DZIENNYM OPOLE ul. Katowicka 66A 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A PORADNIA CHEMIOTERAPII 1242-009 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 OPOLE ul. Katowicka 66A",
+   "program_nr": "B.172",
+   "program_kod_nfz": "03.0000.472.02",
+   "program_nazwa_mz": "Leczenie chorych z zaawansowanym nowotworem podścieliskowym przewodu pokarmowego (GIST)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000019/LSZ/03/5/01",
@@ -403,7 +451,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 PORADNIA NEFROLOGICZNA 1130-054 Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ NEFROLOGII Opole ul. 4130-011 Aleja Wincentego Witosa 26"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 PORADNIA NEFROLOGICZNA 1130-054 Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ NEFROLOGII Opole ul. 4130-011 Aleja Wincentego Witosa 26",
+   "program_nr": "B.171",
+   "program_kod_nfz": "03.0000.471.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotną nefropatią IgA",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000018/LSZ/03/5/01",
@@ -428,7 +480,11 @@
      "rozmiar": 253573,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.174",
+   "program_kod_nfz": "03.0000.474.02",
+   "program_nazwa_mz": "Leczenie chorych na ataksję Friedreicha",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000017/LSZ/03/5/01",
@@ -453,7 +509,11 @@
      "rozmiar": 253862,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.170",
+   "program_kod_nfz": "03.0000.470.02",
+   "program_nazwa_mz": "Leczenie dorosłych pacjentów z polineuropatią w I lub II stadium zaawansowania w przebiegu dziedzicznej amyloidozy transtyretynowej",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000016/LSZ/03/5/01",
@@ -488,7 +548,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 ODDZIAŁ KLINICZNY 4200-007 odpowiedzialnością, 08R/10063 DERMATOLOGII Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA 1200-038 odpowiedzialnością, 08R/10063 SKÓRNO-WENEROLOGICZNA Opole ul. Katowicka 64"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 ODDZIAŁ KLINICZNY 4200-007 odpowiedzialnością, 08R/10063 DERMATOLOGII Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA 1200-038 odpowiedzialnością, 08R/10063 SKÓRNO-WENEROLOGICZNA Opole ul. Katowicka 64",
+   "program_nr": "B.173",
+   "program_kod_nfz": "03.0000.473.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000015/LSZ/03/5/01",
@@ -520,7 +584,11 @@
      "rozmiar": 238711,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.169",
+   "program_kod_nfz": "03.0000.469.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "08-26-000014/LSZ/03/5/01",
@@ -545,7 +613,11 @@
      "rozmiar": 253559,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.175",
+   "program_kod_nfz": "03.0000.475.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem Alagille’a",
+   "program_dopasowanie": "kod w dokumencie"
   }
  ]
 }

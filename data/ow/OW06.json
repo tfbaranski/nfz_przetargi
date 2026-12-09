@@ -42,7 +42,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 ZESPÓŁ OPIEKI ZDROWOTNEJ W SUCHEJ BESKIDZKIEJ, Sucha Beskidzka Szpitalna 22 Poradnia Neurologiczna dla 1220-033 064/100021 Dorosłych Sucha Beskidzka ul. Szpitalna 22 2 ZESPÓŁ OPIEKI ZDROWOTNEJ W SUCHEJ BESKIDZKIEJ, Sucha Beskidzka Szpitalna 22 Oddział Neurologiczny Sucha 4220-003 064/100021 Beskidzka ul. Szpitalna 22"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 ZESPÓŁ OPIEKI ZDROWOTNEJ W SUCHEJ BESKIDZKIEJ, Sucha Beskidzka Szpitalna 22 Poradnia Neurologiczna dla 1220-033 064/100021 Dorosłych Sucha Beskidzka ul. Szpitalna 22 2 ZESPÓŁ OPIEKI ZDROWOTNEJ W SUCHEJ BESKIDZKIEJ, Sucha Beskidzka Szpitalna 22 Oddział Neurologiczny Sucha 4220-003 064/100021 Beskidzka ul. Szpitalna 22",
+   "program_nr": "B.57",
+   "program_kod_nfz": "03.0000.357.02",
+   "program_nazwa_mz": "Leczenie pacjentów ze spastycznością kończyn z użyciem toksyny botulinowej typu A",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "06-26-000758/LSZ/03/5/03.0000.424.02/01",
@@ -77,7 +81,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b PORADNIA ALERGOLOGICZNA 1011-056 Rudników w Rabce Zdroju, 064/100036 Rabka-Zdrój ul. Profesora Rudnika 3B 2 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b PORADNIA ALERGOLOGICZNA 1011-056 Rudników w Rabce Zdroju, 064/100036 Rabka-Zdrój ul. Profesora Rudnika 3B 2 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B",
+   "program_nr": "B.124",
+   "program_kod_nfz": "03.0000.424.02",
+   "program_nazwa_mz": "Leczenie chorych z atopowym zapaleniem skóry",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "06-26-000743/LSZ/03/5/03.0000.478.02/01",
@@ -112,7 +120,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA UROLOGICZNA 1640-022 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA UROLOGICZNA 1640-022 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37",
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "06-26-000693/LSZ/03/5/01",
@@ -147,7 +159,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ HEMATOLOGICZNY 4070-097 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA HEMATOLOGICZNA 1070-032 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ HEMATOLOGICZNY 4070-097 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA HEMATOLOGICZNA 1070-032 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5",
+   "program_nr": "B.66",
+   "program_kod_nfz": "03.0000.366.02",
+   "program_nazwa_mz": "Leczenie chorych na chłoniaki T – komórkowe 1",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000692/LSZ/03/5/01",
@@ -183,7 +199,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA ALERGOLOGICZNA 1010-217 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ CHORÓB 4000-157 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 WEWNĘTRZNYCH, ZAKAŹNYCH I ALERGOLOGII Kraków-Krowodrza ul. Wrocławska 1-3 3 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA ALERGOLOGICZNA 1010-039 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków ul. os. Na Skarpie 67 W KRAKOWIE, 061/100128"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA ALERGOLOGICZNA 1010-217 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ CHORÓB 4000-157 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 WEWNĘTRZNYCH, ZAKAŹNYCH I ALERGOLOGII Kraków-Krowodrza ul. Wrocławska 1-3 3 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA ALERGOLOGICZNA 1010-039 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków ul. os. Na Skarpie 67 W KRAKOWIE, 061/100128",
+   "program_nr": "B.107",
+   "program_kod_nfz": "03.0000.407.02",
+   "program_nazwa_mz": "Leczenie chorych z przewlekłą pokrzywką spontaniczną",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000691/LSZ/03/5/01",
@@ -218,7 +238,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.66",
+   "program_kod_nfz": "03.0000.366.02",
+   "program_nazwa_mz": "Leczenie chorych na chłoniaki T – komórkowe 1",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000690/LSZ/03/5/01",
@@ -253,7 +277,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.36",
+   "program_kod_nfz": "03.0000.336.02",
+   "program_nazwa_mz": "Leczenie chorych z aktywną postacią zesztywniającego zapalenia stawów kręgosłupa (ZZSK)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000689/LSZ/03/5/01",
@@ -288,7 +316,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.4",
+   "program_kod_nfz": "03.0000.304.02",
+   "program_nazwa_mz": "Leczenie chorych na raka jelita grubego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000688/LSZ/03/5/01",
@@ -313,7 +345,11 @@
      "rozmiar": 248919,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.6",
+   "program_kod_nfz": "03.0000.306.02",
+   "program_nazwa_mz": "Leczenie chorych na raka płuca oraz międzybłoniaka opłucnej",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000687/LSZ/03/5/01",
@@ -338,7 +374,11 @@
      "rozmiar": 250118,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.82",
+   "program_kod_nfz": "03.0000.382.02",
+   "program_nazwa_mz": "Leczenie pacjentów z aktywną postacią spondyloartropatii (SpA) bez zmian radiograficznych charakterystycznych dla ZZSK",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000686/LSZ/03/5/01",
@@ -363,7 +403,11 @@
      "rozmiar": 249785,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.35",
+   "program_kod_nfz": "03.0000.335.02",
+   "program_nazwa_mz": "Leczenie chorych z łuszczycowym zapaleniem stawów (ŁZS)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000685/LSZ/03/5/01",
@@ -388,7 +432,11 @@
      "rozmiar": 250101,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.33",
+   "program_kod_nfz": "03.0000.333.02",
+   "program_nazwa_mz": "Leczenie chorych z aktywną postacią reumatoidalnego zapalenia stawów i młodzieńczego idiopatycznego zapalenia stawów",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000684/LSZ/03/5/01",
@@ -423,7 +471,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 \"CENTERMED\" SPÓŁKA Z OGRANICZONĄ Tarnów Wojciecha Bandrowskiego Poradnia alergologiczna Tarnów ul. 1010-116 ODPOWIEDZIALNOŚCIĄ, 065/200009 16a Wojciecha Bandrowskiego 16a"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 \"CENTERMED\" SPÓŁKA Z OGRANICZONĄ Tarnów Wojciecha Bandrowskiego Poradnia alergologiczna Tarnów ul. 1010-116 ODPOWIEDZIALNOŚCIĄ, 065/200009 16a Wojciecha Bandrowskiego 16a",
+   "program_nr": "B.44",
+   "program_kod_nfz": "03.0000.344.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią astmy",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000683/LSZ/03/5/01",
@@ -458,7 +510,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Nowy Targ 1130-048 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 14 2 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Proszowice 1130-197 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 9 3 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Kraków 1130-072 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 Osiedle Złotej Jesieni 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Nowy Targ 1130-048 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 14 2 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Proszowice 1130-197 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 9 3 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Kraków 1130-072 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 Osiedle Złotej Jesieni 1",
+   "program_nr": "B.113",
+   "program_kod_nfz": "03.0000.413.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobami nerek",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000682/LSZ/03/5/01",
@@ -493,7 +549,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.59",
+   "program_kod_nfz": "03.0000.359.02",
+   "program_nazwa_mz": "Leczenie chorych na czerniaka skóry lub błon śluzowych",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000681/LSZ/03/5/01",
@@ -530,7 +590,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Hematologii i 4070-865 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ HEMATOLOGICZNY 4070-097 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 3 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA HEMATOLOGICZNA 1070-032 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 4 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Hematologiczna Kraków 1070-869 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia hematologiczna Kraków 1070-024 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Hematologii i Chorób 4070-007 z ograniczoną odpowiedzialnością, 061/200324 Wewnętrznych z Pododdziałem Dziennym Kraków Osiedle Złotej Jesieni 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Hematologii i 4070-865 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ HEMATOLOGICZNY 4070-097 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 3 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA HEMATOLOGICZNA 1070-032 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 4 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Hematologiczna Kraków 1070-869 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia hematologiczna Kraków 1070-024 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Hematologii i Chorób 4070-007 z ograniczoną odpowiedzialnością, 061/200324 Wewnętrznych z Pododdziałem Dziennym Kraków Osiedle Złotej Jesieni 1",
+   "program_nr": "B.131",
+   "program_kod_nfz": "03.0000.431.02",
+   "program_nazwa_mz": "Leczenie pacjentów z idiopatyczną wieloogniskową chorobą Castlemana",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000680/LSZ/03/5/01",
@@ -565,7 +629,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.10",
+   "program_kod_nfz": "03.0000.310.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem nerki",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000679/LSZ/03/5/01",
@@ -601,7 +669,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 ODDZIAŁ NEUROLOGICZNY 4220-005 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 2 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 PORADNIA NEUROLOGICZNA 1220-045 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 ODDZIAŁ NEUROLOGICZNY 4220-005 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 2 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 PORADNIA NEUROLOGICZNA 1220-045 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80",
+   "program_nr": "B.29",
+   "program_kod_nfz": "03.0000.329.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie rozsiane",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000678/LSZ/03/5/01",
@@ -636,7 +708,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-098 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA ONKOLOGICZNA 1240-039 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-098 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA ONKOLOGICZNA 1240-039 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5",
+   "program_nr": "B.10",
+   "program_kod_nfz": "03.0000.310.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem nerki",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000677/LSZ/03/5/01",
@@ -671,7 +747,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 INTERCARD SPÓŁKA Z OGRANICZONĄ Kraków Aleja płk. Władysława Oddział Kliniczny Kardiologiczny 4100-070 ODPOWIEDZIALNOŚCIĄ, 061/200734 Beliny-Prażmowskiego 60 Nowy Sącz ul. Jana Kilińskiego 68 2 INTERCARD SPÓŁKA Z OGRANICZONĄ Kraków Aleja płk. Władysława Poradnia Kardiologiczna Nowy Sącz 1100-006 ODPOWIEDZIALNOŚCIĄ, 061/200734 Beliny-Prażmowskiego 60 ul. Jana Kilińskiego 68"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 INTERCARD SPÓŁKA Z OGRANICZONĄ Kraków Aleja płk. Władysława Oddział Kliniczny Kardiologiczny 4100-070 ODPOWIEDZIALNOŚCIĄ, 061/200734 Beliny-Prażmowskiego 60 Nowy Sącz ul. Jana Kilińskiego 68 2 INTERCARD SPÓŁKA Z OGRANICZONĄ Kraków Aleja płk. Władysława Poradnia Kardiologiczna Nowy Sącz 1100-006 ODPOWIEDZIALNOŚCIĄ, 061/200734 Beliny-Prażmowskiego 60 ul. Jana Kilińskiego 68",
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000676/LSZ/03/5/01",
@@ -709,7 +789,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 3 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 4 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 6 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Oddział Neurologiczny z 4220-009 PAWŁA II W NOWYM TARGU, 064/100005 Pododdziałem Leczenia Udarów Nowy Targ ul. Szpitalna 14 7 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Poradnia Neurologiczna Nowy Targ 1220-031 PAWŁA II W NOWYM TARGU, 064/100005 ul. Szpitalna 14 8 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 ODDZIAŁ NEUROLOGICZNY 4220-081 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 3 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 4 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 6 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Oddział Neurologiczny z 4220-009 PAWŁA II W NOWYM TARGU, 064/100005 Pododdziałem Leczenia Udarów Nowy Targ ul. Szpitalna 14 7 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Poradnia Neurologiczna Nowy Targ 1220-031 PAWŁA II W NOWYM TARGU, 064/100005 ul. Szpitalna 14 8 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 ODDZIAŁ NEUROLOGICZNY 4220-081 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66",
+   "program_nr": "B.28",
+   "program_kod_nfz": "03.0000.328.02",
+   "program_nazwa_mz": "Leczenie dystonii ogniskowych i połowiczego kurczu twarzy",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000675/LSZ/03/5/01",
@@ -744,7 +828,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.145",
+   "program_kod_nfz": "03.0000.445.02",
+   "program_nazwa_mz": "Leczenie chorych na układową amyloidozę łańcuchów lekkich (AL)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000674/LSZ/03/5/01",
@@ -779,7 +867,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.82",
+   "program_kod_nfz": "03.0000.382.02",
+   "program_nazwa_mz": "Leczenie pacjentów z aktywną postacią spondyloartropatii (SpA) bez zmian radiograficznych charakterystycznych dla ZZSK",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000673/LSZ/03/5/01",
@@ -814,7 +906,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.77",
+   "program_kod_nfz": "03.0000.377.02",
+   "program_nazwa_mz": "Leczenie chorych na klasycznego chłoniaka Hodgkina",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000672/LSZ/03/5/01",
@@ -849,7 +945,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Oddział Neurologiczny z 4220-009 PAWŁA II W NOWYM TARGU, 064/100005 Pododdziałem Leczenia Udarów Nowy Targ ul. Szpitalna 14 2 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Poradnia Neurologiczna Nowy Targ 1220-031 PAWŁA II W NOWYM TARGU, 064/100005 ul. Szpitalna 14"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Oddział Neurologiczny z 4220-009 PAWŁA II W NOWYM TARGU, 064/100005 Pododdziałem Leczenia Udarów Nowy Targ ul. Szpitalna 14 2 PODHALAŃSKI SZPITAL SPECJALISTYCZNY IM. JANA Nowy Targ Szpitalna 14 Poradnia Neurologiczna Nowy Targ 1220-031 PAWŁA II W NOWYM TARGU, 064/100005 ul. Szpitalna 14",
+   "program_nr": "B.29",
+   "program_kod_nfz": "03.0000.329.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie rozsiane",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000671/LSZ/03/5/01",
@@ -874,7 +974,11 @@
      "rozmiar": 249958,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.36",
+   "program_kod_nfz": "03.0000.336.02",
+   "program_nazwa_mz": "Leczenie chorych z aktywną postacią zesztywniającego zapalenia stawów kręgosłupa (ZZSK)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000670/LSZ/03/5/01",
@@ -909,7 +1013,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.56",
+   "program_kod_nfz": "03.0000.356.02",
+   "program_nazwa_mz": "Leczenie chorych na raka gruczołu krokowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000669/LSZ/03/5/01",
@@ -934,7 +1042,11 @@
      "rozmiar": 248798,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.10",
+   "program_kod_nfz": "03.0000.310.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem nerki",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000668/LSZ/03/5/01",
@@ -969,7 +1081,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.9.FM",
+   "program_kod_nfz": "03.0000.309.02",
+   "program_nazwa_mz": "Leczenie chorych na raka piersi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000667/LSZ/03/5/01",
@@ -1004,7 +1120,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.33",
+   "program_kod_nfz": "03.0000.333.02",
+   "program_nazwa_mz": "Leczenie chorych z aktywną postacią reumatoidalnego zapalenia stawów i młodzieńczego idiopatycznego zapalenia stawów",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000666/LSZ/03/5/01",
@@ -1039,7 +1159,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.79",
+   "program_kod_nfz": "03.0000.379.02",
+   "program_nazwa_mz": "Leczenie chorych na przewlekłą białaczkę limfocytową",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000665/LSZ/03/5/01",
@@ -1074,7 +1198,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.54",
+   "program_kod_nfz": "03.0000.354.02",
+   "program_nazwa_mz": "Leczenie chorych na szpiczaka plazmocytowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000664/LSZ/03/5/01",
@@ -1099,7 +1227,11 @@
      "rozmiar": 248860,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.75",
+   "program_kod_nfz": "03.0000.375.02",
+   "program_nazwa_mz": "Leczenie pacjentów z układowymi zapaleniami naczyń",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000663/LSZ/03/5/01",
@@ -1134,7 +1266,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Hematologii i 4070-865 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Hematologiczna Kraków 1070-869 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Hematologii i 4070-865 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Hematologiczna Kraków 1070-869 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2",
+   "program_nr": "B.132",
+   "program_kod_nfz": "03.0000.432.02",
+   "program_nazwa_mz": "Zapobieganie reaktywacji cytomegalowirusa (CMV) i rozwojowi choroby u seropozytywnych względem CMV pacjentów, którzy byli poddani zabiegowi przeszczepienia allogenicznych krwiotwórczych komórek macierzystych",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000662/LSZ/03/5/01",
@@ -1159,7 +1295,11 @@
      "rozmiar": 248807,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.4",
+   "program_kod_nfz": "03.0000.304.02",
+   "program_nazwa_mz": "Leczenie chorych na raka jelita grubego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000661/LSZ/03/5/01",
@@ -1194,7 +1334,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.58",
+   "program_kod_nfz": "03.0000.358.02",
+   "program_nazwa_mz": "Leczenie chorych na raka przełyku, połączenia żołądkowo-przełykowego i żołądka",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000660/LSZ/03/5/01",
@@ -1229,7 +1373,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.12.FM",
+   "program_kod_nfz": "03.0000.312.02",
+   "program_nazwa_mz": "Leczenie chorych na chłoniaki B - komórkowe",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000659/LSZ/03/5/01",
@@ -1264,7 +1412,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.146",
+   "program_kod_nfz": "03.0000.446.02",
+   "program_nazwa_mz": "Leczenie chorych na makroglobulinemię Waldenströma",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000658/LSZ/03/5/01",
@@ -1306,7 +1458,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Neurologii Kraków 4220-738 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 3 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 4 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 5 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 7 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 8 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 9 VITAMEDICUM ITW SPÓŁKA Z OGRANICZONĄ Kraków Wiktora Heltmana 58/LU4 Poradnia Neurologiczna Kraków ul. 1220-018 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, Wiktora Heltmana 58/LU4 061/200975 10 ALLMEDICA SPÓŁKA Z OGRANICZONĄ Warszawa Franciszka Klimczaka Poradnia Neurologiczna NOWY 1220-006 ODPOWIEDZIALNOŚCIĄ, 060/200160 17/80 TARG ul. Kolejowa 31 11 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA NEUROLOGICZNA 1220-036 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W Proszowice ul. Mikołaja Kopernika 13 PROSZOWICACH, 061/100025 12 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37 13 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 PORADNIA NEUROLOGICZNA 1220-054 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Kraków-Śródmieście ul. ul. Botaniczna 3 14 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 ODDZIAŁ NEUROLOGICZNY 4220-081 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Neurologii Kraków 4220-738 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 3 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 4 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 5 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 7 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 8 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 9 VITAMEDICUM ITW SPÓŁKA Z OGRANICZONĄ Kraków Wiktora Heltmana 58/LU4 Poradnia Neurologiczna Kraków ul. 1220-018 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, Wiktora Heltmana 58/LU4 061/200975 10 ALLMEDICA SPÓŁKA Z OGRANICZONĄ Warszawa Franciszka Klimczaka Poradnia Neurologiczna NOWY 1220-006 ODPOWIEDZIALNOŚCIĄ, 060/200160 17/80 TARG ul. Kolejowa 31 11 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA NEUROLOGICZNA 1220-036 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W Proszowice ul. Mikołaja Kopernika 13 PROSZOWICACH, 061/100025 12 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37 13 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 PORADNIA NEUROLOGICZNA 1220-054 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Kraków-Śródmieście ul. ul. Botaniczna 3 14 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 ODDZIAŁ NEUROLOGICZNY 4220-081 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66",
+   "program_nr": "B.133",
+   "program_kod_nfz": "03.0000.433.02",
+   "program_nazwa_mz": "Profilaktyczne leczenie chorych na migrenę przewlekłą",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000657/LSZ/03/5/01",
@@ -1331,7 +1487,11 @@
      "rozmiar": 248788,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.9.FM",
+   "program_kod_nfz": "03.0000.309.02",
+   "program_nazwa_mz": "Leczenie chorych na raka piersi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000656/LSZ/03/5/01",
@@ -1369,7 +1529,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA REUMATOLOGICZNA 1280-028 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA CHORÓB PŁUC I 1270-230 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 GRUŹLICY Kraków-Krowodrza ul. Wrocławska 1-3 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Pulmonologii, 4272-688 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Alergologii i Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Gabinet Pulmonologiczny 1272-044 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 5 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Reumatologii, 4280-696 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Immunologii i Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 6 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Oddział Chorób Śródmiąższowych 4272-232 PAWŁA II, 061/100010 Płuc i Transplantologii Kraków-Krowodrza ul. Prądnicka 80 7 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ CHORÓB PŁUC Z 4270-002 PAWŁA II, 061/100010 PODODDZIAŁEM ONKOLOGICZNYM Kraków-Krowodrza ul. Prądnicka 80 8 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ GRUŹLICY, 4270-120 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 CHORÓB PŁUC, ALERGOLOGII I CHORÓB WEWNĘTRZNYCH Kraków-Krowodrza ul. Wrocławska 1-3 9 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ REUMATOLOGII 4280-026 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 10 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Pulmonologiczna Kraków 1272-691 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 11 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 KLINIKA REUMATOLOGII I 4280-006 061/100005 IMMUNOLOGII Kraków-Śródmieście ul. Skarbowa 1 12 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Reumatologiczna Kraków 1280-698 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 13 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA REUMATOLOGICZNA 1280-021 061/100005 Kraków-Śródmieście ul. Stefana Batorego 3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA REUMATOLOGICZNA 1280-028 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA CHORÓB PŁUC I 1270-230 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 GRUŹLICY Kraków-Krowodrza ul. Wrocławska 1-3 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Pulmonologii, 4272-688 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Alergologii i Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Gabinet Pulmonologiczny 1272-044 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 5 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Reumatologii, 4280-696 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Immunologii i Chorób Wewnętrznych Kraków ul. Macieja Jakubowskiego 2 6 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Oddział Chorób Śródmiąższowych 4272-232 PAWŁA II, 061/100010 Płuc i Transplantologii Kraków-Krowodrza ul. Prądnicka 80 7 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ CHORÓB PŁUC Z 4270-002 PAWŁA II, 061/100010 PODODDZIAŁEM ONKOLOGICZNYM Kraków-Krowodrza ul. Prądnicka 80 8 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ GRUŹLICY, 4270-120 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 CHORÓB PŁUC, ALERGOLOGII I CHORÓB WEWNĘTRZNYCH Kraków-Krowodrza ul. Wrocławska 1-3 9 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ REUMATOLOGII 4280-026 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 10 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Pulmonologiczna Kraków 1272-691 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 11 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 KLINIKA REUMATOLOGII I 4280-006 061/100005 IMMUNOLOGII Kraków-Śródmieście ul. Skarbowa 1 12 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Poradnia Reumatologiczna Kraków 1280-698 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 13 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA REUMATOLOGICZNA 1280-021 061/100005 Kraków-Śródmieście ul. Stefana Batorego 3",
+   "program_nr": "B.135",
+   "program_kod_nfz": "03.0000.435.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą śródmiąższową płuc",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000655/LSZ/03/5/01",
@@ -1404,7 +1568,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 2 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA NEUROLOGICZNA 1220-036 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W Proszowice ul. Mikołaja Kopernika 13 PROSZOWICACH, 061/100025"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 2 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA NEUROLOGICZNA 1220-036 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W Proszowice ul. Mikołaja Kopernika 13 PROSZOWICACH, 061/100025",
+   "program_nr": "B.29",
+   "program_kod_nfz": "03.0000.329.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie rozsiane",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000654/LSZ/03/5/01",
@@ -1429,7 +1597,11 @@
      "rozmiar": 248860,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.75",
+   "program_kod_nfz": "03.0000.375.02",
+   "program_nazwa_mz": "Leczenie pacjentów z układowymi zapaleniami naczyń",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000653/LSZ/03/5/01",
@@ -1464,7 +1636,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Proszowice 1130-197 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 9 2 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Kraków 1130-072 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 Osiedle Złotej Jesieni 1 3 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Limanowa 1130-076 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Józefa Piłsudskiego 61"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Proszowice 1130-197 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Szpitalna 9 2 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Kraków 1130-072 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 Osiedle Złotej Jesieni 1 3 FRESENIUS NEPHROCARE POLSKA SPÓŁKA Z Poznań Krzywa 13 Poradnia Nefrologiczna Limanowa 1130-076 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 060/200140 ul. Józefa Piłsudskiego 61",
+   "program_nr": "B.126",
+   "program_kod_nfz": "03.0000.426.02",
+   "program_nazwa_mz": "Leczenie pacjentów z autosomalnie dominującą postacią zwyrodnienia wielotorbielowatego nerek",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000652/LSZ/03/5/01",
@@ -1496,7 +1672,11 @@
      "rozmiar": 240610,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000651/LSZ/03/5/01",
@@ -1531,7 +1711,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B",
+   "program_nr": "B.44",
+   "program_kod_nfz": "03.0000.344.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią astmy",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000650/LSZ/03/5/01",
@@ -1563,7 +1747,11 @@
      "rozmiar": 240584,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.124",
+   "program_kod_nfz": "03.0000.424.02",
+   "program_nazwa_mz": "Leczenie chorych z atopowym zapaleniem skóry",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000649/LSZ/03/5/01",
@@ -1598,7 +1786,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA KARDIOLOGICZNA 1100-224 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINIKA KARDIOLOGII I CHORÓB 4100-103 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 WEWNĘTRZNYCH Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA KARDIOLOGICZNA 1100-224 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINIKA KARDIOLOGII I CHORÓB 4100-103 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 WEWNĘTRZNYCH Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000648/LSZ/03/5/01",
@@ -1633,7 +1825,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Oddział Onkologii Klinicznej i 4240-095 W GORLICACH, 063/100008 Hematologii z Pododdziałem Dziennym Chemioterapii Gorlice ul. Węgierska 21 2 SZPITAL SPECJALISTYCZNY IM.HENRYKA KLIMONTOWICZA Gorlice Węgierska 21 Poradnia Onkologii i Chemioterapii 1240-051 W GORLICACH, 063/100008 Gorlice ul. Węgierska 21",
+   "program_nr": "B.163.FM",
+   "program_kod_nfz": "03.0000.463.02",
+   "program_nazwa_mz": "Leczenie chorych na czerniaka błony naczyniowej oka",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000647/LSZ/03/5/01",
@@ -1668,7 +1864,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL WOJEWÓDZKI IM.ŚW.ŁUKASZA SAMODZIELNY Tarnów Lwowska 178a SPECJALISTYCZNA PORADNIA 1240-055 PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W TARNOWIE, ONKOLOGICZNA Tarnów ul. 065/100186 Lwowska 178a 2 SZPITAL WOJEWÓDZKI IM.ŚW.ŁUKASZA SAMODZIELNY Tarnów Lwowska 178a ODDZIAŁ ONKOLOGII KLINICZNEJ 4240-017 PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W TARNOWIE, Z PODODDZIAŁEM 065/100186 CHEMIOTERAPII Tarnów ul. Lwowska 178a"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL WOJEWÓDZKI IM.ŚW.ŁUKASZA SAMODZIELNY Tarnów Lwowska 178a SPECJALISTYCZNA PORADNIA 1240-055 PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W TARNOWIE, ONKOLOGICZNA Tarnów ul. 065/100186 Lwowska 178a 2 SZPITAL WOJEWÓDZKI IM.ŚW.ŁUKASZA SAMODZIELNY Tarnów Lwowska 178a ODDZIAŁ ONKOLOGII KLINICZNEJ 4240-017 PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W TARNOWIE, Z PODODDZIAŁEM 065/100186 CHEMIOTERAPII Tarnów ul. Lwowska 178a",
+   "program_nr": "B.148",
+   "program_kod_nfz": "03.0000.448.02",
+   "program_nazwa_mz": "Leczenie chorych na raka endometrium",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000646/LSZ/03/5/01",
@@ -1714,7 +1914,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 ODDZIAŁ REHABILITACJI 4300-060 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 OGÓLNOUSTROJOWEJ STACJONARNEJ Kraków-Krowodrza al. Modrzewiowa 22 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 ODDZIAŁ NEUROLOGICZNY 4220-005 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 3 Wojewódzki Szpital Rehabilitacyjny im.dr S. Jasińskiego w Zakopane Ciągłówka 9 Oddział rehabilitacji neurologicznej 4306-016 Zakopanem, 064/100024 ZAKOPANE ul. Ciągłówka 9 4 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 5 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 6 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 7 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 GABINETY REHABILITACYJNE 2300-021 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 Kraków-Krowodrza al. Modrzewiowa 22 8 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 PODODDZIAŁ REHABILITACJI 4306-016 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 NEUROLOGICZNEJ Kraków-Krowodrza al. Modrzewiowa 22 9 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 10 SCANMED SPÓŁKA AKCYJNA, 061/200028 Warszawa Stefana Okrzei 1a Oddział kliniczny rehabilitacji 4306-256 neurologicznej Kraków-Podgórze ul. Adama Bochenka 12 11 ZESPÓŁ OPIEKI ZDROWOTNEJ W OŚWIĘCIMIU, 061/100213 Oświęcim Wysokie Brzegi 4 PORADNIA REHABILITACYJNA 1300-037 Oświęcim ul. Wysokie Brzegi 4 12 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 13 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 14 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 15 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 PORADNIA NEUROLOGICZNA "
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 ODDZIAŁ REHABILITACJI 4300-060 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 OGÓLNOUSTROJOWEJ STACJONARNEJ Kraków-Krowodrza al. Modrzewiowa 22 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 ODDZIAŁ NEUROLOGICZNY 4220-005 MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Kraków-Krowodrza ul. Kronikarza W KRAKOWIE, 061/100064 Galla 25 3 Wojewódzki Szpital Rehabilitacyjny im.dr S. Jasińskiego w Zakopane Ciągłówka 9 Oddział rehabilitacji neurologicznej 4306-016 Zakopanem, 064/100024 ZAKOPANE ul. Ciągłówka 9 4 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 5 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 6 SZPITAL SPECJALISTYCZNY IM. STEFANA ŻEROMSKIEGO Kraków Osiedle Na Skarpie 66 PORADNIA NEUROLOGICZNA 1220-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków-Nowa Huta ul. os. Na W KRAKOWIE, 061/100128 Skarpie 66 7 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 GABINETY REHABILITACYJNE 2300-021 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 Kraków-Krowodrza al. Modrzewiowa 22 8 MAŁOPOLSKI SZPITAL ORTOPEDYCZNO-REHABILITACYJNY Kraków Aleja Modrzewiowa 22 PODODDZIAŁ REHABILITACJI 4306-016 IM. PROF.BOGUSŁAWA FRANCZUKA, 061/100018 NEUROLOGICZNEJ Kraków-Krowodrza al. Modrzewiowa 22 9 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 10 SCANMED SPÓŁKA AKCYJNA, 061/200028 Warszawa Stefana Okrzei 1a Oddział kliniczny rehabilitacji 4306-256 neurologicznej Kraków-Podgórze ul. Adama Bochenka 12 11 ZESPÓŁ OPIEKI ZDROWOTNEJ W OŚWIĘCIMIU, 061/100213 Oświęcim Wysokie Brzegi 4 PORADNIA REHABILITACYJNA 1300-037 Oświęcim ul. Wysokie Brzegi 4 12 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 13 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 14 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 Oddział neurologii z pododdziałem 4220-006 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W udarowym Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 15 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Kronikarza Galla 25 PORADNIA NEUROLOGICZNA ",
+   "program_nr": "B.57",
+   "program_kod_nfz": "03.0000.357.02",
+   "program_nazwa_mz": "Leczenie pacjentów ze spastycznością kończyn z użyciem toksyny botulinowej typu A",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000645/LSZ/03/5/01",
@@ -1749,7 +1953,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 G.V.M. CARINT SPÓŁKA Z OGRANICZONA Kraków płk. Władysława PORADNIA KARDIOLOGICZNA 1100-099 ODPOWIEDZIALNOŚCIĄ, 061/200284 Beliny-Prażmowskiego 60 Oświęcim ul. Wysokie Brzegi 4 2 G.V.M. CARINT SPÓŁKA Z OGRANICZONA Kraków płk. Władysława ODDZIAŁ KARDIOLOGII Oświęcim 4100-019 ODPOWIEDZIALNOŚCIĄ, 061/200284 Beliny-Prażmowskiego 60 ul. Wysokie Brzegi 4"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 G.V.M. CARINT SPÓŁKA Z OGRANICZONA Kraków płk. Władysława PORADNIA KARDIOLOGICZNA 1100-099 ODPOWIEDZIALNOŚCIĄ, 061/200284 Beliny-Prażmowskiego 60 Oświęcim ul. Wysokie Brzegi 4 2 G.V.M. CARINT SPÓŁKA Z OGRANICZONA Kraków płk. Władysława ODDZIAŁ KARDIOLOGII Oświęcim 4100-019 ODPOWIEDZIALNOŚCIĄ, 061/200284 Beliny-Prażmowskiego 60 ul. Wysokie Brzegi 4",
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000644/LSZ/03/5/01",
@@ -1784,7 +1992,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-098 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA ONKOLOGICZNA 1240-039 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-098 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5 2 SZPITAL SPECJALISTYCZNY IM. JĘDRZEJA ŚNIADECKIEGO Nowy Sącz Młyńska 10 PORADNIA ONKOLOGICZNA 1240-039 W NOWYM SĄCZU, 063/100009 NOWY SĄCZ ul. Młyńska 5",
+   "program_nr": "B.59",
+   "program_kod_nfz": "03.0000.359.02",
+   "program_nazwa_mz": "Leczenie chorych na czerniaka skóry lub błon śluzowych",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000643/LSZ/03/5/01",
@@ -1821,7 +2033,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 2 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 3 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA NEUROLOGICZNA 1220-020 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 5 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ NEUROLOGII 4220-005 061/100005 Kraków-Śródmieście ul. Skarbowa 1 6 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ KLINICZNY 4220-004 061/100009 NEUROLOGII Kraków-Krowodrza ul. Prądnicka 35-37 2 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 3 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA NEUROLOGICZNA 1220-020 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 5 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ NEUROLOGII 4220-005 061/100005 Kraków-Śródmieście ul. Skarbowa 1 6 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37",
+   "program_nr": "B.90",
+   "program_kod_nfz": "03.0000.390.02",
+   "program_nazwa_mz": "Leczenie zaburzeń motorycznych w przebiegu zaawansowanej choroby Parkinsona",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000642/LSZ/03/5/01",
@@ -1856,7 +2072,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Gruźlicy i Chorób Płuc Oddział Terenowy im. Jana i Ireny Rabka-Zdrój Profesora Rudnika 3b Oddział Alergologii Rabka-Zdrój ul. 4011-096 Rudników w Rabce Zdroju, 064/100036 Profesora Rudnika 3B",
+   "program_nr": "B.107",
+   "program_kod_nfz": "03.0000.407.02",
+   "program_nazwa_mz": "Leczenie chorych z przewlekłą pokrzywką spontaniczną",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000641/LSZ/03/5/01",
@@ -1891,7 +2111,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 ZESPÓŁ OPIEKI ZDROWOTNEJ W DĄBROWIE Dąbrowa Tarnowska Szpitalna 1 ODDZIAŁ PULMONOLOGII 4272-065 TARNOWSKIEJ, 065/100019 Dąbrowa Tarnowska ul. Szpitalna 1 2 ZESPÓŁ OPIEKI ZDROWOTNEJ W DĄBROWIE Dąbrowa Tarnowska Szpitalna 1 PORADNIA CHORÓB PŁUC I 1270-038 TARNOWSKIEJ, 065/100019 GRUŹLICY DLA DOROSŁYCH Dąbrowa Tarnowska ul. Szpitalna 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 ZESPÓŁ OPIEKI ZDROWOTNEJ W DĄBROWIE Dąbrowa Tarnowska Szpitalna 1 ODDZIAŁ PULMONOLOGII 4272-065 TARNOWSKIEJ, 065/100019 Dąbrowa Tarnowska ul. Szpitalna 1 2 ZESPÓŁ OPIEKI ZDROWOTNEJ W DĄBROWIE Dąbrowa Tarnowska Szpitalna 1 PORADNIA CHORÓB PŁUC I 1270-038 TARNOWSKIEJ, 065/100019 GRUŹLICY DLA DOROSŁYCH Dąbrowa Tarnowska ul. Szpitalna 1",
+   "program_nr": "B.44",
+   "program_kod_nfz": "03.0000.344.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią astmy",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000640/LSZ/03/5/01",
@@ -1926,7 +2150,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA REUMATOLOGICZNA 1280-231 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ REUMATOLOGICZNY 4280-104 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.35",
+   "program_kod_nfz": "03.0000.335.02",
+   "program_nazwa_mz": "Leczenie chorych z łuszczycowym zapaleniem stawów (ŁZS)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000639/LSZ/03/5/01",
@@ -1961,7 +2189,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA GRUŹLICY I CHORÓB 1270-030 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W PŁUC Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 2 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 ODDZIAŁ PULMONOLOGICZNO - 4272-063 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W INTERNISTYCZNY Proszowice ul. PROSZOWICACH, 061/100025 Mikołaja Kopernika 13"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 PORADNIA GRUŹLICY I CHORÓB 1270-030 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W PŁUC Proszowice ul. Mikołaja PROSZOWICACH, 061/100025 Kopernika 13 2 SZPITAL IM. OJCA RAFAŁA Z PROSZOWIC SAMODZIELNY Proszowice Mikołaja Kopernika 13 ODDZIAŁ PULMONOLOGICZNO - 4272-063 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W INTERNISTYCZNY Proszowice ul. PROSZOWICACH, 061/100025 Mikołaja Kopernika 13",
+   "program_nr": "B.6",
+   "program_kod_nfz": "03.0000.306.02",
+   "program_nazwa_mz": "Leczenie chorych na raka płuca oraz międzybłoniaka opłucnej",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000638/LSZ/03/5/01",
@@ -1996,7 +2228,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 Poradnia Onkologiczna 1240-427 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 ODDZIAŁ ONKOLOGICZNY 4670-186 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 LECZENIA JEDNEGO DNIA Kraków-Krowodrza ul. Wrocławska 1-3",
+   "program_nr": "B.148",
+   "program_kod_nfz": "03.0000.448.02",
+   "program_nazwa_mz": "Leczenie chorych na raka endometrium",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000465/LSZ/03/5/01",
@@ -2037,7 +2273,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Neurologii Kraków 4220-738 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 3 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 7 Szpital Powiatowy w Chrzanowie, 061/100007 Chrzanów Topolowa 16 Oddział Neurologiczny z 4220-075 Pododdziałem Udarowym Chrzanów ul. Topolowa 16 8 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ NEUROLOGII 4220-004 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37 9 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 10 Szpital Powiatowy w Chrzanowie, 061/100007 Chrzanów Topolowa 16 PORADNIA NEUROLOGICZNA 1220-061 Chrzanów ul. Topolowa 16 11 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA NEUROLOGICZNA 1220-020 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 12 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ NEUROLOGII 4220-005 061/100005 Kraków-Śródmieście ul. Skarbowa 1 13 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 PORADNIA NEUROLOGICZNA 1220-054 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Kraków-Śródmieście ul. ul. Botaniczna 3 14 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 Oddział Kliniczny Neurologii Kraków 4220-738 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 ul. Macieja Jakubowskiego 2 2 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 PORADNIA NEUROLOGICZNA 1220-227 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 Kraków-Krowodrza ul. Wrocławska 1-3 3 5 Wojskowy Szpital Kliniczny z Polikliniką - Samodzielny Kraków Wrocławska 1-3 KLINICZNY ODDZIAŁ 4220-116 Publiczny Zakład Opieki Zdrowotnej w Krakowie, 061/100019 NEUROLOGICZNY Kraków-Krowodrza ul. Wrocławska 1-3 4 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 ODDZIAŁ NEUROLOGICZNY Z 4220-177 PAWŁA II, 061/100010 PODODDZIAŁEM UDAROWYM I Z PODODDZIAŁEM REHABILITACJI NEUROLOGICZNEJ Kraków-Krowodrza ul. Prądnicka 80 5 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Oddział Neurologii i Udarów Mózgu 4220-057 z ograniczoną odpowiedzialnością, 061/200324 z Pododdziałem Udarów Mózgu Kraków Osiedle Złotej Jesieni 1 6 Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie spółka Kraków Osiedle Złotej Jesieni 1 Poradnia neurologiczna Kraków 1220-031 z ograniczoną odpowiedzialnością, 061/200324 Osiedle Złotej Jesieni 1 7 Szpital Powiatowy w Chrzanowie, 061/100007 Chrzanów Topolowa 16 Oddział Neurologiczny z 4220-075 Pododdziałem Udarowym Chrzanów ul. Topolowa 16 8 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 ODDZIAŁ NEUROLOGII 4220-004 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37 9 KRAKOWSKI SZPITAL SPECJALISTYCZNY IM. ŚW. JANA Kraków Prądnicka 80 Poradnia Neurologiczna 1220-155 PAWŁA II, 061/100010 Kraków-Krowodrza ul. Prądnicka 80 10 Szpital Powiatowy w Chrzanowie, 061/100007 Chrzanów Topolowa 16 PORADNIA NEUROLOGICZNA 1220-061 Chrzanów ul. Topolowa 16 11 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 PORADNIA NEUROLOGICZNA 1220-020 061/100005 Kraków-Krowodrza ul. al. F. Focha 33 12 SZPITAL SPECJALISTYCZNY IM.J.DIETLA W KRAKOWIE, Kraków Skarbowa 4 ODDZIAŁ NEUROLOGII 4220-005 061/100005 Kraków-Śródmieście ul. Skarbowa 1 13 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Kraków Marii Orwid 11 PORADNIA NEUROLOGICZNA 1220-054 SZPITAL UNIWERSYTECKI W KRAKOWIE, 061/100014 Kraków-Śródmieście ul. ul. Botaniczna 3 14 Szpital Miejski Specjalistyczny im. Gabriela Narutowicza, Kraków Prądnicka 35-37 PORADNIA NEUROLOGICZNA 1220-020 061/100009 Kraków-Krowodrza ul. Prądnicka 35-37",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000464/LSZ/03/5/01",
@@ -2072,7 +2312,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 PORADNIA ONKOLOGII I 1249-130 HEMATOLOGII DZIECIĘCEJ Kraków-Podgórze ul. Wielicka 265 2 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 ODDZIAŁ ONKOLOGII I 4249-020 HEMATOLOGII Kraków-Podgórze ul. Wielicka 265"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 PORADNIA ONKOLOGII I 1249-130 HEMATOLOGII DZIECIĘCEJ Kraków-Podgórze ul. Wielicka 265 2 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 ODDZIAŁ ONKOLOGII I 4249-020 HEMATOLOGII Kraków-Podgórze ul. Wielicka 265",
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "06-26-000460/LSZ/03/5/03.0000.452.02/03",
@@ -2107,7 +2351,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 ODDZIAŁ PEDIATRII I 4051-024 GASTROENTEROLOGII Kraków-Podgórze ul. Wielicka 265 2 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 PORADNIA 1051-091 GASTROENTEROLOGICZNA Kraków-Podgórze ul. Wielicka 265"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 ODDZIAŁ PEDIATRII I 4051-024 GASTROENTEROLOGII Kraków-Podgórze ul. Wielicka 265 2 Uniwersytecki Szpital Dziecięcy w Krakowie, 061/100203 Kraków Wielicka 265 PORADNIA 1051-091 GASTROENTEROLOGICZNA Kraków-Podgórze ul. Wielicka 265",
+   "program_nr": "B.152.FM",
+   "program_kod_nfz": "03.0000.452.02",
+   "program_nazwa_mz": "Leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC)",
+   "program_dopasowanie": "kod w numerze"
   }
  ]
 }

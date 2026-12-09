@@ -32,7 +32,11 @@
      "rozmiar": 251172,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000091/LSZ/03/5/03.0000.477.02/01",
@@ -57,7 +61,11 @@
      "rozmiar": 251104,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000090/LSZ/03/5/03.0000.455.02/01",
@@ -92,7 +100,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Kliniczny Oddział Pediatrii z 4401-018 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Pododdziałami: Endokrynologii, OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 Diabetologii, Nefrologii, Onkologii i Hematologii Dziecięcej Zielona Góra ul. Ludwika Waryńskiego 2 2 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Poradnia Onkologii i Hematologii 1249-180 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Dziecięcej Zielona Góra ul. Ludwika OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Kliniczny Oddział Pediatrii z 4401-018 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Pododdziałami: Endokrynologii, OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 Diabetologii, Nefrologii, Onkologii i Hematologii Dziecięcej Zielona Góra ul. Ludwika Waryńskiego 2 2 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Poradnia Onkologii i Hematologii 1249-180 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Dziecięcej Zielona Góra ul. Ludwika OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2",
+   "program_nr": "B.155",
+   "program_kod_nfz": "03.0000.455.02",
+   "program_nazwa_mz": "Leczenie chorych z nerwiakowłókniakami splotowatymi w przebiegu neurofibromatozy typu 1 (NF1)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000089/LSZ/03/5/03.0000.390.02/01",
@@ -127,7 +139,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Poradnia Neurologiczna Zielona 1220-052 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Góra ul. Zyty 26 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ 4220-096 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z NEUROLOGII Z PODODDZIAŁEM OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 UDAROWYM Zielona Góra ul. Zyty 26"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 Poradnia Neurologiczna Zielona 1220-052 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z Góra ul. Zyty 26 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IMIENIA KAROLA Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ 4220-096 MARCINKOWSKIEGO W ZIELONEJ GÓRZE SPÓŁKA Z NEUROLOGII Z PODODDZIAŁEM OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 020300 UDAROWYM Zielona Góra ul. Zyty 26",
+   "program_nr": "B.90",
+   "program_kod_nfz": "03.0000.390.02",
+   "program_nazwa_mz": "Leczenie zaburzeń motorycznych w przebiegu zaawansowanej choroby Parkinsona",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000059/LSZ/03/5/03.0000.473.02/01",
@@ -162,7 +178,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 105 KRESOWY SZPITAL WOJSKOWY Z PRZYCHODNIĄ Żary Domańskiego 2 Oddział Dermatologiczny Żary ul. 4200-007 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Domańskiego 2 W ŻARACH, 020293 2 105 KRESOWY SZPITAL WOJSKOWY Z PRZYCHODNIĄ Żary Domańskiego 2 PORADNIA DERMATOLOGICZNA 1200-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Żary ul. Domańskiego 2 W ŻARACH, 020293"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 105 KRESOWY SZPITAL WOJSKOWY Z PRZYCHODNIĄ Żary Domańskiego 2 Oddział Dermatologiczny Żary ul. 4200-007 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Domańskiego 2 W ŻARACH, 020293 2 105 KRESOWY SZPITAL WOJSKOWY Z PRZYCHODNIĄ Żary Domańskiego 2 PORADNIA DERMATOLOGICZNA 1200-040 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Żary ul. Domańskiego 2 W ŻARACH, 020293",
+   "program_nr": "B.173",
+   "program_kod_nfz": "03.0000.473.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000049/LSZ/03/5/03.0000.474.02/01",
@@ -197,7 +217,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Nowa Sól Chałubińskiego 7 ODDZIAŁ NEUROLOGII 4221-077 Opieki Zdrowotnej w Nowej Soli, 040316 DZIECIĘCEJ Nowa Sól ul. Chałubińskiego 7 2 Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Nowa Sól Chałubińskiego 7 PORADNIA NEUROLOGII 1221-041 Opieki Zdrowotnej w Nowej Soli, 040316 DZIECIĘCEJ Nowa Sól ul. Chałubińskiego 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Nowa Sól Chałubińskiego 7 ODDZIAŁ NEUROLOGII 4221-077 Opieki Zdrowotnej w Nowej Soli, 040316 DZIECIĘCEJ Nowa Sól ul. Chałubińskiego 7 2 Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Nowa Sól Chałubińskiego 7 PORADNIA NEUROLOGII 1221-041 Opieki Zdrowotnej w Nowej Soli, 040316 DZIECIĘCEJ Nowa Sól ul. Chałubińskiego 1",
+   "program_nr": "B.174",
+   "program_kod_nfz": "03.0000.474.02",
+   "program_nazwa_mz": "Leczenie chorych na ataksję Friedreicha",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000048/LSZ/03/5/03.0000.473.02/01",
@@ -222,7 +246,11 @@
      "rozmiar": 250159,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.173",
+   "program_kod_nfz": "03.0000.473.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000047/LSZ/03/5/03.0000.472.02/01",
@@ -257,7 +285,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ ONKOLOGII 4240-021 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Ludwika ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA ONKOLOGICZNA 1240-025 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Ludwika ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ ONKOLOGII 4240-021 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Ludwika ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA ONKOLOGICZNA 1240-025 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Ludwika ODPOWIEDZIALNOŚCIĄ, 020300 Waryńskiego 2",
+   "program_nr": "B.172",
+   "program_kod_nfz": "03.0000.472.02",
+   "program_nazwa_mz": "Leczenie chorych z zaawansowanym nowotworem podścieliskowym przewodu pokarmowego (GIST)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000046/LSZ/03/5/03.0000.472.02/01",
@@ -292,7 +324,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1240-189 Wielkopolskim Sp. z o.o., 020400 ONKOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1240-189 Wielkopolskim Sp. z o.o., 020400 ONKOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1",
+   "program_nr": "B.172",
+   "program_kod_nfz": "03.0000.472.02",
+   "program_nazwa_mz": "Leczenie chorych z zaawansowanym nowotworem podścieliskowym przewodu pokarmowego (GIST)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000044/LSZ/03/5/03.0000.471.02/01",
@@ -327,7 +363,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA NEFROLOGICZNA 1130-048 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ NEFROLOGII 4130-012 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA NEFROLOGICZNA 1130-048 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ NEFROLOGII 4130-012 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300",
+   "program_nr": "B.171",
+   "program_kod_nfz": "03.0000.471.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotną nefropatią IgA",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000043/LSZ/03/5/03.0000.471.02/01",
@@ -362,7 +402,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 PORADNIA NEFROLOGICZNA 1130-206 Wielkopolskim Sp. z o.o., 020400 DLA DOROSŁYCH Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 Zakład Leczenia Chorób 4000-223 Wielkopolskim Sp. z o.o., 020400 Wewnętrznych, Płuc, Przewlekłych, Nadciśnienia Tętniczego, Endokrynologii i Gastroenterologii Gorzów Wielkopolski ul. Jana Dekerta 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 PORADNIA NEFROLOGICZNA 1130-206 Wielkopolskim Sp. z o.o., 020400 DLA DOROSŁYCH Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 Zakład Leczenia Chorób 4000-223 Wielkopolskim Sp. z o.o., 020400 Wewnętrznych, Płuc, Przewlekłych, Nadciśnienia Tętniczego, Endokrynologii i Gastroenterologii Gorzów Wielkopolski ul. Jana Dekerta 1",
+   "program_nr": "B.171",
+   "program_kod_nfz": "03.0000.471.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotną nefropatią IgA",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000042/LSZ/03/5/03.0000.469.02/01",
@@ -397,7 +441,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ CHORÓB 4272-017 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ PŁUC Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA GRUŹLICY I CHORÓB 1270-058 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ PŁUC Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ CHORÓB 4272-017 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ PŁUC Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA GRUŹLICY I CHORÓB 1270-058 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ PŁUC Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300",
+   "program_nr": "B.169",
+   "program_kod_nfz": "03.0000.469.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000041/LSZ/03/5/03.0000.469.02/01",
@@ -432,7 +480,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1070-120 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1070-120 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1",
+   "program_nr": "B.169",
+   "program_kod_nfz": "03.0000.469.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000040/LSZ/03/5/03.0000.468.02/01",
@@ -467,7 +519,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA HEMATOLOGICZNA 1070-046 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ 4070-099 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ HEMATOLOGII Zielona Góra ul. ODPOWIEDZIALNOŚCIĄ, 020300 Zyty 26"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 PORADNIA HEMATOLOGICZNA 1070-046 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ Zielona Góra ul. Zyty 26 ODPOWIEDZIALNOŚCIĄ, 020300 2 SZPITAL UNIWERSYTECKI IM. KAROLA MARCINKOWSKIEGO Zielona Góra Zyty 26 KLINICZNY ODDZIAŁ 4070-099 W ZIELONEJ GÓRZE SPÓŁKA Z OGRANICZONĄ HEMATOLOGII Zielona Góra ul. ODPOWIEDZIALNOŚCIĄ, 020300 Zyty 26",
+   "program_nr": "B.168",
+   "program_kod_nfz": "03.0000.468.02",
+   "program_nazwa_mz": "Leczenie pacjentów z niereagującym lub opornym na leczenie zakażeniem wirusem cytomegalii (CMV)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "04-26-000039/LSZ/03/5/03.0000.468.02/01",
@@ -502,7 +558,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1070-120 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 WOJEWÓDZKA PORADNIA 1070-120 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGICZNA Gorzów Wielkopolski ul. Jana Dekerta 1 2 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Gorzów Wielkopolski Jana Dekerta 1 KATERDA I KLINIKA 4070-101 Wielkopolskim Sp. z o.o., 020400 HEMATOLOGII, ONKOLOGII I RADIOTERAPII UNIWERSYTETU ZIELONOGÓRSKIEGO, WSzW W GORZOWIE WIELKOPOLSKIM Sp.z.o.o Gorzów Wielkopolski ul. Jana Dekerta 1",
+   "program_nr": "B.168",
+   "program_kod_nfz": "03.0000.468.02",
+   "program_nazwa_mz": "Leczenie pacjentów z niereagującym lub opornym na leczenie zakażeniem wirusem cytomegalii (CMV)",
+   "program_dopasowanie": "kod w numerze"
   }
  ]
 }

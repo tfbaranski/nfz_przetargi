@@ -41,7 +41,11 @@
      "rozmiar": 35677,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.182",
+   "program_kod_nfz": "03.0000.482.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000254/SZP/03/5/03.0000.454.02/01",
@@ -85,7 +89,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|",
+   "program_nr": "B.154.FM",
+   "program_kod_nfz": "03.0000.454.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zespołem Lennoxa-Gastauta lub z zespołem Dravet",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000253/SZP/03/5/03.0000.453.02/01",
@@ -129,7 +137,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|",
+   "program_nr": "B.153",
+   "program_kod_nfz": "03.0000.453.02",
+   "program_nazwa_mz": "Leczenie pacjentów z napadami padaczkowymi w przebiegu zespołu stwardnienia guzowatego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000248/SZP/03/5/03.0000.451.02/01",
@@ -173,7 +185,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY ENDOKRYNOLOGICZNY I CHORÓB METABOLICZNYCH 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11236| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA ENDOKRYNOLOGICZNA 10-561 OLSZTYN ul. ŻOŁNIERSKA 16B|20137|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY ENDOKRYNOLOGICZNY I CHORÓB METABOLICZNYCH 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11236| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA ENDOKRYNOLOGICZNA 10-561 OLSZTYN ul. ŻOŁNIERSKA 16B|20137|",
+   "program_nr": "B.151",
+   "program_kod_nfz": "03.0000.451.02",
+   "program_nazwa_mz": "Leczenie chorych na hipofosfatemię sprzężoną z chromosomem X (XLH)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000244/SZP/03/5/03.0000.469.02/01",
@@ -217,7 +233,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE|10-357 OLSZTYN ul. JAGIELLOŃSKA 78|ODDZIAŁ ALERGOLOGICZNO-PULMONOLOGICZNY 10-357 OLSZTYN ul. JAGIELLOŃSKA 78|11983|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE|10-357 OLSZTYN ul. JAGIELLOŃSKA 78|ODDZIAŁ ALERGOLOGICZNO-PULMONOLOGICZNY 10-357 OLSZTYN ul. JAGIELLOŃSKA 78|11983|",
+   "program_nr": "B.169",
+   "program_kod_nfz": "03.0000.469.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000081/SZP/03/5/03.0000.478.02/01",
@@ -251,7 +271,11 @@
      "rozmiar": 34235,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000080/SZP/03/5/03.0000.477.02/01",
@@ -295,7 +319,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SPECJALISTYCZNY SZPITAL DZIECIĘCY IM. PROF. DR STANISŁAWA POPOWSKIEGO W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|ODDZIAŁ KLINICZNY ONKOLOGII I HEMATOLOGII DZIECIĘCEJ 10-561 OLSZTYN ul. ŻOŁNIERSKA 18 A|28921| 2|WOJEWÓDZKI SPECJALISTYCZNY SZPITAL DZIECIĘCY IM. PROF. DR STANISŁAWA POPOWSKIEGO W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|PORADNIA ONKOLOGII I HEMATOLOGII DZIECIĘCEJ 10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|41576|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SPECJALISTYCZNY SZPITAL DZIECIĘCY IM. PROF. DR STANISŁAWA POPOWSKIEGO W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|ODDZIAŁ KLINICZNY ONKOLOGII I HEMATOLOGII DZIECIĘCEJ 10-561 OLSZTYN ul. ŻOŁNIERSKA 18 A|28921| 2|WOJEWÓDZKI SPECJALISTYCZNY SZPITAL DZIECIĘCY IM. PROF. DR STANISŁAWA POPOWSKIEGO W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|PORADNIA ONKOLOGII I HEMATOLOGII DZIECIĘCEJ 10-561 OLSZTYN ul. ŻOŁNIERSKA 18A|41576|",
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000079/SZP/03/5/03.0000.475.02/01",
@@ -329,7 +357,11 @@
      "rozmiar": 33710,
      "typ": "zip"
     }
-   ]
+   ],
+   "program_nr": "B.175",
+   "program_kod_nfz": "03.0000.475.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem Alagille’a",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000078/SZP/03/5/03.0000.375.02/01",
@@ -373,7 +405,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|MIEJSKI SZPITAL ZESPOLONY W OLSZTYNIE|10-045 OLSZTYN ul. NIEPODLEGŁOŚCI 44|KLINIKA REUMATOLOGII 10-229 OLSZTYN ul. AL. WOJSKA POLSKIEGO 30|16784|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|MIEJSKI SZPITAL ZESPOLONY W OLSZTYNIE|10-045 OLSZTYN ul. NIEPODLEGŁOŚCI 44|KLINIKA REUMATOLOGII 10-229 OLSZTYN ul. AL. WOJSKA POLSKIEGO 30|16784|",
+   "program_nr": "B.75",
+   "program_kod_nfz": "03.0000.375.02",
+   "program_nazwa_mz": "Leczenie pacjentów z układowymi zapaleniami naczyń",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000059/SZP/03/5/03.0000.477.02/01",
@@ -407,7 +443,11 @@
      "rozmiar": 62264,
      "typ": "rtf"
     }
-   ]
+   ],
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000058/SZP/03/5/03.0000.476.02/01",
@@ -451,7 +491,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000057/SZP/03/5/03.0000.475.02/01",
@@ -485,7 +529,11 @@
      "rozmiar": 62240,
      "typ": "rtf"
     }
-   ]
+   ],
+   "program_nr": "B.175",
+   "program_kod_nfz": "03.0000.475.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem Alagille’a",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000056/SZP/03/5/03.0000.474.02/01",
@@ -529,7 +577,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|PORADNIA NEUROLOGICZNA 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|10020| 2|UNIWERSYTECKI SZPITAL KLINICZNY W OLSZTYNIE|10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|KLINIKA NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-082 OLSZTYN ul. ALEJA WARSZAWSKA 30|13210|",
+   "program_nr": "B.174",
+   "program_kod_nfz": "03.0000.474.02",
+   "program_nazwa_mz": "Leczenie chorych na ataksję Friedreicha",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000055/SZP/03/5/03.0000.473.02/01",
@@ -573,7 +625,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ DERMATOLOGICZNY 82-300 ELBLĄG ul. KRÓLEWIECKA 146|11742| 2|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PRZYSZPITALNA PORADNIA DERMATOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44689|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ DERMATOLOGICZNY 82-300 ELBLĄG ul. KRÓLEWIECKA 146|11742| 2|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PRZYSZPITALNA PORADNIA DERMATOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44689|",
+   "program_nr": "B.173",
+   "program_kod_nfz": "03.0000.473.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000054/SZP/03/5/03.0000.472.02/01",
@@ -618,7 +674,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA ONKOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10138| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|KLINIKA ONKOLOGII I IMMUNOONKOLOGII 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10977| 3|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ ONKOLOGICZNY Z PODODDZIAŁEM CHEMIOTERAPII 82-300 ELBLĄG ul. KRÓLEWIECKA 146|17326| 4|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PORADNIA ONKOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44104|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA ONKOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10138| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|KLINIKA ONKOLOGII I IMMUNOONKOLOGII 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10977| 3|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ ONKOLOGICZNY Z PODODDZIAŁEM CHEMIOTERAPII 82-300 ELBLĄG ul. KRÓLEWIECKA 146|17326| 4|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PORADNIA ONKOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44104|",
+   "program_nr": "B.172",
+   "program_kod_nfz": "03.0000.472.02",
+   "program_nazwa_mz": "Leczenie chorych z zaawansowanym nowotworem podścieliskowym przewodu pokarmowego (GIST)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000053/SZP/03/5/03.0000.471.02/01",
@@ -662,7 +722,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY NEFROLOGICZNY 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11233| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA NEFROLOGICZNA 10-561 OLSZTYN ul. ŻOŁNIERSKA 16B|49927|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY NEFROLOGICZNY 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11233| 2|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA NEFROLOGICZNA 10-561 OLSZTYN ul. ŻOŁNIERSKA 16B|49927|",
+   "program_nr": "B.171",
+   "program_kod_nfz": "03.0000.471.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotną nefropatią IgA",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000052/SZP/03/5/03.0000.470.02/01",
@@ -706,7 +770,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA NEUROLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10107| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10975|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA NEUROLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10107| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ NEUROLOGII Z PODODDZIAŁEM UDAROWYM 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|10975|",
+   "program_nr": "B.170",
+   "program_kod_nfz": "03.0000.470.02",
+   "program_nazwa_mz": "Leczenie dorosłych pacjentów z polineuropatią w I lub II stadium zaawansowania w przebiegu dziedzicznej amyloidozy transtyretynowej",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000051/SZP/03/5/03.0000.469.02/01",
@@ -750,7 +818,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960|",
+   "program_nr": "B.169",
+   "program_kod_nfz": "03.0000.469.02",
+   "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000050/SZP/03/5/03.0000.468.02/01",
@@ -795,7 +867,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960| 3|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY NEFROLOGICZNY 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11233| 4|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA TRANSPLANTACJI NEREK 10-561 OLSZTYN ul. ŻOŁNIERSKA 16A|28857|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960| 3|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|ODDZIAŁ KLINICZNY NEFROLOGICZNY 10-561 OLSZTYN ul. ŻOŁNIERSKA 18|11233| 4|WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W OLSZTYNIE|10-561 OLSZTYN ul. ŻOŁNIERSKA 18|PORADNIA TRANSPLANTACJI NEREK 10-561 OLSZTYN ul. ŻOŁNIERSKA 16A|28857|",
+   "program_nr": "B.168",
+   "program_kod_nfz": "03.0000.468.02",
+   "program_nazwa_mz": "Leczenie pacjentów z niereagującym lub opornym na leczenie zakażeniem wirusem cytomegalii (CMV)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000049/SZP/03/5/03.0000.459.02/01",
@@ -839,7 +915,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ ONKOLOGICZNY Z PODODDZIAŁEM CHEMIOTERAPII 82-300 ELBLĄG ul. KRÓLEWIECKA 146|17326| 2|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PORADNIA ONKOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44104|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|ODDZIAŁ ONKOLOGICZNY Z PODODDZIAŁEM CHEMIOTERAPII 82-300 ELBLĄG ul. KRÓLEWIECKA 146|17326| 2|WOJEWÓDZKI SZPITAL ZESPOLONY W ELBLĄGU|82-300 ELBLĄG ul. KRÓLEWIECKA 146|PORADNIA ONKOLOGICZNA 82-300 ELBLĄG ul. KRÓLEWIECKA 146|44104|",
+   "program_nr": "B.159",
+   "program_kod_nfz": "03.0000.459.02",
+   "program_nazwa_mz": "Leczenie chorych na raka szyjki macicy",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000048/SZP/03/5/03.0000.436.02/01",
@@ -883,7 +963,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE|10-357 OLSZTYN ul. JAGIELLOŃSKA 78|ODDZIAŁ PULMONOLOGICZNY Z PODODDZIAŁEM GRUŹLICY 10-357 OLSZTYN ul. JAGIELLOŃSKA 78|12403|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|WARMIŃSKO-MAZURSKIE CENTRUM CHORÓB PŁUC W OLSZTYNIE|10-357 OLSZTYN ul. JAGIELLOŃSKA 78|ODDZIAŁ PULMONOLOGICZNY Z PODODDZIAŁEM GRUŹLICY 10-357 OLSZTYN ul. JAGIELLOŃSKA 78|12403|",
+   "program_nr": "B.136.FM",
+   "program_kod_nfz": "03.0000.436.02",
+   "program_nazwa_mz": "Leczenie chorych na gruźlicę lekooporną (MDR/XDR)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000047/SZP/03/5/03.0000.432.02/01",
@@ -917,7 +1001,11 @@
      "rozmiar": 62565,
      "typ": "rtf"
     }
-   ]
+   ],
+   "program_nr": "B.132",
+   "program_kod_nfz": "03.0000.432.02",
+   "program_nazwa_mz": "Zapobieganie reaktywacji cytomegalowirusa (CMV) i rozwojowi choroby u seropozytywnych względem CMV pacjentów, którzy byli poddani zabiegowi przeszczepienia allogenicznych krwiotwórczych komórek macierzystych",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000046/SZP/03/5/03.0000.402.02/01",
@@ -951,7 +1039,11 @@
      "rozmiar": 62236,
      "typ": "rtf"
     }
-   ]
+   ],
+   "program_nr": "B.102.FM",
+   "program_kod_nfz": "03.0000.402.02",
+   "program_nazwa_mz": "Leczenie chorych na rdzeniowy zanik mięśni",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000045/SZP/03/5/03.0000.396.02/01",
@@ -995,7 +1087,11 @@
      "typ": "rtf"
     }
    ],
-   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960|"
+   "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|ODDZIAŁ KLINICZNY HEMATOLOGII I CHORÓB WEWNĘTRZNYCH Z OŚRODKIEM TRANSPLANTACJI SZPIKU 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33959| 2|SZPITAL KLINICZNY MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI Z WARMIŃSKO-MAZURSKIM CENTRUM ONKOLOGII W OLSZTYNIE|10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|PORADNIA HEMATOLOGICZNA 10-228 OLSZTYN ul. WOJSKA POLSKIEGO 37|33960|",
+   "program_nr": "B.96",
+   "program_kod_nfz": "03.0000.396.02",
+   "program_nazwa_mz": "Leczenie chorych z nocną napadową hemoglobinurią (PNH)",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000044/SZP/03/5/03.0000.385.02/01",
@@ -1029,7 +1125,11 @@
      "rozmiar": 62242,
      "typ": "rtf"
     }
-   ]
+   ],
+   "program_nr": "B.85",
+   "program_kod_nfz": "03.0000.385.02",
+   "program_nazwa_mz": "Leczenie pacjentów z gruczolakorakiem trzustki",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000043/SZP/03/5/03.0000.375.02/01",
@@ -1063,7 +1163,11 @@
      "rozmiar": 62251,
      "typ": "rtf"
     }
-   ]
+   ],
+   "program_nr": "B.75",
+   "program_kod_nfz": "03.0000.375.02",
+   "program_nazwa_mz": "Leczenie pacjentów z układowymi zapaleniami naczyń",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "14-26-000017/SZP/03/5/03.0000.402.02/01",
@@ -1097,7 +1201,11 @@
      "rozmiar": 62213,
      "typ": "rtf"
     }
-   ]
+   ],
+   "program_nr": "B.102.FM",
+   "program_kod_nfz": "03.0000.402.02",
+   "program_nazwa_mz": "Leczenie chorych na rdzeniowy zanik mięśni",
+   "program_dopasowanie": "kod w numerze"
   }
  ]
 }

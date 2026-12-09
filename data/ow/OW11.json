@@ -32,7 +32,11 @@
      "rozmiar": 252676,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.180",
+   "program_kod_nfz": "03.0000.480.02",
+   "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-27-000016/LSZ/03/5/01",
@@ -57,7 +61,11 @@
      "rozmiar": 252760,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.181",
+   "program_kod_nfz": "03.0000.481.02",
+   "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-27-000015/LSZ/03/5/01",
@@ -82,7 +90,11 @@
      "rozmiar": 252639,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.182",
+   "program_kod_nfz": "03.0000.482.02",
+   "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-27-000014/LSZ/03/5/01",
@@ -107,7 +119,11 @@
      "rozmiar": 252753,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.183",
+   "program_kod_nfz": "03.0000.483.02",
+   "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-27-000013/LSZ/03/5/01",
@@ -132,7 +148,11 @@
      "rozmiar": 252714,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.66",
+   "program_kod_nfz": "03.0000.366.02",
+   "program_nazwa_mz": "Leczenie chorych na chłoniaki T – komórkowe 1",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-26-000267/LSZ/03/5/01",
@@ -157,7 +177,11 @@
      "rozmiar": 253492,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-26-000266/LSZ/03/5/01",
@@ -192,7 +216,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA OKULISTYCZNA 1600-334 Gdańsk ul. Mariana Smoluchowskiego 17"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA OKULISTYCZNA 1600-334 Gdańsk ul. Mariana Smoluchowskiego 17",
+   "program_nr": "B.179",
+   "program_kod_nfz": "03.0000.479.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-26-000245/LSZ/03/5/01",
@@ -217,7 +245,11 @@
      "rozmiar": 253079,
      "typ": "pdf"
     }
-   ]
+   ],
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-26-000210/LSZ/03/5/01",
@@ -253,7 +285,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 Kliniczny Oddział Neurologiczny 4220-170 odpowiedzialnością, 000085 Gdańskiego Uniwersytetu Medycznego Gdańsk Aleja Jana Pawła II 50 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA NEUROLOGICZNA 1220-318 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Neurologii Dorosłych Gdańsk 4220-113 ul. Mariana Smoluchowskiego 17 4 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 PORADNIA NEUROLOGICZNA 1220-190 odpowiedzialnością, 000085 Gdańsk Aleja Jana Pawła II 50"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 Kliniczny Oddział Neurologiczny 4220-170 odpowiedzialnością, 000085 Gdańskiego Uniwersytetu Medycznego Gdańsk Aleja Jana Pawła II 50 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA NEUROLOGICZNA 1220-318 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Neurologii Dorosłych Gdańsk 4220-113 ul. Mariana Smoluchowskiego 17 4 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 PORADNIA NEUROLOGICZNA 1220-190 odpowiedzialnością, 000085 Gdańsk Aleja Jana Pawła II 50",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "11-26-000209/LSZ/03/5/01",
@@ -288,7 +324,11 @@
      "typ": "pdf"
     }
    ],
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGICZNA 1240-321 Gdańsk ul. Mariana Smoluchowskiego 17 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Onkologii i Radioterapii 4240-130 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGII 1241-349 DZIECIĘCEJ GDAŃSK ul. Dębinki 7 4 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Pediatrii, Hematologii, 4401-126 Onkologii i Immunologii GDAŃSK ul. Dębinki 7"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGICZNA 1240-321 Gdańsk ul. Mariana Smoluchowskiego 17 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Onkologii i Radioterapii 4240-130 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGII 1241-349 DZIECIĘCEJ GDAŃSK ul. Dębinki 7 4 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Pediatrii, Hematologii, 4401-126 Onkologii i Immunologii GDAŃSK ul. Dębinki 7",
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w dokumencie"
   }
  ]
 }

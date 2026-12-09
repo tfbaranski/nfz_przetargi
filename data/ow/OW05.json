@@ -158,7 +158,11 @@
     "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie w Zgierzu, 110013"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie Zgierz Parzęczewska 35 Stacja Dializ Zgierz ul. 4132-160 w Zgierzu, 110013 Parzęczewska 35"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie Zgierz Parzęczewska 35 Stacja Dializ Zgierz ul. 4132-160 w Zgierzu, 110013 Parzęczewska 35",
+   "program_nr": "B.39",
+   "program_kod_nfz": "03.0000.339.02",
+   "program_nazwa_mz": "Leczenie wtórnej nadczynności przytarczyc u pacjentów leczonych nerkozastępczo dializami",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000364/LSZ/03/5/01",
@@ -194,7 +198,11 @@
     "INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Pododdział Chemioterapii 4242-006 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 2 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Poradnia Onkologiczna Tomaszów 1240-009 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Mazowiecki ul. Jana Pawła II 35 3 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 4 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Pododdział Chemioterapii 4242-006 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 2 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Poradnia Onkologiczna Tomaszów 1240-009 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Mazowiecki ul. Jana Pawła II 35 3 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 4 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77",
+   "program_nr": "B.141.FM",
+   "program_kod_nfz": "03.0000.441.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000358/LSZ/03/5/03.0000.401.02/01",
@@ -230,7 +238,11 @@
     "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA KARDIOLOGICZNA 1100-063 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA KARDIOLOGICZNA 1100-028 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ KARDIOLOGICZNY 4100-142 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA KARDIOLOGICZNA 1100-063 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA KARDIOLOGICZNA 1100-028 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ KARDIOLOGICZNY 4100-142 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62",
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "05-26-000357/LSZ/03/5/01",
@@ -265,7 +277,11 @@
     "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie w Zgierzu, 110013"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie Zgierz Parzęczewska 35 ODDZIAŁ ENDOKRYNOLOGICZNY 4030-104 w Zgierzu, 110013 Zgierz ul. Parzęczewska 35"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej - Curie Zgierz Parzęczewska 35 ODDZIAŁ ENDOKRYNOLOGICZNY 4030-104 w Zgierzu, 110013 Zgierz ul. Parzęczewska 35",
+   "program_nr": "B.139",
+   "program_kod_nfz": "03.0000.439.02",
+   "program_nazwa_mz": "Leczenie pacjentów z nowotworami neuroendokrynnymi układu pokarmowego z zastosowaniem radiofarmaceutyków",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000356/LSZ/03/5/01",
@@ -300,7 +316,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.122",
+   "program_kod_nfz": "03.0000.422.02",
+   "program_nazwa_mz": "Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000355/LSZ/03/5/01",
@@ -335,7 +355,11 @@
     "UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Neurologiczna Radomsko 1220-224 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Oddział Neurologii Radomsko ul. 4220-250 Jagiellońska 36"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Neurologiczna Radomsko 1220-224 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Oddział Neurologii Radomsko ul. 4220-250 Jagiellońska 36",
+   "program_nr": "B.138.FM",
+   "program_kod_nfz": "03.0000.438.02",
+   "program_nazwa_mz": "Leczenie pacjentów ze spektrum zapalenia nerwów wzrokowych i rdzenia kręgowego (NMOSD)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000354/LSZ/03/5/01",
@@ -370,7 +394,11 @@
     "SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Pododdział Chemioterapii 4242-006 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 2 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Poradnia Onkologiczna Tomaszów 1240-009 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Mazowiecki ul. Jana Pawła II 35"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Pododdział Chemioterapii 4242-006 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 2 SPECJALISTYCZNY SZPITAL ONKOLOGICZNY NU-MED Tomaszów Mazowiecki Jana Pawła Poradnia Onkologiczna Tomaszów 1240-009 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 240110 II 35 Mazowiecki ul. Jana Pawła II 35",
+   "program_nr": "B.125",
+   "program_kod_nfz": "03.0000.425.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na kolczystokomórkowego raka skóry",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000344/LSZ/03/5/01",
@@ -410,7 +438,11 @@
     "BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chorób Rozrostowych 4242-217 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia urologiczna Łódź-Widzew 1640-413 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Pomorska 251 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Północna 42 Oddział Chemioterapii Łódź-Bałuty 4240-135 MINISTERSTWA SPRAW WEWNĘTRZNYCH i ADMINISTRACJI ul. Północna 42 W ŁODZI, 110028 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Urologii Łódź-Widzew ul. 4640-400 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Pomorska 251 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Onkologii Klinicznej 1240-696 Łódź-Górna ul. Rzgowska 281/289 6 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Oddział onkologii 4242-087 komandytowa, 210706 klinicznej/chemioterapii Łódź-Bałuty ul. Szparagowa 10 7 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Północna 42 PORADNIA ONKOLOGII 1240-138 MINISTERSTWA SPRAW WEWNĘTRZNYCH i ADMINISTRACJI KLINICZNEJ Łódź-Bałuty ul. W ŁODZI, 110028 Północna 42 8 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chemioterapii Nowotworów 4242-040 Traumatologii im. M. Kopernika w Łodzi, 110043 z Pododdziałem Chemioterapii Jednego Dnia - Klinika Chemioterapii Nowotworów Łódź-Górna ul. Pabianicka 62 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 10 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ONKOLOGII Łódź-Górna 4242-081 ul. Rzgowska 281/289 11 BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z Wrocław gen. Romualda Traugutta Poradnia Onkologiczna Łódź-Górna 1240-160 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021 57/59 ul. Kosynierów Gdyńskich 61 12 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Wojewódzka Przychodnia 1240-052 Traumatologii im. M. Kopernika w Łodzi, 110043 Onkologiczna Łódź-Górna ul. Pabianicka 62 13 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 14 BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z Wrocław gen. Romualda Traugutta Oddział Onkologii Klinicznej 4242-051 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021 57/59 Łódź-Górna ul. Kosynierów Gdyńskich 61"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chorób Rozrostowych 4242-217 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia urologiczna Łódź-Widzew 1640-413 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Pomorska 251 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Północna 42 Oddział Chemioterapii Łódź-Bałuty 4240-135 MINISTERSTWA SPRAW WEWNĘTRZNYCH i ADMINISTRACJI ul. Północna 42 W ŁODZI, 110028 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Urologii Łódź-Widzew ul. 4640-400 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Pomorska 251 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Onkologii Klinicznej 1240-696 Łódź-Górna ul. Rzgowska 281/289 6 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Oddział onkologii 4242-087 komandytowa, 210706 klinicznej/chemioterapii Łódź-Bałuty ul. Szparagowa 10 7 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Północna 42 PORADNIA ONKOLOGII 1240-138 MINISTERSTWA SPRAW WEWNĘTRZNYCH i ADMINISTRACJI KLINICZNEJ Łódź-Bałuty ul. W ŁODZI, 110028 Północna 42 8 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chemioterapii Nowotworów 4242-040 Traumatologii im. M. Kopernika w Łodzi, 110043 z Pododdziałem Chemioterapii Jednego Dnia - Klinika Chemioterapii Nowotworów Łódź-Górna ul. Pabianicka 62 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 10 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ONKOLOGII Łódź-Górna 4242-081 ul. Rzgowska 281/289 11 BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z Wrocław gen. Romualda Traugutta Poradnia Onkologiczna Łódź-Górna 1240-160 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021 57/59 ul. Kosynierów Gdyńskich 61 12 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Wojewódzka Przychodnia 1240-052 Traumatologii im. M. Kopernika w Łodzi, 110043 Onkologiczna Łódź-Górna ul. Pabianicka 62 13 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 14 BONIFRATERSKIE CENTRUM MEDYCZNE SPÓŁKA Z Wrocław gen. Romualda Traugutta Oddział Onkologii Klinicznej 4242-051 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210021 57/59 Łódź-Górna ul. Kosynierów Gdyńskich 61",
+   "program_nr": "B.141.FM",
+   "program_kod_nfz": "03.0000.441.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000343/LSZ/03/5/01",
@@ -446,7 +478,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Gastroenterologii, Alergologii 4051-330 i Pediatrii Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia gastroenerologiczna dla 1051-704 dzieci Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Gastroenterologii 4050-357 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Gastroenterologiczna 1050-356 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Gastroenterologii, Żywienia 4051-284 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 klinicznego, Pediatrii i Alergologii Łódź ul. Sporna 36/50 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia gastroenterologiczna Łódź 1051-196 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Sporna 36/50"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Gastroenterologii, Alergologii 4051-330 i Pediatrii Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia gastroenerologiczna dla 1051-704 dzieci Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Gastroenterologii 4050-357 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Gastroenterologiczna 1050-356 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Gastroenterologii, Żywienia 4051-284 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 klinicznego, Pediatrii i Alergologii Łódź ul. Sporna 36/50 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia gastroenterologiczna Łódź 1051-196 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Sporna 36/50",
+   "program_nr": "B.152.FM",
+   "program_kod_nfz": "03.0000.452.02",
+   "program_nazwa_mz": "Leczenie pacjentów z postępującą rodzinną cholestazą wewnątrzwątrobową (PFIC)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000342/LSZ/03/5/01",
@@ -485,7 +521,11 @@
     "Poddębickie Centrum Zdrowia Spółka z ograniczoną odpowiedzialnością, 220338"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Pododdział Onkologiczny Radomsko 4240-308 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Onkologiczna Radomsko 1240-233 ul. Jagiellońska 36 3 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 4 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 5 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 6 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA ONKOLOGICZNA 1240-050 140042 Bełchatów ul. Czapliniecka 123 7 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 8 Poddębickie Centrum Zdrowia Spółka z ograniczoną Poddębice Mickiewicza 16 Oddział Onkologii Klinicznej i 4240-091 odpowiedzialnością, 220338 Chemioterapii Poddębice ul. Mickiewicza 16 9 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Pododdział Onkologiczny Radomsko 4240-308 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Onkologiczna Radomsko 1240-233 ul. Jagiellońska 36 3 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 4 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 5 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 6 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA ONKOLOGICZNA 1240-050 140042 Bełchatów ul. Czapliniecka 123 7 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 8 Poddębickie Centrum Zdrowia Spółka z ograniczoną Poddębice Mickiewicza 16 Oddział Onkologii Klinicznej i 4240-091 odpowiedzialnością, 220338 Chemioterapii Poddębice ul. Mickiewicza 16 9 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34",
+   "program_nr": "B.141.FM",
+   "program_kod_nfz": "03.0000.441.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem urotelialnym",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000341/LSZ/03/5/01",
@@ -517,7 +557,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.151",
+   "program_kod_nfz": "03.0000.451.02",
+   "program_nazwa_mz": "Leczenie chorych na hipofosfatemię sprzężoną z chromosomem X (XLH)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000340/LSZ/03/5/01",
@@ -554,7 +598,11 @@
     "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Alergologii, 4401-285 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Gastroenterologii i Żywienia Klinicznego Łódź ul. Sporna 36/50 5 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 6 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ DERMATOLOGICZNY 4200-007 140042 Bełchatów ul. Czapliniecka 123 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia alergologiczna Łódź ul. 1011-193 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Sporna 36/50 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Alergologii, 4401-285 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Gastroenterologii i Żywienia Klinicznego Łódź ul. Sporna 36/50 5 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 6 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ DERMATOLOGICZNY 4200-007 140042 Bełchatów ul. Czapliniecka 123 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia alergologiczna Łódź ul. 1011-193 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Sporna 36/50 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251",
+   "program_nr": "B.107",
+   "program_kod_nfz": "03.0000.407.02",
+   "program_nazwa_mz": "Leczenie chorych z przewlekłą pokrzywką spontaniczną",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000339/LSZ/03/5/01",
@@ -590,7 +638,11 @@
     "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Pododdział Onkologiczny Radomsko 4240-308 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Onkologiczna Radomsko 1240-233 ul. Jagiellońska 36 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Pododdział Onkologiczny Radomsko 4240-308 ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Onkologiczna Radomsko 1240-233 ul. Jagiellońska 36 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123",
+   "program_nr": "B.59",
+   "program_kod_nfz": "03.0000.359.02",
+   "program_nazwa_mz": "Leczenie chorych na czerniaka skóry lub błon śluzowych",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000338/LSZ/03/5/01",
@@ -622,7 +674,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.122",
+   "program_kod_nfz": "03.0000.422.02",
+   "program_nazwa_mz": "Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000337/LSZ/03/5/01",
@@ -660,7 +716,11 @@
     "Salve Medica spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210706"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Kutno Kutno ul. 1642-116 200100 Kościuszki 52 2 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 STACJA DIALIZ Sieradz ul. Armii 1642-003 odpowiedzialnością, 209273 Krajowej 7 3 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Łódź Łódź ul. Krakusa 1642-115 200100 15 4 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Pabianice ul. Jana 1642-122 odpowiedzialnością, 209273 Pawła II 68 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 PODODDZIAŁ DIALIZOTERAPII 4132-382 Łódź-Górna ul. Rzgowska 281/289 6 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Radomsko Radomsko 1642-059 200100 ul. Jagiellońska 36 7 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Tomaszów Mazowiecki 1642-057 200100 Tomaszów Mazowiecki ul. Jana Pawła II 35 8 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Piotrków Trybunalski 1642-182 odpowiedzialnością, 209273 ul. Adama Mickiewicza 24 9 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Wieluń ul. Szpitalna 16 1642-133 odpowiedzialnością, 209273 10 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Ambulatoryjna stacja dializ 1642-130 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Kutno Kutno ul. 1642-116 200100 Kościuszki 52 2 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 STACJA DIALIZ Sieradz ul. Armii 1642-003 odpowiedzialnością, 209273 Krajowej 7 3 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Łódź Łódź ul. Krakusa 1642-115 200100 15 4 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Pabianice ul. Jana 1642-122 odpowiedzialnością, 209273 Pawła II 68 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 PODODDZIAŁ DIALIZOTERAPII 4132-382 Łódź-Górna ul. Rzgowska 281/289 6 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Radomsko Radomsko 1642-059 200100 ul. Jagiellońska 36 7 DAVITA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, Wrocław Legnicka 48/BUD.F Stacja Dializ Tomaszów Mazowiecki 1642-057 200100 Tomaszów Mazowiecki ul. Jana Pawła II 35 8 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Piotrków Trybunalski 1642-182 odpowiedzialnością, 209273 ul. Adama Mickiewicza 24 9 Fresenius Nephrocare Polska Spółka z ograniczoną Poznań Krzywa 13 Stacja Dializ Wieluń ul. Szpitalna 16 1642-133 odpowiedzialnością, 209273 10 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Ambulatoryjna stacja dializ 1642-130 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10",
+   "program_nr": "B.39",
+   "program_kod_nfz": "03.0000.339.02",
+   "program_nazwa_mz": "Leczenie wtórnej nadczynności przytarczyc u pacjentów leczonych nerkozastępczo dializami",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000336/LSZ/03/5/01",
@@ -700,7 +760,11 @@
     "KRZYSZTOF SELMAJ, 210766"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Neurologii Rozwojowej i 4221-430 Epileptologii Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Neurologiczna dla Dzieci 1221-692 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 PORADNIA NEUROLOGICZNA 1220-022 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 5 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 6 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 8 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 9 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Poradnia Neurologiczna 1220-001 Łódź-Widzew ul. Tylna 12 10 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Oddział Leczenia Jednego Dnia 4670-009 Łódź-Widzew ul. Tylna 12 11 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 ODDZIAŁ NEUROLOGICZNY 4220-021 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 12 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Neurologii Rozwojowej i 4221-430 Epileptologii Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Neurologiczna dla Dzieci 1221-692 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 PORADNIA NEUROLOGICZNA 1220-022 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 5 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 6 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 8 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 9 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Poradnia Neurologiczna 1220-001 Łódź-Widzew ul. Tylna 12 10 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Oddział Leczenia Jednego Dnia 4670-009 Łódź-Widzew ul. Tylna 12 11 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 ODDZIAŁ NEUROLOGICZNY 4220-021 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 12 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.138.FM",
+   "program_kod_nfz": "03.0000.438.02",
+   "program_nazwa_mz": "Leczenie pacjentów ze spektrum zapalenia nerwów wzrokowych i rdzenia kręgowego (NMOSD)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000335/LSZ/03/5/01",
@@ -725,7 +789,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.139",
+   "program_kod_nfz": "03.0000.439.02",
+   "program_nazwa_mz": "Leczenie pacjentów z nowotworami neuroendokrynnymi układu pokarmowego z zastosowaniem radiofarmaceutyków",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000334/LSZ/03/5/01",
@@ -760,7 +828,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.125",
+   "program_kod_nfz": "03.0000.425.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na kolczystokomórkowego raka skóry",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000333/LSZ/03/5/01",
@@ -796,7 +868,11 @@
     "Klinika Okulistyczna \"Jasne Błonia\" Spółka z ograniczoną odpowiedzialnością, 210231"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 ODDZIAŁ OKULISTYCZNY 4600-006 110009 Łódź-Widzew ul. Milionowa 14 2 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 PORADNIA OKULISTYCZNA 1600-018 110009 Łódź-Widzew ul. Milionowa 14 3 Klinika Okulistyczna \"Jasne Błonia\" Spółka z ograniczoną Łódź Rojna 90 PORADNIA OKULISTYCZNA 1600-003 odpowiedzialnością, 210231 Łódź-Bałuty ul. Rojna 90"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 ODDZIAŁ OKULISTYCZNY 4600-006 110009 Łódź-Widzew ul. Milionowa 14 2 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 PORADNIA OKULISTYCZNA 1600-018 110009 Łódź-Widzew ul. Milionowa 14 3 Klinika Okulistyczna \"Jasne Błonia\" Spółka z ograniczoną Łódź Rojna 90 PORADNIA OKULISTYCZNA 1600-003 odpowiedzialnością, 210231 Łódź-Bałuty ul. Rojna 90",
+   "program_nr": "B.105",
+   "program_kod_nfz": "03.0000.405.02",
+   "program_nazwa_mz": "Leczenie chorych na zapalenie błony naczyniowej oka (ZBN)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000332/LSZ/03/5/01",
@@ -833,7 +909,11 @@
     "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 PORADNIA OKULISTYCZNA 1600-018 110009 Łódź-Widzew ul. Milionowa 14 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 PORADNIA OKULISTYCZNA 1600-035 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA OKULISTYCZNA 1600-050 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Miejskie Centrum Medyczne im. dr.Karola Jonschera w Łodzi, Łódź Milionowa 14 PORADNIA OKULISTYCZNA 1600-018 110009 Łódź-Widzew ul. Milionowa 14 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Uniwersytecki Łódź dr. Stefana Kopcińskiego 22 PORADNIA OKULISTYCZNA 1600-035 Szpital Kliniczny Nr 1 im. Norberta Barlickiego Uniwersytetu Łódź-Śródmieście ul. dr. Stefana Medycznego w Łodzi, 110056 Kopcińskiego 22 3 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 PORADNIA OKULISTYCZNA 1600-050 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113",
+   "program_nr": "B.179",
+   "program_kod_nfz": "03.0000.479.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na zapalenie rogówki wywołane przez Acanthamoeba",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000331/LSZ/03/5/01",
@@ -871,7 +951,11 @@
     "SALVE Spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210005"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 3 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 4 \"DERMOKLINIKA-CENTRUM MEDYCZNE\" SPÓŁKA CYWILNA Łódź Aleja T. Kościuszki 93 Poradnia dermatologiczna Łódź ul. 1200-001 M.KIERSTAN, J.NARBUTT, A.LESIAK, 210883 Aleja T. Kościuszki 93 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 SALVE Spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-146 komandytowa, 210005 Łódź-Widzew ul. Ks. Zdzisława Wujaka 5 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 3 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 4 \"DERMOKLINIKA-CENTRUM MEDYCZNE\" SPÓŁKA CYWILNA Łódź Aleja T. Kościuszki 93 Poradnia dermatologiczna Łódź ul. 1200-001 M.KIERSTAN, J.NARBUTT, A.LESIAK, 210883 Aleja T. Kościuszki 93 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 SALVE Spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-146 komandytowa, 210005 Łódź-Widzew ul. Ks. Zdzisława Wujaka 5 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251",
+   "program_nr": "B.47",
+   "program_kod_nfz": "03.0000.347.02",
+   "program_nazwa_mz": "Leczenie chorych z łuszczycą",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000330/LSZ/03/5/01",
@@ -907,7 +991,11 @@
     "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU MEDYCZNEGO W ŁODZI, 110014"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Kliniczny Oddział Gruźlicy i Chorób 4270-283 Płuc Radomsko ul. Jagiellońska 36 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Poradnia Pulmonologiczna dla 1272-361 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Dorosłych Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 3 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Pulmonologiczna 1272-225 Radomsko ul. Jagiellońska 36 4 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Oddział Kliniczny Pulmonologii 4272-360 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Ogólnej i Onkologicznej, Onkologii MEDYCZNEGO W ŁODZI, 110014 Klinicznej z Pododdziałem Endoskopii Układu Oddechowego Łódź-Polesie ul. Stefana Żeromskiego 113"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Kliniczny Oddział Gruźlicy i Chorób 4270-283 Płuc Radomsko ul. Jagiellońska 36 2 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Poradnia Pulmonologiczna dla 1272-361 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Dorosłych Łódź-Polesie ul. Stefana MEDYCZNEGO W ŁODZI, 110014 Żeromskiego 113 3 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Pulmonologiczna 1272-225 Radomsko ul. Jagiellońska 36 4 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Oddział Kliniczny Pulmonologii 4272-360 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Ogólnej i Onkologicznej, Onkologii MEDYCZNEGO W ŁODZI, 110014 Klinicznej z Pododdziałem Endoskopii Układu Oddechowego Łódź-Polesie ul. Stefana Żeromskiego 113",
+   "program_nr": "B.87",
+   "program_kod_nfz": "03.0000.387.02",
+   "program_nazwa_mz": "Leczenie idiopatycznego włóknienia płuc",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000329/LSZ/03/5/01",
@@ -943,7 +1031,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Oddział onkologii 4242-087 komandytowa, 210706 klinicznej/chemioterapii Łódź-Bałuty ul. Szparagowa 10 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Onkologii i 4249-460 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dziecięcej Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Onkologiczna 1249-464 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Oddział onkologii 4242-087 komandytowa, 210706 klinicznej/chemioterapii Łódź-Bałuty ul. Szparagowa 10 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Onkologii i 4249-460 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dziecięcej Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Onkologiczna 1249-464 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.59",
+   "program_kod_nfz": "03.0000.359.02",
+   "program_nazwa_mz": "Leczenie chorych na czerniaka skóry lub błon śluzowych",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000328/LSZ/03/5/01",
@@ -975,7 +1067,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.138.FM",
+   "program_kod_nfz": "03.0000.438.02",
+   "program_nazwa_mz": "Leczenie pacjentów ze spektrum zapalenia nerwów wzrokowych i rdzenia kręgowego (NMOSD)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000327/LSZ/03/5/01",
@@ -1011,7 +1107,11 @@
     "Instytut Centrum Zdrowia Matki Polki, 110006"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Endokrynologii i Chorób 4030-298 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Wewnętrznych Łódź-Widzew ul. Pomorska 251 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Onkologii Klinicznej 1240-696 Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ONKOLOGII Łódź-Górna 4242-081 ul. Rzgowska 281/289 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia endokrynologiczna 1030-299 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Endokrynologii i Chorób 4030-298 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Wewnętrznych Łódź-Widzew ul. Pomorska 251 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Onkologii Klinicznej 1240-696 Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ONKOLOGII Łódź-Górna 4242-081 ul. Rzgowska 281/289 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia endokrynologiczna 1030-299 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.108.FM",
+   "program_kod_nfz": "03.0000.408.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem rdzeniastym tarczycy",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000326/LSZ/03/5/01",
@@ -1047,7 +1147,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Pododdział Endokrynologii 4031-133 Dziecięcej Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Wrodzonych Wad 1009-663 Metabolicznych u Dzieci Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Endokrynologiczna 1030-667 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ENDOKRYNOLOGII I 4030-130 CHORÓB METABOLICZNYCH Łódź-Górna ul. Rzgowska 281/289 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Pododdział Endokrynologii 4031-133 Dziecięcej Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Wrodzonych Wad 1009-663 Metabolicznych u Dzieci Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Endokrynologiczna 1030-667 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 5 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 KLINIKA ENDOKRYNOLOGII I 4030-130 CHORÓB METABOLICZNYCH Łódź-Górna ul. Rzgowska 281/289 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.140",
+   "program_kod_nfz": "03.0000.440.02",
+   "program_nazwa_mz": "Leczenie wspomagające zaburzeń cyklu mocznikowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000325/LSZ/03/5/01",
@@ -1082,7 +1186,11 @@
     "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematologii i 4070-260 Traumatologii im. M. Kopernika w Łodzi, 110043 Transplantologii - Klinika Hematologii Łódź-Górna ul. Pabianicka 62 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA HEMATOLOGICZNA 1070-062 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematologii Ogólnej 4070-261 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 4 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematoonkologii z 4070-262 Traumatologii im. M. Kopernika w Łodzi, 110043 Pododdziałem Chemioterapii Dziennej Łódź-Górna ul. Pabianicka 62"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematologii i 4070-260 Traumatologii im. M. Kopernika w Łodzi, 110043 Transplantologii - Klinika Hematologii Łódź-Górna ul. Pabianicka 62 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA HEMATOLOGICZNA 1070-062 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematologii Ogólnej 4070-261 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 4 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Hematoonkologii z 4070-262 Traumatologii im. M. Kopernika w Łodzi, 110043 Pododdziałem Chemioterapii Dziennej Łódź-Górna ul. Pabianicka 62",
+   "program_nr": "B.142",
+   "program_kod_nfz": "03.0000.442.02",
+   "program_nazwa_mz": "Leczenie dorosłych pacjentów z zespołami mielodysplastycznymi z towarzyszącą niedokrwistością zależną od transfuzji",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000324/LSZ/03/5/01",
@@ -1118,7 +1226,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chorób Rozrostowych 4242-217 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Endokrynologii i Chorób 4030-298 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Wewnętrznych Łódź-Widzew ul. Pomorska 251 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chemioterapii Nowotworów 4242-040 Traumatologii im. M. Kopernika w Łodzi, 110043 z Pododdziałem Chemioterapii Jednego Dnia - Klinika Chemioterapii Nowotworów Łódź-Górna ul. Pabianicka 62 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Wojewódzka Przychodnia 1240-052 Traumatologii im. M. Kopernika w Łodzi, 110043 Onkologiczna Łódź-Górna ul. Pabianicka 62 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia endokrynologiczna 1030-299 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chorób Rozrostowych 4242-217 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Endokrynologii i Chorób 4030-298 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Wewnętrznych Łódź-Widzew ul. Pomorska 251 3 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Oddział Chemioterapii Nowotworów 4242-040 Traumatologii im. M. Kopernika w Łodzi, 110043 z Pododdziałem Chemioterapii Jednego Dnia - Klinika Chemioterapii Nowotworów Łódź-Górna ul. Pabianicka 62 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 Wojewódzka Przychodnia 1240-052 Traumatologii im. M. Kopernika w Łodzi, 110043 Onkologiczna Łódź-Górna ul. Pabianicka 62 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia onkologiczna 1240-316 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia endokrynologiczna 1030-299 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.139",
+   "program_kod_nfz": "03.0000.439.02",
+   "program_nazwa_mz": "Leczenie pacjentów z nowotworami neuroendokrynnymi układu pokarmowego z zastosowaniem radiofarmaceutyków",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000323/LSZ/03/5/01",
@@ -1143,7 +1255,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.125",
+   "program_kod_nfz": "03.0000.425.02",
+   "program_nazwa_mz": "Leczenie pacjentów chorych na kolczystokomórkowego raka skóry",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000322/LSZ/03/5/01",
@@ -1168,7 +1284,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.71",
+   "program_kod_nfz": "03.0000.371.02",
+   "program_nazwa_mz": "Leczenie terapią bezinterferonową chorych na przewlekłe wirusowe zapalenie wątroby typu C",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000321/LSZ/03/5/01",
@@ -1193,7 +1313,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.1",
+   "program_kod_nfz": "03.0000.301.02",
+   "program_nazwa_mz": "Leczenie chorych na przewlekłe wirusowe zapalenia wątroby typu B",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000319/LSZ/03/5/01",
@@ -1225,7 +1349,11 @@
    "pierwsze_wykrycie": "2026-12-09T20:56:39+01:00",
    "ostatnia_zmiana": "2026-12-09T20:56:39+01:00",
    "wynik": [],
-   "wynik_pobrany": false
+   "wynik_pobrany": false,
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000318/LSZ/03/5/01",
@@ -1263,7 +1391,11 @@
     "INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 4 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 5 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 6 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77 7 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 4 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 5 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 6 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77 7 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34",
+   "program_nr": "B.10",
+   "program_kod_nfz": "03.0000.310.02",
+   "program_nazwa_mz": "Leczenie pacjentów z rakiem nerki",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000317/LSZ/03/5/01",
@@ -1303,7 +1435,11 @@
     "SALVE Spółka z ograniczoną odpowiedzialnością spółka komandytowa, 210005"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ Oddział Dermatologii, Dermatologii 4200-008 110016 Dziecięcej i Onkologicznej Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 2 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PORADNIA DERMATOLOGICZNA 1200-036 110016 Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 4 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia alergologiczna Łódź-Górna 1011-702 ul. Rzgowska 281/289 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 7 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 8 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Klinika Dermatologii i Wenerologii 4200-260 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź pl. gen. Józefa Hallera 1 MEDYCZNEGO W ŁODZI, 110014 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 11 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Pediatrii, Immunologii i 4401-450 Nefrologii Łódź-Górna ul. Rzgowska 281/289 12 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Centrum Diagnostyczno-Lecznicze 1200-262 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Chorób Skóry Łódź pl. gen. Józefa MEDYCZNEGO W ŁODZI, 110014 Hallera 1 13 SALVE Spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-255 komandytowa, 210005 Łódź-Bałuty ul. Łagiewnicka 53 14 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ Oddział Dermatologii, Dermatologii 4200-008 110016 Dziecięcej i Onkologicznej Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 2 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PORADNIA DERMATOLOGICZNA 1200-036 110016 Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Diagnostyki i Leczenia 1010-069 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Astmy i Alergii Łódź-Widzew ul. Pomorska 251 4 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia alergologiczna Łódź-Górna 1011-702 ul. Rzgowska 281/289 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 7 Salve Medica spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-008 komandytowa, 210706 Łódź-Bałuty ul. Szparagowa 10 8 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Klinika Dermatologii i Wenerologii 4200-260 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Łódź pl. gen. Józefa Hallera 1 MEDYCZNEGO W ŁODZI, 110014 9 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Jednodniowych Procedur 4010-072 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Alergologicznych Łódź-Widzew ul. Pomorska 251 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 11 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Pediatrii, Immunologii i 4401-450 Nefrologii Łódź-Górna ul. Rzgowska 281/289 12 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Łódź Stefana Żeromskiego 113 Centrum Diagnostyczno-Lecznicze 1200-262 UNIWERSYTECKI SZPITAL KLINICZNY NR 2 UNIWERSYTETU Chorób Skóry Łódź pl. gen. Józefa MEDYCZNEGO W ŁODZI, 110014 Hallera 1 13 SALVE Spółka z ograniczoną odpowiedzialnością spółka Łódź Szparagowa 10 Poradnia dermatologiczna 1200-255 komandytowa, 210005 Łódź-Bałuty ul. Łagiewnicka 53 14 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251",
+   "program_nr": "B.124",
+   "program_kod_nfz": "03.0000.424.02",
+   "program_nazwa_mz": "Leczenie chorych z atopowym zapaleniem skóry",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000316/LSZ/03/5/01",
@@ -1341,7 +1477,11 @@
     "INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 4 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA ONKOLOGICZNA 1240-050 140042 Bełchatów ul. Czapliniecka 123 5 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 6 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 7 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77 8 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział Chemioterapii Dziennej 4670-086 ograniczoną odpowiedzialnością, 210540 Brzeziny ul. Marii Skłodowskiej-Curie 6 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Onkologiczna Brzeziny ul. 1240-081 ograniczoną odpowiedzialnością, 210540 M.Skłodowskiej-Curie 6,Wojska Polskiego 9 6,9 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 Oddział Chemioterapii Jednego Dnia 4670-174 140042 Bełchatów ul. Czapliniecka 123 4 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA ONKOLOGICZNA 1240-050 140042 Bełchatów ul. Czapliniecka 123 5 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 ODDZIAŁ ONKOLOGII KLINICZNEJ 4242-049 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 I CHEMIOTERAPII Głowno ul. Wojska Polskiego 32/34 6 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska ODDZIAŁ LECZENIA JEDNEGO 4670-053 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 DNIA Piotrków Trybunalski ul. Wojska Polskiego 77 7 INSTYTUT ZDROWIA MEDICALL SPÓŁKA Z OGRANICZONĄ Piotrków Trybunalski Wojska PORADNIA CHEMIOTERAPII 1242-010 ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA, 209089 Polskiego 77 Piotrków Trybunalski ul. Wojska Polskiego 77 8 SZPITAL GŁOWNO GRUPA ZDROWIE SPÓŁKA Z Głowno Wojska Polskiego 32/34 PORADNIA ONKOLOGICZNA 1240-047 OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, 210843 Głowno ul. Wojska Polskiego 32/34",
+   "program_nr": "B.56",
+   "program_kod_nfz": "03.0000.356.02",
+   "program_nazwa_mz": "Leczenie chorych na raka gruczołu krokowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000315/LSZ/03/5/01",
@@ -1376,7 +1516,11 @@
     "UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Kliniczny Oddział Kardiologii 4100-252 Radomsko ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Kardiologiczna Radomsko 1100-219 ul. Jagiellońska 36"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Kliniczny Oddział Kardiologii 4100-252 Radomsko ul. Jagiellońska 36 2 UNIWERSYTECKI SZPITAL KLINICZNY W RADOMSKU, 140043 Radomsko Jagiellońska 36 Poradnia Kardiologiczna Radomsko 1100-219 ul. Jagiellońska 36",
+   "program_nr": "B.101",
+   "program_kod_nfz": "03.0000.401.02",
+   "program_nazwa_mz": "Leczenie pacjentów z zaburzeniami lipidowymi",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000314/LSZ/03/5/01",
@@ -1412,7 +1556,11 @@
     "Powiatowe Centrum Zdrowia w Brzezinach - Spółka z ograniczoną odpowiedzialnością, 210540"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA DERMATOLOGICZNA 1200-038 140042 Bełchatów ul. Czapliniecka 123 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Alergologiczna Brzeziny ul. 1010-074 ograniczoną odpowiedzialnością, 210540 Bohaterów Warszawy 2 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ DERMATOLOGICZNY 4200-007 140042 Bełchatów ul. Czapliniecka 123 4 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział 4401-003 ograniczoną odpowiedzialnością, 210540 Pediatryczno-Neonatologiczny Brzeziny ul. Marii Skłodowskiej-Curie 6"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA DERMATOLOGICZNA 1200-038 140042 Bełchatów ul. Czapliniecka 123 2 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Poradnia Alergologiczna Brzeziny ul. 1010-074 ograniczoną odpowiedzialnością, 210540 Bohaterów Warszawy 2 3 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ DERMATOLOGICZNY 4200-007 140042 Bełchatów ul. Czapliniecka 123 4 Powiatowe Centrum Zdrowia w Brzezinach - Spółka z Brzeziny Marii Skłodowskiej-Curie 6 Oddział 4401-003 ograniczoną odpowiedzialnością, 210540 Pediatryczno-Neonatologiczny Brzeziny ul. Marii Skłodowskiej-Curie 6",
+   "program_nr": "B.124",
+   "program_kod_nfz": "03.0000.424.02",
+   "program_nazwa_mz": "Leczenie chorych z atopowym zapaleniem skóry",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000118/LSZ/03/5/01",
@@ -1451,7 +1599,11 @@
     "SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, 140042"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 4 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 5 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA NEUROLOGICZNA 1220-048 140042 Bełchatów ul. Czapliniecka 123 6 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 7 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ NEUROLOGICZNY 4220-013 140042 Bełchatów ul. Czapliniecka 123 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251 9 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 4 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 5 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 PORADNIA NEUROLOGICZNA 1220-048 140042 Bełchatów ul. Czapliniecka 123 6 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 7 SZPITAL WOJEWÓDZKI IM.JANA PAWŁA II W BEŁCHATOWIE, Bełchatów Czapliniecka 123 ODDZIAŁ NEUROLOGICZNY 4220-013 140042 Bełchatów ul. Czapliniecka 123 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251 9 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113",
+   "program_nr": "B.133",
+   "program_kod_nfz": "03.0000.433.02",
+   "program_nazwa_mz": "Profilaktyczne leczenie chorych na migrenę przewlekłą",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000117/LSZ/03/5/01",
@@ -1486,7 +1638,11 @@
     "SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU MEDYCZNEGO, 110056"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU Łódź dr. Stefana Kopcińskiego 22 Oddział Nefrologii Łódź-Śródmieście 4130-135 MEDYCZNEGO, 110056 ul. dr. Stefana Kopcińskiego 22 2 SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU Łódź dr. Stefana Kopcińskiego 22 PORADNIA NEFROLOGICZNA 1130-014 MEDYCZNEGO, 110056 Łódź-Śródmieście ul. dr. Stefana Kopcińskiego 22"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU Łódź dr. Stefana Kopcińskiego 22 Oddział Nefrologii Łódź-Śródmieście 4130-135 MEDYCZNEGO, 110056 ul. dr. Stefana Kopcińskiego 22 2 SPZOZ USK Nr 1 IM. N.BARLICKIEGO UNIWERSYTETU Łódź dr. Stefana Kopcińskiego 22 PORADNIA NEFROLOGICZNA 1130-014 MEDYCZNEGO, 110056 Łódź-Śródmieście ul. dr. Stefana Kopcińskiego 22",
+   "program_nr": "B.95",
+   "program_kod_nfz": "03.0000.395.02",
+   "program_nazwa_mz": "Leczenie chorych z atypowym zespołem hemolityczno-mocznicowym (aHUS)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000110/LSZ/03/5/01",
@@ -1523,7 +1679,11 @@
     "Wojewódzki Zespół Zakładów Opieki Zdrowotnej Centrum Leczenia Chorób Płuc i Rehabilitacji w Łodzi, 110108"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Oddział rehabilitacji neurologicznej 4306-191 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Tomaszowskie Centrum Zdrowia Spółka z o.o, 240060 Tomaszów Mazowiecki Jana Pawła PORADNIA NEUROLOGICZNA 1220-032 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 3 Wojewódzki Zespół Zakładów Opieki Zdrowotnej Centrum Łódź Okólna 181 Oddział Rehabilitacji Neurologicznej 4306-119 Leczenia Chorób Płuc i Rehabilitacji w Łodzi, 110108 Łódź-Bałuty ul. Okólna 181 4 Tomaszowskie Centrum Zdrowia Spółka z o.o, 240060 Tomaszów Mazowiecki Jana Pawła ODDZIAŁ NEUROLOGICZNY 4220-003 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Oddział rehabilitacji neurologicznej 4306-191 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Tomaszowskie Centrum Zdrowia Spółka z o.o, 240060 Tomaszów Mazowiecki Jana Pawła PORADNIA NEUROLOGICZNA 1220-032 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35 3 Wojewódzki Zespół Zakładów Opieki Zdrowotnej Centrum Łódź Okólna 181 Oddział Rehabilitacji Neurologicznej 4306-119 Leczenia Chorób Płuc i Rehabilitacji w Łodzi, 110108 Łódź-Bałuty ul. Okólna 181 4 Tomaszowskie Centrum Zdrowia Spółka z o.o, 240060 Tomaszów Mazowiecki Jana Pawła ODDZIAŁ NEUROLOGICZNY 4220-003 II 35 Tomaszów Mazowiecki ul. Jana Pawła II 35",
+   "program_nr": "B.57",
+   "program_kod_nfz": "03.0000.357.02",
+   "program_nazwa_mz": "Leczenie pacjentów ze spastycznością kończyn z użyciem toksyny botulinowej typu A",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000109/LSZ/03/5/01",
@@ -1559,7 +1719,11 @@
     "Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Łodzi, 110043"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia urologiczna Łódź-Widzew 1640-413 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Pomorska 251 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA UROLOGICZNA 1640-068 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia urologiczna Łódź-Widzew 1640-413 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 ul. Pomorska 251 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA UROLOGICZNA 1640-068 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62",
+   "program_nr": "B.178",
+   "program_kod_nfz": "03.0000.478.02",
+   "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000108/LSZ/03/5/01",
@@ -1595,7 +1759,11 @@
     "Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrkowie Trybunalskim, 140039"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Pododdział Nefrologii dla Dzieci 4131-381 Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia nefrologiczna dla dzieci 1131-700 Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Oddział urologii ogólnej i 4640-219 Piotrkowie Trybunalskim, 140039 onkologicznej Piotrków Trybunalski ul. Rakowska 15 4 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Poradnia urologiczna Piotrków 1640-220 Piotrkowie Trybunalskim, 140039 Trybunalski ul. Rakowska 15"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Pododdział Nefrologii dla Dzieci 4131-381 Łódź-Górna ul. Rzgowska 281/289 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia nefrologiczna dla dzieci 1131-700 Łódź-Górna ul. Rzgowska 281/289 3 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Oddział urologii ogólnej i 4640-219 Piotrkowie Trybunalskim, 140039 onkologicznej Piotrków Trybunalski ul. Rakowska 15 4 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 Poradnia urologiczna Piotrków 1640-220 Piotrkowie Trybunalskim, 140039 Trybunalski ul. Rakowska 15",
+   "program_nr": "B.73",
+   "program_kod_nfz": "03.0000.373.02",
+   "program_nazwa_mz": "Leczenie pacjentów z neurogenną nadreaktywnością wypieracza",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000107/LSZ/03/5/01",
@@ -1632,7 +1800,11 @@
     "SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Medycznego w Łodzi, 110014"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Neurologii Rozwojowej i 4221-430 Epileptologii Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Neurologiczna dla Dzieci 1221-692 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 ODDZIAŁ NEUROLOGICZNY 4220-010 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 5 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 6 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Klinika Neurologii Rozwojowej i 4221-430 Epileptologii Łódź-Górna ul. Rzgowska 281/289 3 Instytut Centrum Zdrowia Matki Polki, 110006 Łódź Rzgowska 281/289 Poradnia Neurologiczna dla Dzieci 1221-692 Łódź-Górna ul. Rzgowska 281/289 4 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 ODDZIAŁ NEUROLOGICZNY 4220-010 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 5 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 6 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113",
+   "program_nr": "B.174",
+   "program_kod_nfz": "03.0000.474.02",
+   "program_nazwa_mz": "Leczenie chorych na ataksję Friedreicha",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000074/LSZ/03/5/01",
@@ -1671,7 +1843,11 @@
     "KRZYSZTOF SELMAJ, 210766"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 4 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 5 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 ODDZIAŁ NEUROLOGICZNY 4220-010 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 7 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 8 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Poradnia Neurologiczna 1220-001 Łódź-Widzew ul. Tylna 12 9 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Oddział Leczenia Jednego Dnia 4670-009 Łódź-Widzew ul. Tylna 12 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 PORADNIA NEUROLOGICZNA 1220-143 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 Klinika Neurologii i Udarów Mózgu 4220-004 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 4 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 5 Samodzielny Szpital Wojewódzki im. Mikołaja Kopernika w Piotrków Trybunalski Rakowska 15 ODDZIAŁ NEUROLOGICZNY 4220-010 Piotrkowie Trybunalskim, 140039 Piotrków Trybunalski ul. Rakowska 15 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 7 SP ZOZ Uniwersytecki Szpital Kliniczny nr 2 Uniwersytetu Łódź Stefana Żeromskiego 113 PORADNIA NEUROLOGICZNA 1220-059 Medycznego w Łodzi, 110014 Łódź-Polesie ul. Stefana Żeromskiego 113 8 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Poradnia Neurologiczna 1220-001 Łódź-Widzew ul. Tylna 12 9 KRZYSZTOF SELMAJ, 210766 Łódź-Widzew Tylna 12 Oddział Leczenia Jednego Dnia 4670-009 Łódź-Widzew ul. Tylna 12 10 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.176",
+   "program_kod_nfz": "03.0000.476.02",
+   "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000073/LSZ/03/5/01",
@@ -1706,7 +1882,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Nefrologiczna 1130-258 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dzienny Reumatologii 4281-465 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Dziecięcej Łódź ul. Sporna 36/50 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia reumatologiczna Łódź ul. 1281-198 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Sporna 36/50 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Nefrologii, Hipertensjologii i 4130-240 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Transplantologii Nerek Łódź-Widzew ul. Pomorska 251 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Nefrologiczna 1130-258 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 5 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dzienny Reumatologii 4281-465 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Dziecięcej Łódź ul. Sporna 36/50 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia reumatologiczna Łódź ul. 1281-198 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Sporna 36/50 7 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Nefrologii, Hipertensjologii i 4130-240 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Transplantologii Nerek Łódź-Widzew ul. Pomorska 251 8 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Dermatologii Dziecięcej i 1201-473 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź ul. Pomorska 251",
+   "program_nr": "B.150",
+   "program_kod_nfz": "03.0000.450.02",
+   "program_nazwa_mz": "Leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE)",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000072/LSZ/03/5/01",
@@ -1742,7 +1922,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ Oddział Dermatologii, Dermatologii 4200-008 110016 Dziecięcej i Onkologicznej Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 2 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PORADNIA DERMATOLOGICZNA 1200-036 110016 Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 5 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PODODDZIAŁ DERMATOLOGII 4201-009 110016 DLA DZIECI Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ Oddział Dermatologii, Dermatologii 4200-008 110016 Dziecięcej i Onkologicznej Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 2 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PORADNIA DERMATOLOGICZNA 1200-036 110016 Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Ośrodek Psychodermatologii 1200-085 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii Dziecięcej i 4201-468 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Onkologicznej Łódź-Widzew ul. Pomorska 251 5 Wojewódzki Specjalistyczny Szpital im. dr Wł. Biegańskiego, Łódź Kniaziewicza 1/5/ PODODDZIAŁ DERMATOLOGII 4201-009 110016 DLA DZIECI Łódź-Bałuty ul. gen. Karola Kniaziewicza 1/5 6 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Dermatologii 4200-469 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.173",
+   "program_kod_nfz": "03.0000.473.02",
+   "program_nazwa_mz": "Leczenie chorych z ciężką postacią łysienia plackowatego",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000071/LSZ/03/5/01",
@@ -1777,7 +1961,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Onkologii i 4249-460 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dzieci Starszych Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Pediatrii, Onkologii i 4249-472 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dzieci Młodszych Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Onkologiczna 1249-464 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Oddział Pediatrii, Onkologii i 4249-460 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dzieci Starszych Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Onkologii Klinicznej 4242-375 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Pododdział Pediatrii, Onkologii i 4249-472 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Hematologii Dzieci Młodszych Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Onkologiczna 1249-464 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.177",
+   "program_kod_nfz": "03.0000.477.02",
+   "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
+   "program_dopasowanie": "kod w dokumencie"
   },
   {
    "numer": "05-26-000057/LSZ/03/5/03.0000.474.02/01",
@@ -1813,7 +2001,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 ODDZIAŁ NEUROLOGICZNY 4220-015 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 2 Wojewódzkie Wielospecjalistyczne Centrum Onkologii i Łódź Pabianicka 62 PORADNIA NEUROLOGICZNA 1220-073 Traumatologii im. M. Kopernika w Łodzi, 110043 Łódź-Górna ul. Pabianicka 62 3 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 4 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.174",
+   "program_kod_nfz": "03.0000.474.02",
+   "program_nazwa_mz": "Leczenie chorych na ataksję Friedreicha",
+   "program_dopasowanie": "kod w numerze"
   },
   {
    "numer": "05-26-000056/LSZ/03/5/03.0000.470.02/01",
@@ -1848,7 +2040,11 @@
     "Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058"
    ],
    "wynik_pobrany": true,
-   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251"
+   "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Poradnia Neurologii i Zaburzeń 1220-013 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 Czynnościowych Narządu Żucia Łódź-Widzew ul. Pomorska 251 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej Centralny Łódź Pomorska 251 Klinika Neurologii z Pododdziałem 4220-276 Szpital Kliniczny Uniwersytetu Medycznego w Łodzi, 110058 udarowym i rehabilitacji poudarowej Łódź-Widzew ul. Pomorska 251",
+   "program_nr": "B.170",
+   "program_kod_nfz": "03.0000.470.02",
+   "program_nazwa_mz": "Leczenie dorosłych pacjentów z polineuropatią w I lub II stadium zaawansowania w przebiegu dziedzicznej amyloidozy transtyretynowej",
+   "program_dopasowanie": "kod w numerze"
   }
  ]
 }

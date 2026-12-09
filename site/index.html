@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konkursy NFZ na programy lekowe</title>
+<link rel="stylesheet" href="assets/theme.css">
+<style>
+/* Wygląd zgodny z programylekowe.info.pl: assets/theme.css (IBM Plex, grafit i kamień, jasny/ciemny).
+   Statusy: ogłoszone = miedź (--c2), rozstrzygnięte = zieleń (--good), unieważnione/odwołane = szarość (--muted). */
+:root{--mute:var(--muted);--rule:var(--line);--ok:var(--good);--brick:var(--c2);--void:var(--muted)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15.5px/1.5 var(--sans);overflow-x:clip}
+.band{padding:22px 0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.title{font-size:clamp(22px,2.8vw,30px);font-weight:650;letter-spacing:-.01em;line-height:1.2;margin:4px 0 4px;text-wrap:balance}
+.title:focus{outline:none}
+h2{font-size:19px;line-height:1.25;margin:0 0 4px;font-weight:620}
+h3{font-size:14.5px;font-weight:600}
+.sub{color:var(--muted);margin:0;font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:16px}
+.kpi{all:unset;box-sizing:border-box;cursor:pointer;display:block;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:14px 16px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.kpi b{display:block;font-size:clamp(26px,3vw,34px);font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--muted);font-size:13.5px}
+.kpi:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.kpi:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kpi:last-child{grid-column:1/-1}}
+.search{position:relative;margin-top:18px;max-width:720px}
+.search input{width:100%;font:inherit;font-size:16px;min-height:46px;padding:10px 14px 10px 42px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink)}
+.search input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.sugg{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 4px);background:var(--panel);border:1px solid var(--line);border-radius:var(--r-ctl);box-shadow:0 8px 24px rgba(0,0,0,.12);list-style:none;margin:0;padding:4px;max-height:320px;overflow:auto}
+.sugg button{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;gap:12px;width:100%;padding:9px 12px;border-radius:var(--r-ctl);cursor:pointer;font-size:14.5px}
+.sugg button:hover,.sugg button:focus-visible{background:var(--accent-soft)}
+.sugg small{color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chips button{font:inherit;font-size:12.5px;padding:3px 10px;border-radius:99px;border:1px solid transparent;background:var(--accent-soft);color:var(--ink2);cursor:pointer}
+.chips button:hover{border-color:var(--accent)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:18px}
+.prog-panel{background:var(--panel);border:1px solid var(--accent);box-shadow:inset 0 0 0 1px var(--accent);border-radius:var(--r-card);padding:20px;margin-top:20px}
+.prog-panel[hidden]{display:none}
+.pp-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.pp-head h2{font-size:clamp(20px,2.4vw,26px);font-weight:650;margin:2px 0 4px}
+.close{font:inherit;font-size:13.5px;font-weight:500;padding:6px 12px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink);cursor:pointer;white-space:nowrap}
+.close:hover{border-color:var(--accent)}
+.strip{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:16px 0 6px}
+.strip div{padding:6px 2px 5px;text-align:center;font-size:11px;line-height:1.25;border-radius:6px;background:var(--bg);color:var(--muted)}
+.strip div b{display:block;font-weight:600;color:var(--ink)}
+.strip .c-ogl{background:var(--c2);color:#fff}.strip .c-roz{background:var(--good);color:#fff}.strip .c-uni{background:var(--c8);color:var(--ink)}
+.strip .c-ogl b,.strip .c-roz b{color:#fff}
+@media(max-width:700px){.strip{grid-template-columns:repeat(8,minmax(0,1fr))}}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;margin-top:22px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+/* nagłówki sekcji */
+.sh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 6px;padding-bottom:10px;border-bottom:2px solid var(--accent);scroll-margin-top:12px}
+.sh h2{font-size:clamp(20px,2.2vw,24px);font-weight:650;margin:0;line-height:1.2}
+.sh h2 span{color:var(--muted);font-weight:500}
+.sh.big{margin:0 0 14px}
+.sh.big h2{font-size:clamp(24px,2.8vw,30px)}
+.subh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 4px;padding:7px 8px 7px 12px;border-radius:var(--r-ctl);scroll-margin-top:12px;background:var(--accent-soft);border-left:4px solid currentColor}
+.subh h3{margin:0;font-size:15px;font-weight:650}
+.subh h3 span{font-variant-numeric:tabular-nums;margin-left:4px}
+.subh.c-ogl{color:var(--c2)}.subh.c-roz{color:var(--good)}.subh.c-uni{color:var(--muted)}
+.totop{flex-shrink:0;min-width:max-content;font:inherit;font-size:13px;font-weight:500;padding:5px 10px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--muted);cursor:pointer;white-space:nowrap}
+.totop:hover,.totop:focus-visible{color:var(--ink);border-color:var(--accent)}
+.sh h2,.subh h3{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){.totop .tt{display:none}.totop{padding:4px 11px;font-size:16px}.sh{align-items:flex-start}}
+.open-g{border-top:1px solid var(--line);padding:11px 0}
+.open-g:first-of-type,.subh+.open-g{border-top:0}
+.pn{all:unset;cursor:pointer;font-weight:600;font-size:15px}
+.pn:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.pn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.open-g .ows{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.owc{font:inherit;font-size:12.5px;padding:3px 9px;border-radius:99px;border:1px solid currentColor;color:var(--c2);background:var(--panel);font-weight:500;white-space:nowrap;cursor:pointer}
+.owc span{font-weight:400;color:var(--muted);margin-left:4px}
+.owc:hover{background:var(--accent-soft)}
+.owc:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.stamp{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;white-space:nowrap;vertical-align:1px;color:#fff}
+.s-ogl{background:var(--c2)}.s-roz{background:var(--good)}.s-uni,.s-odw{background:var(--c8);color:var(--ink)}.s-doc{background:var(--warn)}
+:root[data-theme=dark] .stamp,.stamp{ }
+.tabs{display:flex;gap:2px;background:var(--panel);border:1px solid var(--line);padding:3px;border-radius:8px;margin-bottom:14px;width:max-content;max-width:100%;flex-wrap:wrap}
+.tabs button{border:0;background:none;padding:7px 14px;border-radius:var(--r-ctl);cursor:pointer;color:var(--muted);font:inherit;font-size:14px;font-weight:500}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--on-accent)}
+.head{display:flex;gap:10px 16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
+.filters{display:flex;gap:2px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);padding:3px;border-radius:8px}
+.filters:empty{display:none}
+.filters button{border:0;background:none;padding:6px 13px;border-radius:var(--r-ctl);cursor:pointer;color:var(--muted);font:inherit;font-size:14px;font-weight:500}
+.filters button[aria-pressed=true]{background:var(--accent-soft);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+#f-ow{background:none;border:0;padding:0}
+.sel{font:inherit;font-size:15px;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink)}
+.legend{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card)}
+.scroll>table.stack{border-collapse:separate;border-spacing:0;overflow:hidden}
+th{text-align:left;font-size:12.5px;color:var(--muted);font-weight:500;padding:10px 12px;border-bottom:1px solid var(--axis);background:var(--panel)}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14.5px}
+tr:last-child td{border-bottom:0}
+td.prog{font-weight:600;max-width:32em}
+td.prog small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;font-family:var(--mono);overflow-wrap:anywhere}
+td.prog a{color:var(--ink);text-decoration-color:var(--line);text-underline-offset:3px}
+td.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
+.docs a{display:block;font-size:14px;white-space:nowrap;color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}
+.win{font-size:14px}
+.empty{padding:28px;text-align:center;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card)}
+.note{font-size:13px;color:var(--muted);margin-top:14px;max-width:900px}
+@media(max-width:600px){.wrap{padding:0 12px}.panel{padding:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:7.5em;text-align:start;max-width:none}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--muted);font-size:12px;font-weight:400}.stack td:empty{display:none}}
+/* macierz */
+.mx{border-collapse:separate;border-spacing:3px;background:transparent;border:0;min-width:900px}
+.mx th{border:0;padding:4px 2px;font-size:11.5px;text-align:center;vertical-align:bottom;white-space:nowrap;background:none}
+.mx th.pl{text-align:left;font-size:12.5px}
+.mx td{border:0;padding:0;height:34px;background:var(--panel);border-radius:4px;text-align:center;vertical-align:middle}
+.mx td.pl{text-align:left;padding:0 10px 0 0;background:transparent;font-size:14px;font-weight:600;width:19em;max-width:19em}
+.mx td.pl button{all:unset;cursor:pointer;display:block;max-width:19em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mx td.pl button:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.mx td.cell{min-width:38px}
+.mk{display:inline-flex;gap:2px;align-items:center}
+.mk button{all:unset;display:block;width:11px;height:20px;border-radius:2px;cursor:pointer}
+.mk button:hover,.mk button:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.mk .m-ogl{background:var(--c2)}.mk .m-roz{background:var(--good)}.mk .m-uni{background:var(--c8);height:11px}
+/* okienko szczegółów */
+.pop{position:fixed;z-index:20;width:min(420px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:0 12px 32px rgba(0,0,0,.18);padding:16px 18px}
+.pop[hidden]{display:none}
+.pop h3{margin:4px 0 6px;font-size:17px;line-height:1.25;font-weight:620}
+.pop .pk{font-size:12.5px;color:var(--muted);font-weight:500}
+.pop dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;margin:12px 0 0;font-size:14px}
+.pop dt{color:var(--muted)}.pop dd{margin:0}
+.pop .wn{font-weight:600}
+.pop .px{position:absolute;top:8px;right:8px;font:inherit;font-size:16px;width:34px;height:34px;border:0;border-radius:var(--r-ctl);background:transparent;color:var(--muted);cursor:pointer}
+.pop .px:hover{background:var(--accent-soft);color:var(--ink)}
+.pop .dl a{display:inline-block;margin:2px 12px 2px 0;color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px;font-weight:500}
+@media(max-width:600px){.pop{left:12px!important;right:12px;top:auto!important;bottom:12px;width:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.foot{border-top:1px solid var(--line);margin-top:28px;padding:16px 0 24px;font-size:13px;color:var(--muted)}
+
+.mx th.pl,.mx td.pl{position:sticky;left:0;z-index:2;background:var(--bg)}
+.mxhint{display:none;font-size:13px;color:var(--muted);margin:0 0 6px}
+@media(max-width:700px){.mxhint{display:block}.mx{min-width:0}.mx td.pl{width:9.5em;max-width:9.5em;font-size:12.5px;line-height:1.2;padding-right:6px}.mx td.pl button{max-width:9.5em;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.mx td.cell{min-width:34px}.mx th{font-size:10.5px}}
+
+.bnr{display:inline-block;font:500 12px/1.4 var(--mono);padding:1px 6px;margin-right:7px;border-radius:4px;background:var(--accent-soft);color:var(--ink2);vertical-align:1px;white-space:nowrap;text-decoration:none}
+.pp-head h2 .bnr{font-size:14px;vertical-align:4px}
+.mx td.pl .bnr{font-size:11px;padding:0 4px;margin-right:5px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="hubbar">
+  <a class="hb-home" href="https://programylekowe.info.pl/" title="Wróć do strony głównej serwisu">← Strona główna</a>
+  <h1>Konkursy NFZ na programy lekowe</h1>
+  <span class="grow"></span>
+  <span class="src" id="src"></span>
+</header>
+<section class="band"><div class="wrap">
+  <p class="title" id="h1" tabindex="-1"></p>
+  <p class="sub">Postępowania konkursowe i rokowania NFZ na programy lekowe w 16 oddziałach wojewódzkich, lata 2026–2027.</p>
+  <div class="kpis" id="kpis"></div>
+
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="q" type="search" autocomplete="off" placeholder="Znajdź program: nazwa, skrót lub numer, np. B.151, XLH, SMA" aria-label="Znajdź program lekowy" aria-controls="sugg">
+    <ul class="sugg" id="sugg" hidden></ul>
+  </div>
+  <div class="chips" id="recent"></div>
+
+  <section class="prog-panel" id="pp" hidden aria-live="polite"></section>
+
+  <div class="cols">
+    <div class="panel" id="open-p" style="scroll-margin-top:16px">
+      <div class="sh"><h2>Otwarte postępowania <span id="openN"></span></h2><button class="totop" data-top aria-label="Na górę">↑<span class="tt"> Na górę</span></button></div>
+      <p class="sub" style="font-size:14px;margin:-6px 0 10px">Ogłoszone, jeszcze nierozstrzygnięte, we wszystkich województwach. Pogrupowane po programie.</p>
+      <div id="open"></div>
+    </div>
+    <div class="panel">
+      <div class="sh"><h2>Ostatnie 7 dni</h2><button class="totop" data-top aria-label="Na górę">↑<span class="tt"> Na górę</span></button></div><p class="sub" style="font-size:14px;margin:-6px 0 10px"><span id="wkr"></span> Kliknij województwo, by zobaczyć szczegóły: wybrany ośrodek i dokumenty.</p>
+      <div id="week"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="sh big" id="hist-h"><h2>Historia 2026–2027</h2><button class="totop" data-top aria-label="Na górę">↑<span class="tt"> Na górę</span></button></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="t-mx" aria-selected="true">Program × województwo</button>
+    <button role="tab" id="t-ow" aria-selected="false">Lista dla województwa</button>
+  </div>
+  <div class="head">
+    <div class="filters" id="f-year"></div>
+    <div class="filters" id="f-ow"></div>
+    <div class="legend" style="margin:0">
+      <span><i style="background:var(--c2)"></i>ogłoszone</span>
+      <span><i style="background:var(--good)"></i>rozstrzygnięte</span>
+      <span><i style="background:var(--c8)"></i>unieważnione / odwołane</span>
+    </div>
+  </div>
+  <p class="mxhint" id="mxhint">Przewiń tabelę w bok, aby zobaczyć wszystkie 16 województw →</p>
+  <div class="scroll" id="hist"></div>
+  <p class="note">Źródło: portale konkursowe 16 oddziałów wojewódzkich NFZ, sprawdzane automatycznie codziennie (4 oddziały dostępne tylko z polskich adresów sprawdzane co kilka godzin). Daty ogłoszenia i rozstrzygnięcia pochodzą z portalu lub z dokumentów postępowania. Numer programu (B.xx) przypisuje słownik z <a href="https://programylekowe.info.pl/przegladarka/">przeglądarki programów lekowych</a> po kodzie zakresu NFZ, a gdy go brak, po nazwie. Wybrany ośrodek odczytywany jest automatycznie z dokumentu rozstrzygnięcia: w razie wątpliwości otwórz dokument.</p>
+  <div class="foot" id="foot"></div>
+</div></section>
+
+<div class="pop" id="pop" hidden role="dialog" aria-label="Szczegóły postępowania"></div>
+<script>
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(D=>{
+const bnum=x=>{const m=/^B\.(\d+)/.exec(x||"");return m?+m[1]:9999};
+const P=Object.entries(D.programy).map(([k,v])=>[k,v.nazwa,v.nr]).sort((a,b)=>bnum(a[2])-bnum(b[2])||a[1].localeCompare(b[1],"pl"));
+const PN=Object.fromEntries(P.map(p=>[p[0],p[1]]));
+const NR=Object.fromEntries(P.map(p=>[p[0],p[2]||""]));
+const nr=p=>NR[p]?`<span class="bnr">${NR[p]}</span>`:"";
+const OW=D.oddzialy.map(o=>[o.ow,o.woj,o.miasto]);
+const OWN=Object.fromEntries(OW.map(o=>[o[0],o]));
+const R=D.rekordy;R.forEach((r,i)=>r.id=i);
+const iso=d=>d.toISOString().slice(0,10);
+const TODAY=D.wygenerowano.slice(0,10);const WEEK=iso(new Date(Date.parse(TODAY)-6*864e5));
+const cls=s=>s.startsWith("Og")?"ogl":s.startsWith("Roz")?"roz":"uni";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fd=d=>{const[y,m,dd]=d.split("-");return `${+dd}.${m}`};
+const MON=["","stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+const fdl=d=>{const[y,m,dd]=d.split("-");return `${+dd} ${MON[+m]}`};
+const dl=r=>r.d.length?r.d.map(d=>`<a href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.n)} ↓</a>`).join(""):'<span style="color:var(--muted)">brak</span>';
+const byDate=(a,b)=>a.dp<b.dp?-1:a.dp>b.dp?1:0;
+
+// tydzień
+const wk=R.filter(r=>r.dz>=WEEK||r.dp>=WEEK);
+const ev=[];for(const r of wk){if(r.dp>=WEEK)ev.push({d:r.dp,t:"Nowe postępowanie",c:"ogl",r});if(r.s!=="Ogłoszone"&&r.dzx&&r.dz>=WEEK)ev.push({d:r.dz,t:r.s,c:cls(r.s),r})}
+const nNew=ev.filter(e=>e.t==="Nowe postępowanie").length,nRoz=ev.filter(e=>e.t==="Rozstrzygnięte").length,nUni=ev.filter(e=>e.c==="uni").length;
+const openR=R.filter(r=>r.s==="Ogłoszone");
+document.getElementById("h1").textContent=`W ostatnim tygodniu: ${nNew} nowych postępowań, ${nRoz} rozstrzygnięć, ${nUni} unieważnień`;
+document.getElementById("kpis").innerHTML=[[openR.length,"otwartych postępowań teraz","open"],[nNew,"nowych w 7 dni","wk-ogl"],[nRoz,"rozstrzygniętych w 7 dni","wk-roz"],[R.filter(r=>r.y===2026).length,"postępowań w historii 2026","h2026"],[`${D.oddzialy.filter(o=>o.ok&&o.aktualizacja&&Date.parse(D.wygenerowano)-Date.parse(o.aktualizacja)<2*864e5).length} / 16`,"OW z aktualnymi danymi","hOW"]].map(([b,s,t])=>`<button class="kpi" data-go="${t}"><b>${b}</b><span>${s} →</span></button>`).join("");
+document.getElementById("src").textContent=`aktualizacja ${new Date(D.wygenerowano).toLocaleString("pl-PL",{day:"numeric",month:"numeric",year:"numeric",hour:"2-digit",minute:"2-digit"})}`;
+document.getElementById("wkr").textContent=`${fdl(WEEK)} – ${fdl(TODAY)} ${TODAY.slice(0,4)}.`;
+document.getElementById("foot").innerHTML="Stan oddziałów: "+D.oddzialy.map(o=>`<a href="${esc(o.url)}" target="_blank" rel="noopener" title="${o.ok?"OK":"błąd: "+esc(o.blad||"")}">${esc(o.miasto)}</a>${o.ok?"":" ⚠"}`).join(" · ");
+const TY=[["Nowe postępowanie","Nowe postępowania","ogl"],["Rozstrzygnięte","Rozstrzygnięte","roz"],["Unieważnione","Unieważnione","uni"],["Odwołane","Odwołane","uni"]];
+document.getElementById("week").innerHTML=TY.map(([t,lab,c])=>{const es=ev.filter(e=>e.t===t);if(!es.length)return "";
+ const g={};for(const e of es)(g[e.r.p]??=[]).push(e);
+ return `<div class="subh c-${c}" id="wk-${t==="Nowe postępowanie"?"ogl":t==="Rozstrzygnięte"?"roz":"x"+c}"><h3>${lab} <span>${es.length}</span></h3><button class="totop" data-top aria-label="Na górę">↑<span class="tt"> Na górę</span></button></div>${Object.entries(g).sort((x,y)=>y[1].length-x[1].length).map(([p,xs])=>`<div class="open-g"><button class="pn" data-p="${p}">${nr(p)}${esc(PN[p])}</button><div class="ows">${xs.sort((x,y)=>y.d.localeCompare(x.d)).map(e=>`<button class="owc" data-rid="${e.r.id}" style="border-color:var(--${c==="ogl"?"brick":c==="roz"?"ok":"void"});color:var(--${c==="ogl"?"brick":c==="roz"?"ok":"void"})">${OWN[e.r.ow][1]}<span>${fd(e.d)}</span></button>`).join("")}</div></div>`).join("")}`}).join("");
+
+// otwarte
+document.getElementById("openN").textContent=`(${openR.length})`;
+const og={};for(const r of openR)(og[r.p]??=[]).push(r);
+document.getElementById("open").innerHTML=Object.entries(og).sort((a,b)=>b[1].length-a[1].length).map(([p,rs])=>`<div class="open-g"><button class="pn" data-p="${p}">${nr(p)}${esc(PN[p])}</button> <span style="color:var(--mute);font-size:14px">· ${rs.length} OW</span><div class="ows">${rs.sort((a,b)=>a.ow<b.ow?-1:1).map(r=>`<button class="owc" data-rid="${r.id}">${OWN[r.ow][1]}<span>od ${fd(r.dp)}</span></button>`).join("")}</div></div>`).join("");
+
+// panel programu
+const pp=document.getElementById("pp");let cur=null;
+const recent=[];
+function showProg(p,scroll=true){cur=p;const rs=R.filter(r=>r.p===p).sort((a,b)=>a.ow<b.ow?-1:a.ow>b.ow?1:byDate(a,b));
+ const last={};for(const r of rs)last[r.ow]=r;
+ const c=s=>rs.filter(r=>cls(r.s)===s).length;
+ const winners=[...new Set(rs.flatMap(r=>r.w))];
+ pp.innerHTML=`<div class="pp-head"><div><p class="sub" style="font-size:13px;text-transform:uppercase;letter-spacing:.05em;font-weight:700">Program lekowy</p><h2>${nr(p)}${esc(PN[p])}</h2><p class="sub">Postępowania w ${Object.keys(last).length} z 16 OW · ${c("ogl")} otwartych · ${c("roz")} rozstrzygniętych · ${c("uni")} unieważnionych/odwołanych · ${winners.length} wybranych ośrodków</p></div><button class="close" id="ppx">Zamknij ✕</button></div>
+ <div class="strip">${OW.map(([o,nm,city])=>{const r=last[o];return `<div class="${r?"c-"+cls(r.s):""}" title="${nm}${r?": "+r.s:" – brak postępowania"}"><b style="font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${city}</b>${r?(cls(r.s)==="ogl"?"otwarte":cls(r.s)==="roz"?"rozstrz.":"uniew."):"–"}</div>`}).join("")}</div>
+ <p class="sub" style="font-size:13px;margin-bottom:12px">Kafelek pokazuje stan najnowszego postępowania w danym OW.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Województwo</th><th>Status</th><th>Ogłoszono</th><th>Ostatnia zmiana</th><th>Wybrany ośrodek</th><th>Dokumenty</th></tr></thead><tbody>${rs.map(r=>`<tr><td class="prog">${OWN[r.ow][1]}<small>${esc(r.n)}</small></td><td><span class="stamp s-${cls(r.s)}">${esc(r.s)}</span></td><td class="nw">${fd(r.dp)}.${r.dp.slice(0,4)}</td><td class="nw">${fd(r.dz)}.${r.dz.slice(0,4)}</td><td class="win">${r.w.length?r.w.map(esc).join("<br>"):'<span style="color:var(--mute)">–</span>'}</td><td class="docs">${dl(r)}</td></tr>`).join("")}</tbody></table></div>`;
+ pp.hidden=false;document.getElementById("ppx").onclick=()=>{pp.hidden=true;cur=null};
+ if(!recent.includes(p)){recent.unshift(p);recent.length=Math.min(recent.length,5)}
+ document.getElementById("recent").innerHTML=recent.length?`<span class="sub" style="font-size:13px;align-self:center">Ostatnio:</span>`+recent.map(x=>`<button data-p="${x}">${NR[x]||esc(PN[x].slice(0,18))+"…"}</button>`).join(""):"";
+ if(scroll)pp.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b){showProg(b.dataset.p);document.getElementById("sugg").hidden=true}});
+
+// wyszukiwarka
+const q=document.getElementById("q"),sg=document.getElementById("sugg");
+const nrm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ł/g,"l");
+q.addEventListener("input",()=>{const v=nrm(q.value.trim());if(!v){sg.hidden=true;return}
+ const m=P.filter(p=>nrm(NR[p[0]]+" "+NR[p[0]].replace(".","")+" "+p[1]+" "+p[2]).includes(v.replace(/\s+/g," ")));
+ sg.innerHTML=m.length?m.map(p=>`<li><button data-p="${p[0]}"><span>${nr(p[0])}${esc(p[1])}</span><small>${R.filter(r=>r.p===p[0]).length} postęp. · ${R.filter(r=>r.p===p[0]&&r.s==="Ogłoszone").length} otwartych</small></button></li>`).join(""):`<li style="padding:10px 16px;color:var(--mute)">Brak programu o tej nazwie w zebranych postępowaniach</li>`;sg.hidden=false});
+q.addEventListener("keydown",e=>{if(e.key==="Enter"){const b=sg.querySelector("button");if(b)b.click()}if(e.key==="Escape")sg.hidden=true});
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))sg.hidden=true});
+
+// historia
+let tab="mx",year=0,selOW="05";
+const fy=document.getElementById("f-year"),fo=document.getElementById("f-ow"),hist=document.getElementById("hist");
+function drawF(){fy.innerHTML=[[0,"2026–2027"],[2026,"2026"],[2027,"2027"]].map(([v,l])=>`<button data-y="${v}" aria-pressed="${year===v}">${l}</button>`).join("");
+ fo.innerHTML=tab==="ow"?`<select class="sel" id="selow" aria-label="Województwo">${OW.map(([o,n])=>`<option value="${o}" ${o===selOW?"selected":""}>${n} (OW ${o})</option>`).join("")}</select>`:"";
+ const s=document.getElementById("selow");if(s)s.onchange=()=>{selOW=s.value;drawH()}}
+function drawH(){const rs=R.filter(r=>!year||r.y===year);
+ if(tab==="mx"){const ps=P.filter(p=>rs.some(r=>r.p===p[0]));
+  hist.innerHTML=`<table class="mx"><thead><tr><th class="pl">Program lekowy</th>${OW.map(([o,n,c])=>`<th title="${n}">${c.length>9?c.slice(0,8)+".":c}</th>`).join("")}</tr></thead><tbody>${ps.map(([p,name])=>`<tr><td class="pl"><button data-p="${p}" title="${NR[p]} ${esc(name)}">${nr(p)}${esc(name)}</button></td>${OW.map(([o,n])=>{const c=rs.filter(r=>r.p===p&&r.ow===o).sort(byDate);return `<td class="cell">${c.length?`<span class="mk">${c.map(r=>`<button class="m-${cls(r.s)}" data-rid="${r.id}" data-hover="1" aria-label="${n}: ${r.s}, ${fd(r.dz)}"></button>`).join("")}</span>`:""}</td>`}).join("")}</tr>`).join("")}</tbody></table>`}
+ else{const r2=rs.filter(r=>r.ow===selOW).sort((a,b)=>b.dp.localeCompare(a.dp));
+  hist.innerHTML=r2.length?`<table class="stack"><thead><tr><th>Program lekowy</th><th>Status</th><th>Ogłoszono</th><th>Ostatnia zmiana</th><th>Wybrany ośrodek</th><th>Dokumenty</th></tr></thead><tbody>${r2.map(r=>`<tr><td class="prog"><a href="#" data-p="${r.p}">${nr(r.p)}${esc(PN[r.p])}</a><small>${esc(r.n)}</small></td><td><span class="stamp s-${cls(r.s)}">${esc(r.s)}</span></td><td class="nw">${fd(r.dp)}.${r.dp.slice(0,4)}</td><td class="nw">${fd(r.dz)}.${r.dz.slice(0,4)}</td><td class="win">${r.w.length?r.w.map(esc).join("<br>"):'<span style="color:var(--mute)">–</span>'}</td><td class="docs">${dl(r)}</td></tr>`).join("")}</tbody></table>`:`<div class="empty">Brak postępowań w wybranym okresie.</div>`}}
+fy.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;year=+b.dataset.y;drawF();drawH()});
+for(const [id,t] of [["t-mx","mx"],["t-ow","ow"]])document.getElementById(id).onclick=()=>{tab=t;document.getElementById("mxhint").hidden=t!=="mx";document.getElementById("t-mx").setAttribute("aria-selected",t==="mx");document.getElementById("t-ow").setAttribute("aria-selected",t==="ow");drawF();drawH()};
+document.addEventListener("click",e=>{if(e.target.closest('a[href="#"]'))e.preventDefault()});
+drawF();drawH();
+// szczegóły postępowania
+const pop=document.getElementById("pop");let pinned=false;
+function detail(r,anchor,pin){pinned=pin;
+ const o=OWN[r.ow];
+ pop.innerHTML=`<button class="px" aria-label="Zamknij">✕</button><div class="pk">${o[1]} · OW ${r.ow}</div><h3>${nr(r.p)}${esc(PN[r.p])}</h3><span class="stamp s-${cls(r.s)}">${esc(r.s)}</span>
+ <dl><dt>Numer</dt><dd style="overflow-wrap:anywhere">${esc(r.n)}</dd><dt>Ogłoszono</dt><dd>${fd(r.dp)}.${r.dp.slice(0,4)}</dd><dt>${r.s==="Ogłoszone"?"Stan":r.s==="Rozstrzygnięte"?"Rozstrzygnięto":r.s}</dt><dd>${r.s==="Ogłoszone"?"oczekuje na rozstrzygnięcie":r.dzx?fd(r.dz)+"."+r.dz.slice(0,4):"brak daty w dokumentach"}</dd>
+ ${r.s==="Rozstrzygnięte"?`<dt>Wybrany ośrodek</dt><dd class="wn">${r.w.map(esc).join("<br>")||"–"}</dd>`:""}
+ <dt>Dokumenty</dt><dd class="dl">${dl(r)}</dd></dl>
+ <p style="margin:12px 0 0"><button class="close" data-p="${r.p}">Cały program we wszystkich OW →</button></p>`;
+ pop.hidden=false;
+ const a=anchor.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+ let x=Math.min(Math.max(12,a.left),innerWidth-w-12),y=a.bottom+8;if(y+h>innerHeight-12)y=Math.max(12,a.top-h-8);
+ pop.style.left=x+"px";pop.style.top=y+"px";
+ pop.querySelector(".px").onclick=()=>{pop.hidden=true;pinned=false};
+}
+const hoverable=matchMedia("(hover:hover)").matches;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-rid]");
+ if(b){e.stopPropagation();detail(R[+b.dataset.rid],b,true);return}
+ if(!e.target.closest("#pop")){pop.hidden=true;pinned=false}
+ if(e.target.closest("#pop [data-p]")){pop.hidden=true;pinned=false}},true);
+if(hoverable){document.addEventListener("mouseover",e=>{const b=e.target.closest("[data-hover]");if(b&&!pinned)detail(R[+b.dataset.rid],b,false)});
+ document.addEventListener("mouseout",e=>{const b=e.target.closest("[data-hover]");if(b&&!pinned&&!(e.relatedTarget&&e.relatedTarget.closest("#pop")))pop.hidden=true});
+ pop.addEventListener("mouseleave",()=>{if(!pinned)pop.hidden=true})}
+addEventListener("keydown",e=>{if(e.key==="Escape"){pop.hidden=true;pinned=false}});
+addEventListener("scroll",()=>{if(!pinned)pop.hidden=true},{passive:true});
+const flash=el=>{el.animate?.([{background:"color-mix(in srgb,var(--brick) 18%,transparent)"},{background:"transparent"}],{duration:1400});};
+const go=el=>{const y0=scrollY,top=el.getBoundingClientRect().top+scrollY-12;
+ try{scrollTo({top,behavior:"smooth"})}catch(_){scrollTo(0,top)}
+ setTimeout(()=>{if(Math.abs(scrollY-y0)<2&&Math.abs(el.getBoundingClientRect().top)>40){el.scrollIntoView(true);document.scrollingElement.scrollTop=top}},350);
+ flash(el)};
+document.addEventListener("click",e=>{if(!e.target.closest("[data-top]"))return;try{scrollTo({top:0,behavior:"smooth"})}catch(_){scrollTo(0,0)}setTimeout(()=>{if(scrollY>5){document.scrollingElement.scrollTop=0}},450);document.getElementById("h1").focus({preventScroll:true})});
+document.getElementById("kpis").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const t=b.dataset.go;
+ if(t==="open")go(document.getElementById("open-p"));
+ else if(t.startsWith("wk-"))go(document.getElementById(t));
+ else{tab=t==="hOW"?"ow":"mx";year=t==="h2026"?2026:0;document.getElementById("t-mx").setAttribute("aria-selected",tab==="mx");document.getElementById("t-ow").setAttribute("aria-selected",tab==="ow");drawF();drawH();go(document.getElementById("hist-h"))}});
+}).catch(e=>{console.error(e);document.getElementById("h1").textContent="Nie udało się wczytać danych."});
+</script>
+</body>
+</html>
