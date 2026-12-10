@@ -21,7 +21,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_site import build  # noqa: E402
+from build_site import build, short  # noqa: E402
+import re  # noqa: E402
 
 TZ = ZoneInfo("Europe/Warsaw")
 DASH = os.environ.get("DASHBOARD_URL", "https://programylekowe.info.pl/konkursy/")
@@ -70,6 +71,11 @@ def classify(changes, recs, progs):
             item["na"] = na
         else:
             g = "dok"
+            # dokument z datą sprzed >14 dni to zaległość dociągnięta przy pierwszym pobraniu, nie nowość
+            m = re.search(r"\((\d{4}-\d{2}-\d{2})\)", item["dok"])
+            if m and dt.date.fromisoformat(m.group(1)) < (item["czas"] - dt.timedelta(days=14)).date():
+                continue
+            item["dok"] = short(item["dok"])
         seen_key = (g, item["ow"], item["numer"], item["dok"] if g == "dok" else "")
         if seen_key in seen:
             continue
@@ -77,8 +83,27 @@ def classify(changes, recs, progs):
         groups[g].append(item)
     # nowy dokument w postępowaniu, które już jest w raporcie z innego powodu, nic nie wnosi
     main = {(i["ow"], i["numer"]) for g in ("ogl", "roz", "uni", "inne") for i in groups[g]}
-    groups["dok"] = [i for i in groups["dok"] if (i["ow"], i["numer"]) not in main]
+    per = {}
+    for i in groups["dok"]:
+        k = (i["ow"], i["numer"])
+        if k in main:
+            continue
+        if k in per:
+            per[k]["doki"].append(i["dok"])
+            per[k]["czas"] = max(per[k]["czas"], i["czas"])
+        else:
+            per[k] = dict(i, doki=[i["dok"]])
+    groups["dok"] = list(per.values())   # jedna pozycja na postępowanie
     return groups
+
+
+def pl_n(n, one, few, many):
+    """Polska odmiana: 1 dokument, 2–4 dokumenty, 5+ dokumentów (12–14 też „many”)."""
+    if n == 1:
+        return f"{n} {one}"
+    if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14):
+        return f"{n} {few}"
+    return f"{n} {many}"
 
 
 def serve_and_shoot(site: Path, png: Path):
@@ -117,7 +142,7 @@ def link(item):
 
 def render(mode, groups, period, data, has_png):
     labels = [("ogl", "Nowe postępowania"), ("roz", "Rozstrzygnięte"), ("uni", "Unieważnione lub odwołane"),
-              ("inne", "Inne zmiany statusu"), ("dok", "Nowe dokumenty")]
+              ("inne", "Inne zmiany statusu"), ("dok", "Nowe dokumenty w postępowaniach")]
     n_open = sum(1 for r in data["rekordy"] if r["s"] == "Ogłoszone")
     rows = []
     for g, lab in labels:
@@ -133,7 +158,8 @@ def render(mode, groups, period, data, has_png):
             elif g == "inne":
                 extra = "Nowy status: " + esc(i.get("na"))
             elif g == "dok":
-                extra = "Dokument: " + esc(i["dok"])
+                d = list(dict.fromkeys(i["doki"]))
+                extra = ("Nowe dokumenty: " if len(d) > 1 else "Nowy dokument: ") + esc("; ".join(d[:5])) + (f" i {len(d) - 5} innych" if len(d) > 5 else "")
             nr = f'<span style="display:inline-block;background:#f1eee8;border-radius:4px;padding:1px 6px;margin-right:6px;font:600 13px monospace">{esc(i["nr"])}</span>' if i["nr"] else ""
             rows.append(
                 f'<tr><td style="padding:10px 0;border-bottom:1px solid {C["line"]};font:15px/1.45 Arial,sans-serif;color:{C["ink"]}">'
@@ -169,9 +195,11 @@ def text_version(groups, period):
 
 def subject(mode, groups, now):
     n = {g: len(v) for g, v in groups.items()}
-    parts = [f"{n['ogl']} nowe" if n["ogl"] else "", f"{n['roz']} rozstrzygnięte" if n["roz"] else "",
-             f"{n['uni']} unieważnione/odwołane" if n["uni"] else "", f"{n['inne']} inne zmiany" if n["inne"] else "",
-             f"{n['dok']} nowe dokumenty" if n["dok"] else ""]
+    parts = [pl_n(n["ogl"], "nowe postępowanie", "nowe postępowania", "nowych postępowań") if n["ogl"] else "",
+             pl_n(n["roz"], "rozstrzygnięcie", "rozstrzygnięcia", "rozstrzygnięć") if n["roz"] else "",
+             pl_n(n["uni"], "unieważnienie/odwołanie", "unieważnienia/odwołania", "unieważnień/odwołań") if n["uni"] else "",
+             pl_n(n["inne"], "inna zmiana", "inne zmiany", "innych zmian") if n["inne"] else "",
+             pl_n(n["dok"], "postępowanie z nowymi dokumentami", "postępowania z nowymi dokumentami", "postępowań z nowymi dokumentami") if n["dok"] else ""]
     s = ", ".join(p for p in parts if p) or "bez zmian"
     return (f"Konkursy NFZ – tydzień do {now:%d.%m}: {s}" if mode == "tydzien" else f"Konkursy NFZ: {s}")
 
