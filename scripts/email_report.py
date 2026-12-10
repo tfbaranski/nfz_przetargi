@@ -140,68 +140,77 @@ def link(item):
     return DASH + ("#p=" + quote(item["key"], safe="") if item["key"] else "")
 
 
+SECTIONS = [("ogl", "Postępowania ogłoszone"), ("roz", "Postępowania rozstrzygnięte"), ("uni", "Postępowania anulowane")]
+
+
+def by_program(items):
+    """{program: {nr, nazwa, key, woj: [(woj, ow, numer)]}} – jedna linia na program, województwa jako lista."""
+    out = {}
+    for i in items:
+        k = i["key"] or i["nazwa"]
+        p = out.setdefault(k, {"nr": i["nr"], "nazwa": i["nazwa"], "key": i["key"], "woj": []})
+        if (i["ow"], i["numer"]) not in [(w[1], w[2]) for w in p["woj"]]:
+            p["woj"].append((i["woj"], i["ow"], i["numer"]))
+    num = lambda x: int(re.sub(r"\D", "", x["nr"]) or 9999)
+    return sorted(out.values(), key=lambda x: (num(x), x["nazwa"]))
+
+
+def rec_link(key, numer):
+    return DASH + "#p=" + quote(key, safe="") + "&n=" + quote(numer, safe="")
+
+
 def render(mode, groups, period, data, has_png):
-    labels = [("ogl", "Nowe postępowania"), ("roz", "Rozstrzygnięte"), ("uni", "Unieważnione lub odwołane"),
-              ("inne", "Inne zmiany statusu"), ("dok", "Nowe dokumenty w postępowaniach")]
     n_open = sum(1 for r in data["rekordy"] if r["s"] == "Ogłoszone")
     rows = []
-    for g, lab in labels:
-        items = groups[g]
-        if not items:
-            continue
-        rows.append(f'<tr><td style="padding:22px 0 6px;font:700 16px Arial,sans-serif;color:{C[g if g in C else "uni"]};'
-                    f'border-bottom:2px solid {C[g if g in C else "uni"]}">{lab} ({len(items)})</td></tr>')
-        for i in items:
-            extra = ""
-            if g == "roz" and i["w"]:
-                extra = "Wybrani: " + esc(", ".join(i["w"][:4])) + (" i inni" if len(i["w"]) > 4 else "")
-            elif g == "inne":
-                extra = "Nowy status: " + esc(i.get("na"))
-            elif g == "dok":
-                d = list(dict.fromkeys(i["doki"]))
-                extra = ("Nowe dokumenty: " if len(d) > 1 else "Nowy dokument: ") + esc("; ".join(d[:5])) + (f" i {len(d) - 5} innych" if len(d) > 5 else "")
-            nr = f'<span style="display:inline-block;background:#f1eee8;border-radius:4px;padding:1px 6px;margin-right:6px;font:600 13px monospace">{esc(i["nr"])}</span>' if i["nr"] else ""
-            rows.append(
-                f'<tr><td style="padding:10px 0;border-bottom:1px solid {C["line"]};font:15px/1.45 Arial,sans-serif;color:{C["ink"]}">'
-                f'<a href="{esc(link(i))}" style="color:{C["ink"]};text-decoration:none;font-weight:700">{nr}{esc(i["nazwa"])}</a><br>'
-                f'<span style="color:{C["mute"]};font-size:13px">{esc(i["woj"]).capitalize()} (OW {esc(i["ow"])}) · {esc(i["numer"])} · {i["czas"]:%d.%m %H:%M}</span>'
-                + (f'<br><span style="font-size:13px">{extra}</span>' if extra else "") + "</td></tr>")
-    if not rows:
-        rows.append(f'<tr><td style="padding:18px 0;font:15px Arial,sans-serif;color:{C["mute"]}">Brak zmian w tym okresie.</td></tr>')
+    for g, lab in SECTIONS:
+        progs = by_program(groups[g])
+        col = C[g]
+        rows.append(f'<tr><td style="padding:22px 0 6px;font:700 16px Arial,sans-serif;color:{col};border-bottom:2px solid {col}">'
+                    f'{lab} <span style="font-weight:400;color:{C["mute"]}">({sum(len(p["woj"]) for p in progs)})</span></td></tr>')
+        if not progs:
+            rows.append(f'<tr><td style="padding:10px 0;font:14px Arial,sans-serif;color:{C["mute"]}">Brak w tym okresie.</td></tr>')
+        for p in progs:
+            nr = (f'<span style="display:inline-block;background:#f1eee8;border-radius:4px;padding:1px 6px;margin-right:6px;'
+                  f'font:600 13px monospace;color:{C["ink"]}">{esc(p["nr"])}</span>') if p["nr"] else ""
+            name = (f'<a href="{esc(DASH + "#p=" + quote(p["key"], safe=""))}" style="color:{C["ink"]};text-decoration:none;font-weight:700">{nr}{esc(p["nazwa"])}</a>'
+                    if p["key"] else f'<b>{nr}{esc(p["nazwa"])}</b>')
+            woj = " ".join(
+                f'<a href="{esc(rec_link(p["key"], n) if p["key"] else DASH)}" style="display:inline-block;margin:4px 4px 0 0;padding:2px 9px;'
+                f'border:1px solid {col};border-radius:12px;color:{col};text-decoration:none;font:13px Arial,sans-serif">{esc(w).capitalize()}</a>'
+                for w, ow, n in sorted(p["woj"]))
+            rows.append(f'<tr><td style="padding:10px 0;border-bottom:1px solid {C["line"]};font:15px/1.4 Arial,sans-serif;color:{C["ink"]}">{name}<br>{woj}</td></tr>')
     head = "Podsumowanie tygodnia" if mode == "tydzien" else "Zmiany w postępowaniach"
-    img = (f'<a href="{esc(DASH)}"><img src="cid:kafelki" width="600" alt="Podsumowanie z dashboardu – kliknij, aby otworzyć" '
-           f'style="display:block;width:100%;max-width:600px;height:auto;border:1px solid {C["line"]};border-radius:8px"></a>') if has_png else ""
+    img = (f'<tr><td style="padding:26px 0 0;font:600 12px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:{C["mute"]}">Stan na dashboardzie</td></tr>'
+           f'<tr><td style="padding-top:8px"><a href="{esc(DASH)}"><img src="cid:kafelki" width="600" alt="Podsumowanie z dashboardu – kliknij, aby otworzyć" '
+           f'style="display:block;width:100%;max-width:600px;height:auto;border:1px solid {C["line"]};border-radius:8px"></a></td></tr>') if has_png else ""
     return f"""<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
 <body style="margin:0;background:#f6f4ef"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f6f4ef"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#fff;border-radius:10px;padding:0 24px">
 <tr><td style="padding:24px 0 4px;font:600 12px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:{C['mute']}">Konkursy NFZ na programy lekowe</td></tr>
 <tr><td style="font:700 22px Arial,sans-serif;color:{C['ink']}">{head}</td></tr>
-<tr><td style="padding:4px 0 16px;font:14px Arial,sans-serif;color:{C['mute']}">{esc(period)} · otwartych postępowań teraz: {n_open}</td></tr>
-<tr><td>{img}</td></tr>
+<tr><td style="padding:4px 0 4px;font:14px Arial,sans-serif;color:{C['mute']}">{esc(period)} · otwartych postępowań teraz: {n_open}</td></tr>
+<tr><td style="font:13px Arial,sans-serif;color:{C['mute']}">Kliknij program, aby zobaczyć go we wszystkich województwach, albo województwo, aby otworzyć to postępowanie.</td></tr>
 {''.join(rows)}
+{img}
 <tr><td style="padding:24px 0"><a href="{esc(DASH)}" style="display:inline-block;background:{C['ink']};color:#fff;text-decoration:none;font:600 15px Arial,sans-serif;padding:11px 20px;border-radius:6px">Otwórz dashboard →</a></td></tr>
 <tr><td style="padding:0 0 24px;font:12px Arial,sans-serif;color:{C['mute']}">Raport wygenerowany automatycznie z danych portali konkursowych 16 oddziałów NFZ ({esc(data['wygenerowano'][:16].replace('T', ' '))}).</td></tr>
 </table></td></tr></table></body></html>"""
 
 
 def text_version(groups, period):
-    lines = [f"Konkursy NFZ na programy lekowe – {period}", ""]
-    for g, lab in (("ogl", "Nowe"), ("roz", "Rozstrzygnięte"), ("uni", "Unieważnione/odwołane"), ("inne", "Inne"), ("dok", "Nowe dokumenty")):
-        for i in groups[g]:
-            lines.append(f"[{lab}] {i['nr']} {i['nazwa']} – {i['woj']} (OW {i['ow']}) {i['numer']}")
+    lines = [f"Konkursy NFZ na programy lekowe – {period}"]
+    for g, lab in SECTIONS:
+        lines += ["", lab.upper()]
+        progs = by_program(groups[g])
+        lines += [f"- {p['nr']} {p['nazwa']}: " + ", ".join(sorted(w[0] for w in p["woj"])) for p in progs] or ["- brak"]
     lines += ["", f"Dashboard: {DASH}"]
     return "\n".join(lines)
 
 
 def subject(mode, groups, now):
-    n = {g: len(v) for g, v in groups.items()}
-    parts = [pl_n(n["ogl"], "nowe postępowanie", "nowe postępowania", "nowych postępowań") if n["ogl"] else "",
-             pl_n(n["roz"], "rozstrzygnięcie", "rozstrzygnięcia", "rozstrzygnięć") if n["roz"] else "",
-             pl_n(n["uni"], "unieważnienie/odwołanie", "unieważnienia/odwołania", "unieważnień/odwołań") if n["uni"] else "",
-             pl_n(n["inne"], "inna zmiana", "inne zmiany", "innych zmian") if n["inne"] else "",
-             pl_n(n["dok"], "postępowanie z nowymi dokumentami", "postępowania z nowymi dokumentami", "postępowań z nowymi dokumentami") if n["dok"] else ""]
-    s = ", ".join(p for p in parts if p) or "bez zmian"
-    return (f"Konkursy NFZ – tydzień do {now:%d.%m}: {s}" if mode == "tydzien" else f"Konkursy NFZ: {s}")
+    n = {g: len(groups[g]) for g, _ in SECTIONS}
+    s = f"ogłoszone {n['ogl']} · rozstrzygnięte {n['roz']} · anulowane {n['uni']}"
+    return f"Konkursy NFZ – tydzień do {now:%d.%m}: {s}" if mode == "tydzien" else f"Konkursy NFZ: {s}"
 
 
 def send(msg):
@@ -241,8 +250,8 @@ def main():
     build(site)
     data = json.loads((site / "data.json").read_text(encoding="utf-8"))
     groups = classify(changes, data["rekordy"], data["programy"])
-    if mode == "zmiany" and not any(groups.values()):
-        print("Zmiany nie dotyczą żadnego postępowania – pomijam.")
+    if mode == "zmiany" and not any(groups[g] for g, _ in SECTIONS):
+        print("Brak ogłoszeń, rozstrzygnięć i anulowań – e-mail nie jest wysyłany.")
         return
     png = tmp / "kafelki.png"
     try:

@@ -250,7 +250,7 @@ function showProg(p,scroll=true){cur=p;const rs=R.filter(r=>r.p===p).sort((a,b)=
  pp.innerHTML=`<div class="pp-head"><div><p class="sub" style="font-size:13px;text-transform:uppercase;letter-spacing:.05em;font-weight:700">Program lekowy</p><h2>${nr(p)}${esc(PN[p])}</h2><p class="sub">Postępowania w ${Object.keys(last).length} z 16 OW · ${c("ogl")} otwartych · ${c("roz")} rozstrzygniętych · ${c("uni")} unieważnionych/odwołanych · ${winners.length} wybranych ośrodków</p></div><button class="close" id="ppx">Zamknij ✕</button></div>
  <div class="strip">${OW.map(([o,nm,city])=>{const r=last[o];return `<div class="${r?"c-"+cls(r.s):""}" title="${nm}${r?": "+r.s:" – brak postępowania"}"><b style="font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${city}</b>${r?(cls(r.s)==="ogl"?"otwarte":cls(r.s)==="roz"?"rozstrz.":"uniew."):"–"}</div>`}).join("")}</div>
  <p class="sub" style="font-size:13px;margin-bottom:12px">Kafelek pokazuje stan najnowszego postępowania w danym OW.</p>
- <div class="scroll"><table class="stack"><thead><tr><th>Województwo</th><th>Status</th><th>Ogłoszono</th><th>Ostatnia zmiana</th><th>Wybrany ośrodek</th><th>Dokumenty</th></tr></thead><tbody>${rs.map(r=>`<tr><td class="prog">${OWN[r.ow][1]}<small>${esc(r.n)}</small></td><td><span class="stamp s-${cls(r.s)}">${esc(r.s)}</span></td><td class="nw">${fd(r.dp)}.${r.dp.slice(0,4)}</td><td class="nw">${fd(r.dz)}.${r.dz.slice(0,4)}</td><td class="win">${r.w.length?r.w.map(esc).join("<br>"):'<span style="color:var(--mute)">–</span>'}</td><td class="docs">${dl(r)}</td></tr>`).join("")}</tbody></table></div>`;
+ <div class="scroll"><table class="stack"><thead><tr><th>Województwo</th><th>Status</th><th>Ogłoszono</th><th>Ostatnia zmiana</th><th>Wybrany ośrodek</th><th>Dokumenty</th></tr></thead><tbody>${rs.map(r=>`<tr data-n="${esc(r.n)}"><td class="prog">${OWN[r.ow][1]}<small>${esc(r.n)}</small></td><td><span class="stamp s-${cls(r.s)}">${esc(r.s)}</span></td><td class="nw">${fd(r.dp)}.${r.dp.slice(0,4)}</td><td class="nw">${fd(r.dz)}.${r.dz.slice(0,4)}</td><td class="win">${r.w.length?r.w.map(esc).join("<br>"):'<span style="color:var(--mute)">–</span>'}</td><td class="docs">${dl(r)}</td></tr>`).join("")}</tbody></table></div>`;
  pp.hidden=false;document.getElementById("ppx").onclick=()=>{pp.hidden=true;cur=null};
  if(!recent.includes(p)){recent.unshift(p);recent.length=Math.min(recent.length,5)}
  document.getElementById("recent").innerHTML=recent.length?`<span class="sub" style="font-size:13px;align-self:center">Ostatnio:</span>`+recent.map(x=>`<button data-p="${x}">${NR[x]||esc(PN[x].slice(0,18))+"…"}</button>`).join(""):"";
@@ -317,7 +317,12 @@ document.getElementById("kpis").addEventListener("click",e=>{const b=e.target.cl
  if(t==="open")go(document.getElementById("open-p"));
  else if(t.startsWith("wk-"))go(document.getElementById(t));
  else{tab=t==="hOW"?"ow":"mx";year=t==="h2026"?2026:0;document.getElementById("t-mx").setAttribute("aria-selected",tab==="mx");document.getElementById("t-ow").setAttribute("aria-selected",tab==="ow");drawF();drawH();go(document.getElementById("hist-h"))}});
-{const hp=new URLSearchParams(location.hash.slice(1)).get("p");if(hp&&PN[hp])showProg(hp)}
+// link z maila: #p=<program>[&n=<numer postępowania>] – panel programu, wiersz postępowania i jego szczegóły
+function fromHash(){const q=new URLSearchParams(location.hash.slice(1)),hp=q.get("p"),hn=q.get("n");if(!hp||!PN[hp])return;
+ showProg(hp,!hn);if(!hn)return;
+ const r=R.find(x=>x.p===hp&&x.n===hn),tr=[...pp.querySelectorAll("tr[data-n]")].find(t=>t.dataset.n===hn);
+ if(r&&tr){tr.scrollIntoView({block:"center"});flash(tr);setTimeout(()=>detail(r,tr,true),150)}}
+fromHash();addEventListener("hashchange",fromHash);
 }).catch(e=>{console.error(e);document.getElementById("h1").textContent="Nie udało się wczytać danych."});
 </script>
 </body>
