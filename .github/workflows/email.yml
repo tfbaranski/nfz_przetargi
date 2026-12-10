@@ -1,12 +1,13 @@
 name: email
-# Raport e-mail raz dziennie o 7:30 UTC (8:30 czasu polskiego zimą, 9:30 latem): po porannym scrape-cloud (5:30 UTC),
-# po przebiegach scrape-pl (co 3 h) i po przebudowie serwisu programylekowe.info.pl (7:00 UTC).
+# Raport e-mail raz dziennie, zaraz po udanym porannym przebiegu scrape-cloud (z harmonogramu; GitHub
+# uruchamia go z opóźnieniem, np. 8:09 zamiast 6:30). Dane z komputera z polskim IP (scrape-pl, co 3 h)
+# są już wtedy w repozytorium. Nieudany przebieg = brak maila (Tomasz 2026-12-10).
 # Wtorek–niedziela: zmiany od ostatniej wysyłki (tylko gdy są). Poniedziałek: podsumowanie tygodnia (zawsze).
 # Ustawienia SMTP w sekretach repozytorium: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO.
-# Dopóki SMTP_HOST jest pusty, workflow tylko zapisuje podgląd raportu jako artefakt.
 on:
-  schedule:
-    - cron: "30 7 * * *"
+  workflow_run:
+    workflows: [scrape-cloud]
+    types: [completed]
   workflow_dispatch:
     inputs:
       tryb:
@@ -21,6 +22,8 @@ jobs:
   raport:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # po workflow_run: tylko udany przebieg z harmonogramu (ręczne uruchomienia scrapera nie wysyłają maila)
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'schedule')
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -37,7 +40,7 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
           TRYB="${{ github.event.inputs.tryb }}"
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
             if [ "$(date -u +%u)" = "1" ]; then TRYB=tydzien; else TRYB=zmiany; fi
           fi
           python scripts/email_report.py "${TRYB:-zmiany}"
