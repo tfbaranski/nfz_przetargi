@@ -5,8 +5,8 @@
  "url": "https://www-2.nfz-lublin.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-10T09:08:06+01:00",
- "ostatnia_proba": "2026-12-10T09:08:06+01:00",
+ "aktualizacja": "2026-12-10T11:53:54+01:00",
+ "ostatnia_proba": "2026-12-10T11:53:54+01:00",
  "liczba": 44,
  "records": [
   {
@@ -1450,6 +1450,15 @@
    "okres": "2026-07-01 - 2031-06-30",
    "rok": 2026,
    "opis": "",
+   "ow": "03",
+   "woj": "lubelskie",
+   "program": "LECZENIE DOROSŁYCH CHORYCH NA CIĘŻKĄ ANEMIĘ APLASTYCZNĄ",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [
+    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
+   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 03-26-000341/SZP/03/5/03.0000.427.02/01 (2026-03-03)",
@@ -1473,15 +1482,6 @@
      "typ": "rtf"
     }
    ],
-   "ow": "03",
-   "woj": "lubelskie",
-   "program": "LECZENIE DOROSŁYCH CHORYCH NA CIĘŻKĄ ANEMIĘ APLASTYCZNĄ",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [
-    "ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
-   ],
-   "wynik_pobrany": true,
    "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|ODDZIAŁ HEMATOLOGICZNY 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11524| 2|ZAMOJSKI SZPITAL NIEPUBLICZNY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ|22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|PORADNIA HEMATOLOGICZNA 22-400 ZAMOŚĆ ul. PEOWIAKÓW 1|11559|",
    "program_nr": "B.127",
    "program_kod_nfz": "03.0000.427.02",
