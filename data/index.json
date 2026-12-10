@@ -13,8 +13,8 @@
    "ow": "02",
    "woj": "kujawsko-pomorskie",
    "ok": true,
-   "aktualizacja": "2026-12-10T14:59:53+01:00",
-   "ostatnia_proba": "2026-12-10T14:59:53+01:00",
+   "aktualizacja": "2026-12-10T17:48:03+01:00",
+   "ostatnia_proba": "2026-12-10T17:48:03+01:00",
    "liczba": 5,
    "runner": "pl"
   },
@@ -22,8 +22,8 @@
    "ow": "03",
    "woj": "lubelskie",
    "ok": true,
-   "aktualizacja": "2026-12-10T14:59:53+01:00",
-   "ostatnia_proba": "2026-12-10T14:59:53+01:00",
+   "aktualizacja": "2026-12-10T17:48:03+01:00",
+   "ostatnia_proba": "2026-12-10T17:48:03+01:00",
    "liczba": 44,
    "runner": "pl"
   },
@@ -86,7 +86,7 @@
    "woj": "podlaskie",
    "ok": false,
    "aktualizacja": "2026-12-10T11:53:54+01:00",
-   "ostatnia_proba": "2026-12-10T14:59:53+01:00",
+   "ostatnia_proba": "2026-12-10T17:48:03+01:00",
    "liczba": 8,
    "runner": "pl"
   },
@@ -129,9 +129,9 @@
   {
    "ow": "15",
    "woj": "wielkopolskie",
-   "ok": true,
+   "ok": false,
    "aktualizacja": "2026-12-10T14:59:53+01:00",
-   "ostatnia_proba": "2026-12-10T14:59:53+01:00",
+   "ostatnia_proba": "2026-12-10T17:48:03+01:00",
    "liczba": 54,
    "runner": "pl"
   },
