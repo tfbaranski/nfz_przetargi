@@ -3,10 +3,10 @@
  "woj": "podlaskie",
  "system": "ap-pubpst",
  "url": "https://sdsikch.nfz-bialystok.pl/ap-pubpst/",
- "ok": true,
- "blad": null,
+ "ok": false,
+ "blad": "RuntimeError('portal niedostępny (przerwa serwisowa lub błąd)')",
  "aktualizacja": "2026-12-10T11:53:54+01:00",
- "ostatnia_proba": "2026-12-10T11:53:54+01:00",
+ "ostatnia_proba": "2026-12-10T14:59:53+01:00",
  "liczba": 8,
  "records": [
   {
