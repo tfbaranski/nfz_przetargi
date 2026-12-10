@@ -1,0 +1,52 @@
+name: email
+# Raport e-mail raz dziennie o 7:30 UTC (8:30 czasu polskiego zimą, 9:30 latem): po porannym scrape-cloud (5:30 UTC),
+# po przebiegach scrape-pl (co 3 h) i po przebudowie serwisu programylekowe.info.pl (7:00 UTC).
+# Wtorek–niedziela: zmiany od ostatniej wysyłki (tylko gdy są). Poniedziałek: podsumowanie tygodnia (zawsze).
+# Ustawienia SMTP w sekretach repozytorium: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO.
+# Dopóki SMTP_HOST jest pusty, workflow tylko zapisuje podgląd raportu jako artefakt.
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+    inputs:
+      tryb:
+        description: "zmiany albo tydzien"
+        default: tydzien
+permissions:
+  contents: write
+concurrency:
+  group: email
+  cancel-in-progress: false
+jobs:
+  raport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install playwright==1.49.1 tzdata && python -m playwright install --with-deps chromium
+      - name: Raport
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          TRYB="${{ github.event.inputs.tryb }}"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$(date -u +%u)" = "1" ]; then TRYB=tydzien; else TRYB=zmiany; fi
+          fi
+          python scripts/email_report.py "${TRYB:-zmiany}"
+      - name: Podgląd raportu
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: podglad-raportu
+          path: _email/
+          if-no-files-found: ignore
+      - name: Zapis stanu wysyłki
+        run: python scripts/commit_data.py "Stan wysyłki raportu e-mail"

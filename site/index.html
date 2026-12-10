@@ -317,6 +317,7 @@ document.getElementById("kpis").addEventListener("click",e=>{const b=e.target.cl
  if(t==="open")go(document.getElementById("open-p"));
  else if(t.startsWith("wk-"))go(document.getElementById(t));
  else{tab=t==="hOW"?"ow":"mx";year=t==="h2026"?2026:0;document.getElementById("t-mx").setAttribute("aria-selected",tab==="mx");document.getElementById("t-ow").setAttribute("aria-selected",tab==="ow");drawF();drawH();go(document.getElementById("hist-h"))}});
+{const hp=new URLSearchParams(location.hash.slice(1)).get("p");if(hp&&PN[hp])showProg(hp)}
 }).catch(e=>{console.error(e);document.getElementById("h1").textContent="Nie udało się wczytać danych."});
 </script>
 </body>
