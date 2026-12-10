@@ -5,8 +5,8 @@
  "url": "https://snrl.nfz-warszawa.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T21:11:44+01:00",
- "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "aktualizacja": "2026-12-10T08:09:48+01:00",
+ "ostatnia_proba": "2026-12-10T08:09:48+01:00",
  "liczba": 18,
  "records": [
   {
@@ -19,13 +19,6 @@
    "okres": "2027-02-15 - 2031-12-31",
    "rok": 2027,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-27-000012/SZP/03/5/03.0000.475.02/01 (2026-11-26)",
@@ -42,6 +35,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.175",
    "program_kod_nfz": "03.0000.475.02",
    "program_nazwa_mz": "Leczenie chorych z zespołem Alagille’a",
@@ -57,13 +57,6 @@
    "okres": "2027-02-15 - 2031-12-31",
    "rok": 2027,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PRZEWLEKŁEGO ZAKRZEPOWO-ZATOROWEGO NADCIŚNIENIA PŁUCNEGO (CTEPH)",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-27-000011/SZP/03/5/03.0000.374.02/01 (2026-11-26)",
@@ -80,6 +73,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO ZAKRZEPOWO-ZATOROWEGO NADCIŚNIENIA PŁUCNEGO (CTEPH)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.74",
    "program_kod_nfz": "03.0000.374.02",
    "program_nazwa_mz": "Leczenie przewlekłego zakrzepowo-zatorowego nadciśnienia płucnego (CTEPH)",
@@ -95,13 +95,6 @@
    "okres": "2027-01-29 - 2031-12-31",
    "rok": 2027,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-27-000010/SZP/03/5/03.0000.483.02/01 (2026-11-19)",
@@ -118,6 +111,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNYM ZAPALENIEM DRÓG ŻÓŁCIOWYCH (PBC)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.183",
    "program_kod_nfz": "03.0000.483.02",
    "program_nazwa_mz": "Leczenie pacjentów z pierwotnym zapaleniem dróg żółciowych (PBC)",
@@ -133,13 +133,6 @@
    "okres": "2027-01-29 - 2031-12-31",
    "rok": 2027,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-27-000009/SZP/03/5/03.0000.482.02/01 (2026-11-19)",
@@ -156,6 +149,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.182",
    "program_kod_nfz": "03.0000.482.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
@@ -171,13 +171,6 @@
    "okres": "2027-01-29 - 2031-12-31",
    "rok": 2027,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-27-000008/SZP/03/5/03.0000.481.02/01 (2026-11-19)",
@@ -194,6 +187,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "ELIMINACJA TOKSYCZNEGO STĘŻENIA METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.181",
    "program_kod_nfz": "03.0000.481.02",
    "program_nazwa_mz": "Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci",
@@ -209,13 +209,6 @@
    "okres": "2027-01-29 - 2031-12-31",
    "rok": 2027,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNEA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-27-000007/SZP/03/5/03.0000.480.02/01 (2026-11-19)",
@@ -232,6 +225,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE CHORYCH Z DYSTROFIĄ MIĘŚNIOWĄ DUCHENNEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.180",
    "program_kod_nfz": "03.0000.480.02",
    "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
@@ -493,13 +493,6 @@
    "okres": "2026-04-15 - 2031-03-31",
    "rok": 2026,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-26-000104/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
@@ -516,6 +509,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -531,13 +531,6 @@
    "okres": "2026-04-15 - 2031-03-31",
    "rok": 2026,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-26-000103/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
@@ -554,6 +547,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -569,13 +569,6 @@
    "okres": "2026-04-15 - 2031-03-31",
    "rok": 2026,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-26-000102/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
@@ -592,6 +585,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -607,13 +607,6 @@
    "okres": "2026-04-15 - 2031-03-31",
    "rok": 2026,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-26-000101/SZP/03/5/03.0000.478.02/01 (2026-02-12)",
@@ -630,6 +623,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -645,13 +645,6 @@
    "okres": "2026-04-01 - 2031-03-31",
    "rok": 2026,
    "opis": "",
-   "ow": "07",
-   "woj": "mazowieckie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 07-26-000035/SZP/03/5/03.0000.370.02/01 (2026-01-15)",
@@ -668,6 +661,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "07",
+   "woj": "mazowieckie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.70",
    "program_kod_nfz": "03.0000.370.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobami siatkówki",

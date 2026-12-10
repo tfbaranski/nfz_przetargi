@@ -5,8 +5,8 @@
  "url": "https://sds.nfz-olsztyn.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T21:11:44+01:00",
- "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "aktualizacja": "2026-12-10T08:09:48+01:00",
+ "ostatnia_proba": "2026-12-10T08:09:48+01:00",
  "liczba": 27,
  "records": [
   {
@@ -19,13 +19,6 @@
    "okres": "2027-01-07 - 2030-06-30",
    "rok": 2027,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 14-27-000008/SZP/03/5/03.0000.482.02/01 (2026-11-25)",
@@ -42,6 +35,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBĄ VON HIPPEL-LINDAU",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.182",
    "program_kod_nfz": "03.0000.482.02",
    "program_nazwa_mz": "Leczenie pacjentów z chorobą von Hippel-Lindau",
@@ -249,13 +249,6 @@
    "okres": "2026-04-01 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 14-26-000081/SZP/03/5/03.0000.478.02/01 (2026-02-13)",
@@ -272,6 +265,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PRZEWLEKŁEGO PIERWOTNEGO ZESPOŁU BÓLOWEGO PĘCHERZA MOCZOWEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -335,13 +335,6 @@
    "okres": "2026-04-01 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 14-26-000079/SZP/03/5/03.0000.475.02/01 (2026-02-13)",
@@ -358,6 +351,13 @@
      "typ": "zip"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.175",
    "program_kod_nfz": "03.0000.475.02",
    "program_nazwa_mz": "Leczenie chorych z zespołem Alagille’a",
@@ -421,13 +421,6 @@
    "okres": "2026-03-12 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Plik zpo do postępowania nr 14-26-000059/SZP/03/5/03.0000.477.02/01 (2026-01-16)",
@@ -444,6 +437,13 @@
      "typ": "rtf"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.177",
    "program_kod_nfz": "03.0000.477.02",
    "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
@@ -507,13 +507,6 @@
    "okres": "2026-03-12 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Plik zpo do postępowania nr 14-26-000057/SZP/03/5/03.0000.475.02/01 (2026-01-16)",
@@ -530,6 +523,13 @@
      "typ": "rtf"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.175",
    "program_kod_nfz": "03.0000.475.02",
    "program_nazwa_mz": "Leczenie chorych z zespołem Alagille’a",
@@ -979,13 +979,6 @@
    "okres": "2026-03-12 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Plik zpo do postępowania nr 14-26-000047/SZP/03/5/03.0000.432.02/01 (2026-01-16)",
@@ -1002,6 +995,13 @@
      "typ": "rtf"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "ZAPOBIEGANIE REAKTYWACJI CYTOMEGALOWIRUSA (CMV) I ROZWOJOWI CHOROBY U SEROPOZYTYWNYCH WZGLĘDEM CMV PACJENTÓW, KTÓRZY BYLI PODDANI ZABIEGOWI PRZESZCZEPIENIA ALLOGENICZNYCH KRWIOTWÓRCZYCH KOMÓREK MACIERZYSTYCH",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.132",
    "program_kod_nfz": "03.0000.432.02",
    "program_nazwa_mz": "Zapobieganie reaktywacji cytomegalowirusa (CMV) i rozwojowi choroby u seropozytywnych względem CMV pacjentów, którzy byli poddani zabiegowi przeszczepienia allogenicznych krwiotwórczych komórek macierzystych",
@@ -1017,13 +1017,6 @@
    "okres": "2026-03-12 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Plik zpo do postępowania nr 14-26-000046/SZP/03/5/03.0000.402.02/01 (2026-01-16)",
@@ -1040,6 +1033,13 @@
      "typ": "rtf"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.102.FM",
    "program_kod_nfz": "03.0000.402.02",
    "program_nazwa_mz": "Leczenie chorych na rdzeniowy zanik mięśni",
@@ -1103,13 +1103,6 @@
    "okres": "2026-03-12 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE PACJENTÓW Z GRUCZOLAKORAKIEM TRZUSTKI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Plik zpo do postępowania nr 14-26-000044/SZP/03/5/03.0000.385.02/01 (2026-01-16)",
@@ -1126,6 +1119,13 @@
      "typ": "rtf"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z GRUCZOLAKORAKIEM TRZUSTKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.85",
    "program_kod_nfz": "03.0000.385.02",
    "program_nazwa_mz": "Leczenie pacjentów z gruczolakorakiem trzustki",
@@ -1141,13 +1141,6 @@
    "okres": "2026-03-12 - 2030-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Plik zpo do postępowania nr 14-26-000043/SZP/03/5/03.0000.375.02/01 (2026-01-16)",
@@ -1164,6 +1157,13 @@
      "typ": "rtf"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.75",
    "program_kod_nfz": "03.0000.375.02",
    "program_nazwa_mz": "Leczenie pacjentów z układowymi zapaleniami naczyń",
@@ -1179,13 +1179,6 @@
    "okres": "2026-02-10 - 2027-06-30",
    "rok": 2026,
    "opis": "",
-   "ow": "14",
-   "woj": "warmińsko-mazurskie",
-   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Plik zpo do postępowania nr 14-26-000017/SZP/03/5/03.0000.402.02/01 (2025-12-01)",
@@ -1202,6 +1195,13 @@
      "typ": "rtf"
     }
    ],
+   "ow": "14",
+   "woj": "warmińsko-mazurskie",
+   "program": "LECZENIE CHORYCH NA RDZENIOWY ZANIK MIĘŚNI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.102.FM",
    "program_kod_nfz": "03.0000.402.02",
    "program_nazwa_mz": "Leczenie chorych na rdzeniowy zanik mięśni",

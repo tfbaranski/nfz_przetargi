@@ -5,8 +5,8 @@
  "url": "https://swiadczeniodawcy.nfz-opole.pl/CLO_WO/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T21:11:44+01:00",
- "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "aktualizacja": "2026-12-10T08:09:48+01:00",
+ "ostatnia_proba": "2026-12-10T08:09:48+01:00",
  "liczba": 18,
  "records": [
   {
@@ -17,13 +17,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.05.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -33,6 +26,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.39",
    "program_kod_nfz": "03.0000.339.02",
    "program_nazwa_mz": "Leczenie wtórnej nadczynności przytarczyc u pacjentów leczonych nerkozastępczo dializami",
@@ -46,15 +46,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.05.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -71,6 +62,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26",
    "program_nr": "B.18",
    "program_kod_nfz": "03.0000.318.02",
@@ -85,15 +85,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.05.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Szpital Wojewódzki w Opolu spółka z ograniczoną odpowiedzialnością, 08R/10063"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -110,6 +101,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Wojewódzki w Opolu spółka z ograniczoną odpowiedzialnością, 08R/10063"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 Oddział Kliniczny Hematologii, 4070-087 odpowiedzialnością, 08R/10063 Onkologii Hematologicznej i Chorób Wewnętrznych Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA HEMATOLOGICZNA 1070-035 odpowiedzialnością, 08R/10063 Opole ul. Katowicka 64",
    "program_nr": "B.169",
    "program_kod_nfz": "03.0000.469.02",
@@ -124,15 +124,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.05.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -149,6 +140,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 Poradnia endokrynologiczna dla 1031-166 dzieci Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ PEDIATRII Z 4401-113 PODODDZIAŁEM PEDIATRII I ALERGOLOGII Opole ul. Aleja Wincentego Witosa 26",
    "program_nr": "B.19",
    "program_kod_nfz": "03.0000.319.02",
@@ -163,13 +163,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -186,6 +179,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE NISKOROSŁYCH DZIECI Z SOMATOTROPINOWĄ NIEDOCZYNNOŚCIĄ PRZYSADKI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.19",
    "program_kod_nfz": "03.0000.319.02",
    "program_nazwa_mz": "Leczenie niskorosłych osób z somatotropinową niedoczynnością przysadki w okresie wzrastania",
@@ -199,13 +199,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -215,6 +208,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE DZIECI I MŁODZIEŻY CHORYCH NA GLEJAKA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.177",
    "program_kod_nfz": "03.0000.477.02",
    "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",
@@ -228,13 +228,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -244,6 +237,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH NA STWARDNIENIE ZANIKOWE BOCZNE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.176",
    "program_kod_nfz": "03.0000.476.02",
    "program_nazwa_mz": "Leczenie chorych na stwardnienie zanikowe boczne",
@@ -257,13 +257,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -273,6 +266,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE WTÓRNEJ NADCZYNNOŚCI PRZYTARCZYC U PACJENTÓW LECZONYCH NERKOZASTĘPCZO DIALIZAMI",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.39",
    "program_kod_nfz": "03.0000.339.02",
    "program_nazwa_mz": "Leczenie wtórnej nadczynności przytarczyc u pacjentów leczonych nerkozastępczo dializami",
@@ -286,13 +286,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI NA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -309,6 +302,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PRZEDWCZESNEGO DOJRZEWANIA PŁCIOWEGO U DZIECI LUB ZAGRAŻAJĄCEJ PATOLOGICZNEJ NISKOROSŁOŚCI NA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.18",
    "program_kod_nfz": "03.0000.318.02",
    "program_nazwa_mz": "Leczenie przedwczesnego dojrzewania płciowego u dzieci lub zagrażającej patologicznej niskorosłości na skutek szybko postępującego dojrzewania płciowego",
@@ -322,13 +322,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -345,6 +338,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.169",
    "program_kod_nfz": "03.0000.469.02",
    "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
@@ -358,13 +358,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -374,6 +367,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PACJENTÓW Z NIEREAGUJĄCYM LUB OPORNYM NA LECZENIE ZAKAŻENIEM WIRUSEM CYTOMEGALII (CMV)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.168",
    "program_kod_nfz": "03.0000.468.02",
    "program_nazwa_mz": "Leczenie pacjentów z niereagującym lub opornym na leczenie zakażeniem wirusem cytomegalii (CMV)",
@@ -387,15 +387,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -412,6 +403,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZAAWANSOWANYM NOWOTWOREM PODŚCIELISKOWYM PRZEWODU POKARMOWEGO (GIST)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A KLINIKA ONKOLOGII Z 4242-002 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 ODCINKIEM DZIENNYM OPOLE ul. Katowicka 66A 2 Samodzielny Publiczny Zakład Opieki Zdrowotnej - Opolskie Opole Katowicka 66A PORADNIA CHEMIOTERAPII 1242-009 Centrum Onkologii im.prof.T.Koszarowskiego, 08R/10061 OPOLE ul. Katowicka 66A",
    "program_nr": "B.172",
    "program_kod_nfz": "03.0000.472.02",
@@ -426,15 +426,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -451,6 +442,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE PACJENTÓW Z PIERWOTNĄ NEFROPATIĄ IGA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 PORADNIA NEFROLOGICZNA 1130-054 Opole ul. Aleja Wincentego Witosa 26 2 Uniwersytecki Szpital Kliniczny w Opolu, 08R/10066 Opole Aleja Wincentego Witosa 26 ODDZIAŁ NEFROLOGII Opole ul. 4130-011 Aleja Wincentego Witosa 26",
    "program_nr": "B.171",
    "program_kod_nfz": "03.0000.471.02",
@@ -465,13 +465,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -481,6 +474,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH NA ATAKSJĘ FRIEDREICHA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.174",
    "program_kod_nfz": "03.0000.474.02",
    "program_nazwa_mz": "Leczenie chorych na ataksję Friedreicha",
@@ -494,13 +494,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA W PRZEBIEGU DZIEDZICZNE",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -510,6 +503,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE DOROSŁYCH PACJENTÓW Z POLINEUROPATIĄ W I LUB II STADIUM ZAAWANSOWANIA W PRZEBIEGU DZIEDZICZNE",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.170",
    "program_kod_nfz": "03.0000.470.02",
    "program_nazwa_mz": "Leczenie dorosłych pacjentów z polineuropatią w I lub II stadium zaawansowania w przebiegu dziedzicznej amyloidozy transtyretynowej",
@@ -523,15 +523,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Szpital Wojewódzki w Opolu spółka z ograniczoną odpowiedzialnością, 08R/10063"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -548,6 +539,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z CIĘŻKĄ POSTACIĄ ŁYSIENIA PLACKOWATEGO",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Szpital Wojewódzki w Opolu spółka z ograniczoną odpowiedzialnością, 08R/10063"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 ODDZIAŁ KLINICZNY 4200-007 odpowiedzialnością, 08R/10063 DERMATOLOGII Opole ul. Katowicka 64 2 Szpital Wojewódzki w Opolu spółka z ograniczoną Opole Augustyna Kośnego 53 PORADNIA 1200-038 odpowiedzialnością, 08R/10063 SKÓRNO-WENEROLOGICZNA Opole ul. Katowicka 64",
    "program_nr": "B.173",
    "program_kod_nfz": "03.0000.473.02",
@@ -562,13 +562,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -585,6 +578,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM HIPEREOZYNOFILOWYM (HES)",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.169",
    "program_kod_nfz": "03.0000.469.02",
    "program_nazwa_mz": "Leczenie chorych z zespołem hipereozynofilowym (HES)",
@@ -598,13 +598,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "08",
-   "woj": "opolskie",
-   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -614,6 +607,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "08",
+   "woj": "opolskie",
+   "program": "LECZENIE CHORYCH Z ZESPOŁEM ALAGILLEA",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.175",
    "program_kod_nfz": "03.0000.475.02",
    "program_nazwa_mz": "Leczenie chorych z zespołem Alagille’a",

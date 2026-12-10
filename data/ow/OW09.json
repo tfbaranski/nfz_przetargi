@@ -5,8 +5,8 @@
  "url": "https://konkurs.nfz-rzeszow.pl/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T21:11:44+01:00",
- "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "aktualizacja": "2026-12-10T08:09:48+01:00",
+ "ostatnia_proba": "2026-12-10T08:09:48+01:00",
  "liczba": 17,
  "records": [
   {
@@ -104,13 +104,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "15.01.2027 - 30.06.2027",
    "rok": 2027,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.180, B.181, B.182, B.183",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -127,6 +120,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.180, B.181, B.182, B.183",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.180",
    "program_kod_nfz": "03.0000.480.02",
    "program_nazwa_mz": "Leczenie chorych z dystrofią mięśniową Duchenne’a",
@@ -169,13 +169,6 @@
    "obszar": "Powiat",
    "okres": "01.09.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.162 Rzeszów",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -185,6 +178,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162 Rzeszów",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.162",
    "program_kod_nfz": "03.0000.462.02",
    "program_nazwa_mz": "Leczenie pacjentów z kardiomiopatią",
@@ -198,15 +198,6 @@
    "obszar": "Powiat",
    "okres": "01.09.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.162 leczenie pacjentów z kardiomiopatią",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -223,6 +214,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162 leczenie pacjentów z kardiomiopatią",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18",
    "program_nr": "B.162",
    "program_kod_nfz": "03.0000.462.02",
@@ -237,13 +237,6 @@
    "obszar": "Powiat",
    "okres": "01.09.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.162 leczenie pacjentów z kardiomiopatią",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -260,6 +253,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162 leczenie pacjentów z kardiomiopatią",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.162",
    "program_kod_nfz": "03.0000.462.02",
    "program_nazwa_mz": "Leczenie pacjentów z kardiomiopatią",
@@ -273,13 +273,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.07.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.162",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -296,6 +289,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.162",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.162",
    "program_kod_nfz": "03.0000.462.02",
    "program_nazwa_mz": "Leczenie pacjentów z kardiomiopatią",
@@ -309,15 +309,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.06.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.65",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Kliniczny Szpital Wojewódzki im. Św. Jadwigi Królowej w Rzeszowie, 09R/010046"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -334,6 +325,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.65",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Kliniczny Szpital Wojewódzki im. Św. Jadwigi Królowej w Rzeszowie, 09R/010046"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Oddział Onkohematologii Dziecięcej 4249-162 Rzeszowie, 09R/010046 Rzeszów ul. Lwowska 60",
    "program_nr": "B.65",
    "program_kod_nfz": "03.0000.365.02",
@@ -348,13 +348,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.05.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "Konkurs ofert na program B.65",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -371,6 +364,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "Konkurs ofert na program B.65",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.65",
    "program_kod_nfz": "03.0000.365.02",
    "program_nazwa_mz": "Leczenie chorych na ostrą białaczkę limfoblastyczną",
@@ -384,15 +384,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.31 i B.178",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -409,6 +400,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.178",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ KARDIOLOGII z 4100-002 PODODDZIAŁEM INTENSYWNEGO NADZORU KARDIOLOGICZNEGO Przemyśl ul. Monte Cassino 18 2 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 PORADNIA KARDIOLOGICZNA 1100-055 Przemyśl ul. Monte Cassino 18",
    "program_nr": "B.31",
    "program_kod_nfz": "03.0000.331.02",
@@ -423,13 +423,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.31 i B.178",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -439,6 +432,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.178",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -452,16 +452,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.03.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.31 i B.150",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037",
-    "Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, 09R/010040"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -478,6 +468,16 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.150",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037",
+    "Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, 09R/010040"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 Poradnia reumatologiczna Przemyśl 1280-093 ul. Monte Cassino 18 2 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 PORADNIA REUMATOLOGICZNA 1280-178 09R/010040 Krosno ul. Korczyńska 57 3 Wojewódzki Szpital im. Św.Ojca Pio w Przemyślu, 09R/010037 Przemyśl Monte Cassino 18 ODDZIAŁ REUMATOLOGICZNY 4280-017 Przemyśl ul. Monte Cassino 18 4 Wojewódzki Szpital Podkarpacki im. Jana Pawła II w Krośnie, Krosno Korczyńska 57 ODDZIAŁ REUMATOLOGICZNY 4280-025 09R/010040 Krosno ul. Korczyńska 57",
    "program_nr": "B.150",
    "program_kod_nfz": "03.0000.450.02",
@@ -492,13 +492,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.03.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.31 i B.150",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -515,6 +508,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.31 i B.150",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.31",
    "program_kod_nfz": "03.0000.331.02",
    "program_nazwa_mz": "Leczenie tętniczego nadciśnienia płucnego (TNP)",
@@ -528,15 +528,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "22.01.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.176 i B.177",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszowie, 09R/010046"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -553,6 +544,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.176 i B.177",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszowie, 09R/010046"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Poradnia Neurologiczna Rzeszów 1220-028 Rzeszowie, 09R/010046 ul. Lwowska 60 2 Kliniczny Szpital Wojewódzki Nr 2 im. Św. Jadwigi Królowej w Rzeszów Lwowska 60 Klinika Neurologii z Pododdziałem 4220-005 Rzeszowie, 09R/010046 Leczenia Udaru Mózgu Rzeszów ul. Lwowska 60",
    "program_nr": "B.176",
    "program_kod_nfz": "03.0000.476.02",
@@ -567,13 +567,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "22.01.2026 - 30.06.2027",
    "rok": 2026,
-   "ow": "09",
-   "woj": "podkarpackie",
-   "program": "B.176 i B.177",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -583,6 +576,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "09",
+   "woj": "podkarpackie",
+   "program": "B.176 i B.177",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.177",
    "program_kod_nfz": "03.0000.477.02",
    "program_nazwa_mz": "Leczenie dzieci i młodzieży chorych na glejaka",

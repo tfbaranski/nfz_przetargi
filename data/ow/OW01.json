@@ -5,8 +5,8 @@
  "url": "https://aplikacje.nfz-wroclaw.pl/CLO_WO/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T21:11:44+01:00",
- "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "aktualizacja": "2026-12-10T08:09:48+01:00",
+ "ostatnia_proba": "2026-12-10T08:09:48+01:00",
  "liczba": 12,
  "records": [
   {
@@ -17,15 +17,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.12.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.12.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -42,6 +33,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.12.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Oddział Kliniczny Neurologii 4220-407 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213 2 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 PORADNIA NEUROLOGICZNA 1220-352 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213",
    "program_nr": "B.170",
    "program_kod_nfz": "03.0000.470.02",
@@ -56,15 +56,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.12.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.12.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -81,6 +72,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.12.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 ODDZIAŁ KLINICZNY ONKOLOGII I 4071-479 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 HEMATOLOGII DZIECIĘCEJ Z PODODDZIAŁEM WZMOZONEGO NADZORU WROCŁAW ul. BOROWSKA 213 2 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Poradnia Przykliniczna 1071-483 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 Hematologiczna dla Dzieci WROCŁAW ul. BOROWSKA 213",
    "program_nr": "B.164",
    "program_kod_nfz": "03.0000.464.02",
@@ -95,15 +95,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.12.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.12.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -120,6 +111,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.12.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ Wrocław Rudolfa Weigla 5 Oddział Kardiologiczny Wrocław ul. 4100-009 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Rudolfa Weigla 5 WE WROCŁAWIU, 3101277 2 4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ Wrocław Rudolfa Weigla 5 PORADNIA KARDIOLOGICZNA 1100-054 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Wrocław ul. Rudolfa Weigla 5 WE WROCŁAWIU, 3101277",
    "program_nr": "B.101",
    "program_kod_nfz": "03.0000.401.02",
@@ -134,15 +134,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.12.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.12.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -159,6 +150,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.12.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ Wrocław Rudolfa Weigla 5 Oddział Kardiologiczny Wrocław ul. 4100-009 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Rudolfa Weigla 5 WE WROCŁAWIU, 3101277 2 4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ Wrocław Rudolfa Weigla 5 PORADNIA KARDIOLOGICZNA 1100-054 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Wrocław ul. Rudolfa Weigla 5 WE WROCŁAWIU, 3101277",
    "program_nr": "B.162",
    "program_kod_nfz": "03.0000.462.02",
@@ -173,15 +173,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.09.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.09.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -198,6 +189,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.09.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 ODDZIAŁ KLINICZNY PEDIATRII I 4241-477 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 ONKOLOGII DLA DZIECI WROCŁAW ul. BOROWSKA 213 2 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Poradnia Przykliniczna 1241-482 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 Onkologiczna dla Dzieci WROCŁAW ul. BOROWSKA 213",
    "program_nr": "B.177",
    "program_kod_nfz": "03.0000.477.02",
@@ -212,17 +212,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.09.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.09.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
-    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277",
-    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY WE WROCŁAWIU, 3101057"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -239,6 +228,17 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.09.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
+    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY WE WROCŁAWIU, 3101057"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Oddział Kliniczny Nefrologii 4130-246 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213 2 4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ Wrocław Rudolfa Weigla 5 Poradnia Nefrologiczna Wrocław ul. 1130-269 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Rudolfa Weigla 5 WE WROCŁAWIU, 3101277 3 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 PORADNIA NEFROLOGICZNA 1130-350 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213 4 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY WE Wrocław Henryka Michała Oddział Nefrologiczny z 4130-076 WROCŁAWIU, 3101057 Kamieńskiego 73A pododdziałem diabetologicznym, pododdziałem transplantacyjnym Wrocław-Psie Pole ul. Henryka Michała Kamieńskiego 73a 5 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY WE Wrocław Henryka Michała PORADNIA NEFROLOGICZNA 1130-010 WROCŁAWIU, 3101057 Kamieńskiego 73A Wrocław-Psie Pole ul. Henryka Michała Kamieńskiego 73a",
    "program_nr": "B.171",
    "program_kod_nfz": "03.0000.471.02",
@@ -253,16 +253,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.09.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.09.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
-    "DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I HEMATOLOGII, 3101054"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -279,6 +269,16 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.09.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
+    "DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I HEMATOLOGII, 3101054"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 PORADNIA 1650-227 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 TRANSPLANTOLOGICZNA WROCŁAW ul. BOROWSKA 213 2 DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I Wrocław Ludwika Hirszfelda 12 Oddział hematologiczny Wrocław ul. 4070-084 HEMATOLOGII, 3101054 Grabiszyńska 105 3 DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I Wrocław Ludwika Hirszfelda 12 Poradnia hematologiczna Wrocław 1070-105 HEMATOLOGII, 3101054 ul. Grabiszyńska 105 4 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Oddział Kliniczny Transplantacji 4650-247 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213",
    "program_nr": "B.168",
    "program_kod_nfz": "03.0000.468.02",
@@ -293,19 +293,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.09.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "2026_KO_LSZ-PL_01.09.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I HEMATOLOGII, 3101054",
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
-    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277",
-    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY WE WROCŁAWIU, 3101057",
-    "WIELOSPECJALISTYCZNY SZPITAL -SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W ZGORZELCU, 3401029"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -322,6 +309,19 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "2026_KO_LSZ-PL_01.09.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I HEMATOLOGII, 3101054",
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
+    "4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ WE WROCŁAWIU, 3101277",
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY WE WROCŁAWIU, 3101057",
+    "WIELOSPECJALISTYCZNY SZPITAL -SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W ZGORZELCU, 3401029"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I Wrocław Ludwika Hirszfelda 12 Poradnia onkologiczna III Wrocław 1240-143 HEMATOLOGII, 3101054 ul. Grabiszyńska 105 2 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Oddział Onkologii Klinicznej z 4240-458 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 Dziennym Oddziałem Onkologii WROCŁAW ul. BOROWSKA 213 3 4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ Wrocław Rudolfa Weigla 5 Oddział Onkologii Klinicznej 4240-007 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Wrocław ul. Rudolfa Weigla 5 WE WROCŁAWIU, 3101277 4 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 PORADNIA ONKOLOGICZNA 1240-345 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213 5 DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I Wrocław Ludwika Hirszfelda 12 Poradnia chemioterapii Wrocław pl. 1242-021 HEMATOLOGII, 3101054 Ludwika Hirszfelda 12 6 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY WE Wrocław Henryka Michała PORADNIA ONKOLOGICZNA 1240-018 WROCŁAWIU, 3101057 Kamieńskiego 73A Wrocław-Psie Pole ul. Henryka Michała Kamieńskiego 73a 7 DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I Wrocław Ludwika Hirszfelda 12 Oddział Onkologii Klinicznej 4242-125 HEMATOLOGII, 3101054 Wrocław ul. Grabiszyńska 105 8 4 WOJSKOWY SZPITAL KLINICZNY Z POLIKLINIKĄ Wrocław Rudolfa Weigla 5 PORADNIA ONKOLOGICZNA 1240-057 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ Wrocław ul. Rudolfa Weigla 5 WE WROCŁAWIU, 3101277 9 DOLNOŚLĄSKIE CENTRUM ONKOLOGII, PULMONOLOGII I Wrocław Ludwika Hirszfelda 12 Oddział onkologii 4242-012 HEMATOLOGII, 3101054 klinicznej/chemioterapii Wrocław pl. Ludwika Hirszfelda 12 10 WIELOSPECJALISTYCZNY SZPITAL -SAMODZIELNY Zgorzelec Lubańska 11-12 PORADNIA ONKOLOGICZNA 1240-136 PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W ZGORZELCU, ZGORZELEC ul. Lubańska 11-12 3401029",
    "program_nr": "B.172",
    "program_kod_nfz": "03.0000.472.02",
@@ -336,16 +336,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.04.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "LSZ-PL_KO_01.04.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W LEGNICY, 3301161",
-    "DOLNOŚLĄSKI SZPITAL SPECJALISTYCZNY IM. T. MARCINIAKA - CENTRUM MEDYCYNY RATUNKOWEJ, 3101061"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -362,6 +352,16 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "LSZ-PL_KO_01.04.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W LEGNICY, 3301161",
+    "DOLNOŚLĄSKI SZPITAL SPECJALISTYCZNY IM. T. MARCINIAKA - CENTRUM MEDYCYNY RATUNKOWEJ, 3101061"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W LEGNICY, Legnica Jarosława Iwaszkiewicza 5 ODDZIAŁ NEUROLOGICZNY 4220-013 3301161 LEGNICA ul. Jarosława Iwaszkiewicza 5 2 WOJEWÓDZKI SZPITAL SPECJALISTYCZNY W LEGNICY, Legnica Jarosława Iwaszkiewicza 5 Poradnia Neurologiczna LEGNICA 1220-156 3301161 ul. Jarosława Iwaszkiewicza 5 3 DOLNOŚLĄSKI SZPITAL SPECJALISTYCZNY IM. T. Wrocław gen. Augusta Emila PORADNIA NEUROLOGICZNA 1220-105 MARCINIAKA - CENTRUM MEDYCYNY RATUNKOWEJ, Fieldorfa 2 Wrocław-Fabryczna ul. gen. 3101061 Augusta Emila Fieldorfa 2 4 DOLNOŚLĄSKI SZPITAL SPECJALISTYCZNY IM. T. Wrocław gen. Augusta Emila ODDZIAŁ NEUROLOGII Z 4220-003 MARCINIAKA - CENTRUM MEDYCYNY RATUNKOWEJ, Fieldorfa 2 PODODDZIAŁEM UDAROWYM 3101061 Wrocław-Fabryczna ul. gen. Augusta Emila Fieldorfa 2",
    "program_nr": "B.176",
    "program_kod_nfz": "03.0000.476.02",
@@ -376,16 +376,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "LSZ-PL_KO_01.02.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
-    "Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, 3101059"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -402,6 +392,16 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "LSZ-PL_KO_01.02.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
+    "Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, 3101059"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Oddział Kliniczny Neurologii 4220-407 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213 2 Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, Wrocław Koszarowa 5 III ODDZIAŁ NEUROLOGII Z 4220-012 3101059 PODODDZIAŁEM UDAROWYM Wrocław-Psie Pole ul. Koszarowa 5 3 Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, Wrocław Koszarowa 5 PORADNIA NEUROLOGICZNA 1220-112 3101059 Wrocław-Psie Pole ul. Koszarowa 5 4 Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, Wrocław Koszarowa 5 PORADNIA NEUROLOGICZNA 1221-417 3101059 DLA DZIECI Wrocław-Psie Pole ul. Koszarowa 5 5 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 PORADNIA NEUROLOGICZNA 1220-352 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213 6 Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, Wrocław Koszarowa 5 PODODDZIAŁ NEUROLOGII 4221-406 3101059 Wrocław-Psie Pole ul. Koszarowa 5",
    "program_nr": "B.174",
    "program_kod_nfz": "03.0000.474.02",
@@ -416,16 +416,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.02.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "LSZ-PL_KO_01.02.2026",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
-    "Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, 3101059"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -442,6 +432,16 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "LSZ-PL_KO_01.02.2026",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109",
+    "Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, 3101059"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Oddział Kliniczny Neurologii 4220-407 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213 2 Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, Wrocław Koszarowa 5 III ODDZIAŁ NEUROLOGII Z 4220-012 3101059 PODODDZIAŁEM UDAROWYM Wrocław-Psie Pole ul. Koszarowa 5 3 Wojewódzki Szpital Specjalistyczny im.J.Gromkowskiego, Wrocław Koszarowa 5 PORADNIA NEUROLOGICZNA 1220-112 3101059 Wrocław-Psie Pole ul. Koszarowa 5 4 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 PORADNIA NEUROLOGICZNA 1220-352 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 WROCŁAW ul. BOROWSKA 213",
    "program_nr": "B.176",
    "program_kod_nfz": "03.0000.476.02",
@@ -456,15 +456,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "01.01.2026 - 30.06.2029",
    "rok": 2026,
-   "ow": "01",
-   "woj": "dolnośląskie",
-   "program": "R2_LSZ-PL_01.01.2025",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -481,6 +472,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "01",
+   "woj": "dolnośląskie",
+   "program": "R2_LSZ-PL_01.01.2025",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 ODDZIAŁ KLINICZNY ONKOLOGII I 4071-479 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 HEMATOLOGII DZIECIĘCEJ Z PODODDZIAŁEM WZMOZONEGO NADZORU WROCŁAW ul. BOROWSKA 213 2 UNIWERSYTECKI SZPITAL KLINICZNY IM. JANA Wrocław Borowska 213 Poradnia Przykliniczna 1071-483 MIKULICZA-RADECKIEGO WE WROCŁAWIU, 3101109 Hematologiczna dla Dzieci WROCŁAW ul. BOROWSKA 213",
    "program_nr": "B.132",
    "program_kod_nfz": "03.0000.432.02",

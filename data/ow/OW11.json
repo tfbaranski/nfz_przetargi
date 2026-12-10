@@ -5,8 +5,8 @@
  "url": "https://konkurs.nfz-gdansk.pl/CLO_WO/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-09T21:11:44+01:00",
- "ostatnia_proba": "2026-12-09T21:11:44+01:00",
+ "aktualizacja": "2026-12-10T08:09:48+01:00",
+ "ostatnia_proba": "2026-12-10T08:09:48+01:00",
  "liczba": 10,
  "records": [
   {
@@ -162,13 +162,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "29.09.2026 - 31.12.2027",
    "rok": 2026,
-   "ow": "11",
-   "woj": "pomorskie",
-   "program": "na okres 29.09.2026 r. - 31.12.2027 r.",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -178,6 +171,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 29.09.2026 r. - 31.12.2027 r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -191,15 +191,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "29.09.2026 - 31.12.2027",
    "rok": 2026,
-   "ow": "11",
-   "woj": "pomorskie",
-   "program": "na okres 29.09.2026 r. - 31.12.2027 r.",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Uniwersyteckie Centrum Kliniczne, 000005"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -216,6 +207,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 29.09.2026 r. - 31.12.2027 r.",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersyteckie Centrum Kliniczne, 000005"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA OKULISTYCZNA 1600-334 Gdańsk ul. Mariana Smoluchowskiego 17",
    "program_nr": "B.179",
    "program_kod_nfz": "03.0000.479.02",
@@ -230,13 +230,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "04.05.2026 - 31.12.2027",
    "rok": 2026,
-   "ow": "11",
-   "woj": "pomorskie",
-   "program": "na okres 04.05.2026-31.12.2027",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [],
-   "wynik_pobrany": false,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -246,6 +239,13 @@
      "typ": "pdf"
     }
    ],
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 04.05.2026-31.12.2027",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [],
+   "wynik_pobrany": false,
    "program_nr": "B.178",
    "program_kod_nfz": "03.0000.478.02",
    "program_nazwa_mz": "Leczenie przewlekłego pierwotnego zespołu bólowego pęcherza moczowego",
@@ -259,16 +259,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "06.02.2026 - 31.12.2027",
    "rok": 2026,
-   "ow": "11",
-   "woj": "pomorskie",
-   "program": "na okres 06.02.2025 - 31.12.2027",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "COPERNICUS Podmiot Leczniczy Spółka z ograniczoną odpowiedzialnością, 000085",
-    "Uniwersyteckie Centrum Kliniczne, 000005"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -285,6 +275,16 @@
      "typ": "pdf"
     }
    ],
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 06.02.2025 - 31.12.2027",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "COPERNICUS Podmiot Leczniczy Spółka z ograniczoną odpowiedzialnością, 000085",
+    "Uniwersyteckie Centrum Kliniczne, 000005"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 Kliniczny Oddział Neurologiczny 4220-170 odpowiedzialnością, 000085 Gdańskiego Uniwersytetu Medycznego Gdańsk Aleja Jana Pawła II 50 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA NEUROLOGICZNA 1220-318 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Neurologii Dorosłych Gdańsk 4220-113 ul. Mariana Smoluchowskiego 17 4 COPERNICUS Podmiot Leczniczy Spółka z ograniczoną Gdańsk Nowe Ogrody 1-6 PORADNIA NEUROLOGICZNA 1220-190 odpowiedzialnością, 000085 Gdańsk Aleja Jana Pawła II 50",
    "program_nr": "B.176",
    "program_kod_nfz": "03.0000.476.02",
@@ -299,15 +299,6 @@
    "obszar": "Brak podziału - cały obszar OW",
    "okres": "06.02.2026 - 31.12.2027",
    "rok": 2026,
-   "ow": "11",
-   "woj": "pomorskie",
-   "program": "na okres 06.02.2025 - 31.12.2027",
-   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
-   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
-   "wynik": [
-    "Uniwersyteckie Centrum Kliniczne, 000005"
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania",
@@ -324,6 +315,15 @@
      "typ": "pdf"
     }
    ],
+   "ow": "11",
+   "woj": "pomorskie",
+   "program": "na okres 06.02.2025 - 31.12.2027",
+   "pierwsze_wykrycie": "2026-12-09T21:11:44+01:00",
+   "ostatnia_zmiana": "2026-12-09T21:11:44+01:00",
+   "wynik": [
+    "Uniwersyteckie Centrum Kliniczne, 000005"
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "Identyfi- Adres miejsca L.p. Nazwa oferenta Adres oferenta kator udzielania świadczeń komórki 1 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGICZNA 1240-321 Gdańsk ul. Mariana Smoluchowskiego 17 2 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Onkologii i Radioterapii 4240-130 Gdańsk ul. Mariana Smoluchowskiego 17 3 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 PORADNIA ONKOLOGII 1241-349 DZIECIĘCEJ GDAŃSK ul. Dębinki 7 4 Uniwersyteckie Centrum Kliniczne, 000005 Gdańsk Dębinki 7 Klinika Pediatrii, Hematologii, 4401-126 Onkologii i Immunologii GDAŃSK ul. Dębinki 7",
    "program_nr": "B.177",
    "program_kod_nfz": "03.0000.477.02",
