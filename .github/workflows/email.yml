@@ -1,7 +1,8 @@
 name: email
-# Raport e-mail raz dziennie, zaraz po udanym porannym przebiegu scrape-cloud (z harmonogramu; GitHub
-# uruchamia go z opóźnieniem, np. 8:09 zamiast 6:30). Dane z komputera z polskim IP (scrape-pl, co 3 h)
-# są już wtedy w repozytorium. Nieudany przebieg = brak maila (Tomasz 2026-12-10).
+# Raport e-mail raz dziennie: po udanym porannym przebiegu scrape-cloud (z harmonogramu; GitHub uruchamia go
+# z opóźnieniem, np. 8:09 zamiast 6:30) czeka, aż programylekowe.info.pl/konkursy/ pokaże dane złożone po tym
+# przebiegu (scripts/wait_for_site.py, do ~5,5 h), i dopiero wtedy wysyła mail (Tomasz 2026-12-10: mail tylko,
+# gdy dane są już na dashboardzie). Nieudany przebieg albo brak aktualizacji serwisu = brak maila.
 # Wtorek–niedziela: zmiany od ostatniej wysyłki (tylko gdy są). Poniedziałek: podsumowanie tygodnia (zawsze).
 # Ustawienia SMTP w sekretach repozytorium: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO.
 on:
@@ -21,7 +22,7 @@ concurrency:
 jobs:
   raport:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 360
     # po workflow_run: tylko udany przebieg z harmonogramu (ręczne uruchomienia scrapera nie wysyłają maila)
     if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'schedule')
     steps:
@@ -30,7 +31,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
+      - name: Czekaj na aktualizację dashboardu
+        id: czekaj
+        if: github.event_name == 'workflow_run'
+        continue-on-error: true
+        run: python scripts/wait_for_site.py "${{ github.event.workflow_run.updated_at }}"
       - name: Raport
+        if: steps.czekaj.outcome != 'failure'
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
@@ -52,4 +59,5 @@ jobs:
           path: _email/
           if-no-files-found: ignore
       - name: Zapis stanu wysyłki
+        if: steps.czekaj.outcome != 'failure'
         run: python scripts/commit_data.py "Stan wysyłki raportu e-mail"
