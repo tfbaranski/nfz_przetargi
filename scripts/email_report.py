@@ -106,6 +106,24 @@ def pl_n(n, one, few, many):
     return f"{n} {many}"
 
 
+def week_from_records(data, since):
+    """Podsumowanie tygodnia z dat w dokumentach (jak sekcja „Ostatnie 7 dni” na dashboardzie),
+    a nie z dziennika zmian – dziennik zbierany jest dopiero od grudnia 2026."""
+    start = since.date().isoformat()
+    oww = {o["ow"]: o["woj"] for o in data["oddzialy"]}
+    groups = {k: [] for k in ("ogl", "roz", "uni", "inne", "dok")}
+    for r in data["rekordy"]:
+        p = data["programy"].get(r["p"], {})
+        base = {"ow": r["ow"], "woj": oww.get(r["ow"], ""), "numer": r["n"], "key": r["p"], "nr": p.get("nr", ""),
+                "nazwa": p.get("nazwa", ""), "w": r.get("w", []), "dok": ""}
+        if r["dp"] >= start:
+            groups["ogl"].append(dict(base, czas=dt.datetime.fromisoformat(r["dp"]).replace(tzinfo=TZ)))
+        if r["s"] != "Ogłoszone" and r.get("dzx") and r["dz"] >= start:
+            g = "roz" if r["s"].startswith("Roz") else "uni"
+            groups[g].append(dict(base, czas=dt.datetime.fromisoformat(r["dz"]).replace(tzinfo=TZ)))
+    return groups
+
+
 def serve_and_shoot(site: Path, png: Path):
     """Zrzut kafelków (nagłówek + .kpis) z lokalnie złożonego dashboardu."""
     from playwright.sync_api import sync_playwright
@@ -249,7 +267,10 @@ def main():
     site = tmp / "site"
     build(site)
     data = json.loads((site / "data.json").read_text(encoding="utf-8"))
-    groups = classify(changes, data["rekordy"], data["programy"])
+    if mode == "tydzien":
+        groups = week_from_records(data, since)
+    else:
+        groups = classify(changes, data["rekordy"], data["programy"])
     if mode == "zmiany" and not any(groups[g] for g, _ in SECTIONS):
         print("Brak ogłoszeń, rozstrzygnięć i anulowań – e-mail nie jest wysyłany.")
         return
