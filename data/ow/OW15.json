@@ -5,8 +5,8 @@
  "url": "https://szoi.nfz.poznan.pl/ap-pubpst/",
  "ok": true,
  "blad": null,
- "aktualizacja": "2026-12-10T02:52:31+01:00",
- "ostatnia_proba": "2026-12-10T02:52:31+01:00",
+ "aktualizacja": "2026-12-10T05:58:45+01:00",
+ "ostatnia_proba": "2026-12-10T05:58:45+01:00",
  "liczba": 54,
  "records": [
   {
@@ -551,7 +551,6 @@
    "obszar": "Grupa powiatów SUBREGION KALISKI lista powiatów",
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
-   "opis": "",
    "ow": "15",
    "woj": "wielkopolskie",
    "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
@@ -601,15 +600,6 @@
    "okres": "2026-01-01 - 2030-12-31",
    "rok": 2026,
    "opis": "",
-   "ow": "15",
-   "woj": "wielkopolskie",
-   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
-   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
-   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
-   "wynik": [
-    "LESZCZYŃSKIE CENTRUM MEDYCZNE \"VENTRICULUS\" SPÓŁKA Z O.O."
-   ],
-   "wynik_pobrany": true,
    "dokumenty": [
     {
      "nazwa": "Ogłoszenie postępowania nr 15-26-000122/SZP/03/5/03.0000.370.02/01 (2025-09-19)",
@@ -633,6 +623,15 @@
      "typ": "rtf"
     }
    ],
+   "ow": "15",
+   "woj": "wielkopolskie",
+   "program": "LECZENIE PACJENTÓW Z CHOROBAMI SIATKÓWKI",
+   "pierwsze_wykrycie": "2026-12-09T20:46:35+01:00",
+   "ostatnia_zmiana": "2026-12-09T20:46:35+01:00",
+   "wynik": [
+    "LESZCZYŃSKIE CENTRUM MEDYCZNE \"VENTRICULUS\" SPÓŁKA Z O.O."
+   ],
+   "wynik_pobrany": true,
    "wynik_tekst": "LP |Nazwa oferenta |Adres oferenta |Adres miejsca udzielania świadczeń |Identyfikator komórki | 1|LESZCZYŃSKIE CENTRUM MEDYCZNE \"VENTRICULUS\" SPÓŁKA Z O.O.|64-100 LESZNO ul. SŁOWIAŃSKA 41|OKULISTYKA - ZESPÓŁ CHIRURGII JEDNEGO DNIA 64-100 LESZNO ul. SŁOWIAŃSKA 41|49588|",
    "program_nr": "B.70",
    "program_kod_nfz": "03.0000.370.02",
