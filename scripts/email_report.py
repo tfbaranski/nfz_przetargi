@@ -275,10 +275,11 @@ def main():
         print("Brak ogłoszeń, rozstrzygnięć i anulowań – e-mail nie jest wysyłany.")
         return
     png = tmp / "kafelki.png"
-    try:
-        serve_and_shoot(site, png)
-    except Exception as e:  # raport bez obrazka jest lepszy niż brak raportu
-        print(f"Zrzut kafelków nieudany: {e!r}")
+    if "--kafelki" in args:  # zrzut kafelków wyłączony domyślnie (Tomasz 2026-12-10: obrazek nie otwiera się w Chrome)
+        try:
+            serve_and_shoot(site, png)
+        except Exception as e:
+            print(f"Zrzut kafelków nieudany: {e!r}")
     has_png = png.exists()
     body = render(mode, groups, period, data, has_png)
 
