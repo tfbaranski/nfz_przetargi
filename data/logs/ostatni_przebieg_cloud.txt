@@ -1,84 +1,85 @@
-Start 2026-12-11 08:03
-08:06:05 [OW01]   2026: 12 postępowań (portal podaje 12), stron 351
-08:06:08 [OW01]   2027: brak typu umowy PROGRAMY LEKOWE w filtrze
-08:07:24 [OW04]   2026: 15 postępowań (portal podaje 15), stron 344
-08:07:26 [OW04]   2027: brak typu umowy PROGRAMY LEKOWE w filtrze
-08:09:57 [OW05]   2026: 49 postępowań (portal podaje 49), stron 351
-08:12:13 [OW05]   2027: 4 postępowań (portal podaje 4), stron 351
-08:12:13 [OW05]     dokumenty: 05-27-000008/LSZ/03/5/03.0000.451.02/01 (Ogłoszenie)
-08:12:17 [OW05]     dokumenty: 05-27-000009/LSZ/03/5/03.0000.480.02/01 (Ogłoszenie)
-08:12:21 [OW05]     dokumenty: 05-27-000010/LSZ/03/5/03.0000.481.02/01 (Ogłoszenie)
-08:12:24 [OW05]     dokumenty: 05-27-000011/LSZ/03/5/03.0000.483.02/01 (Ogłoszenie)
-08:13:47 [OW06]   2026: 62 postępowań (portal podaje 62), stron 351
-08:13:50 [OW06]   2027: brak typu umowy PROGRAMY LEKOWE w filtrze
-08:13:57 [OW07]   2026: 12 postępowań na programy lekowe (z 120 wszystkich), stron 6
-08:13:57 [OW07]     dokumenty: 07-26-000010/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-08:14:37 [OW07]     dokumenty: 07-26-000011/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
-08:15:17 [OW07]     dokumenty: 07-26-000105/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
-08:15:57 [OW07]     dokumenty: 07-26-000106/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
-08:16:35 [OW07]     dokumenty: 07-26-000114/SZP/03/5/03.0000.479.02/01 (Roztrzygniete)
-08:17:13 [OW07]     dokumenty: 07-26-000115/SZP/03/5/03.0000.451.02/01 (Roztrzygniete)
-08:17:52 [OW07]     dokumenty: 07-26-000124/SZP/03/5/03.0000.464.02/01 (Roztrzygniete)
-08:18:32 [OW07]   2027: 6 postępowań na programy lekowe (z 22 wszystkich), stron 2
-08:26:12 [OW08]   2026: 18 postępowań (portal podaje 18), stron 341
-08:26:15 [OW08]   2027: brak typu umowy PROGRAMY LEKOWE w filtrze
-08:27:47 [OW09]   2026: 12 postępowań (portal podaje 12), stron 341
-08:29:20 [OW09]   2027: 5 postępowań (portal podaje 5), stron 341
-08:29:20 [OW09]     dokumenty: 09-27-001107/LSZ/03/5/03.0000.480.02/01 (Ogłoszenie)
-08:29:20 [OW09]     dokumenty: 09-27-001083/LSZ/03/5/01 (Ogłoszenie)
-08:29:21 [OW09]     dokumenty: 09-27-001085/LSZ/03/5/01 (Ogłoszenie)
-08:29:22 [OW09]     dokumenty: 09-27-001086/LSZ/03/5/01 (Ogłoszenie)
-08:30:51 [OW11]   2026: 5 postępowań (portal podaje 5), stron 351
-08:32:08 [OW11]   2027: 5 postępowań (portal podaje 5), stron 351
-08:32:08 [OW11]     dokumenty: 11-27-000013/LSZ/03/5/01 (Ogłoszenie)
-08:32:09 [OW11]     dokumenty: 11-27-000014/LSZ/03/5/01 (Ogłoszenie)
-08:32:10 [OW11]     dokumenty: 11-27-000015/LSZ/03/5/01 (Ogłoszenie)
-08:32:10 [OW11]     dokumenty: 11-27-000016/LSZ/03/5/01 (Ogłoszenie)
-08:32:11 [OW11]     dokumenty: 11-27-000017/LSZ/03/5/01 (Ogłoszenie)
-08:38:46 [OW12]   2026: 20 postępowań (portal podaje 20), stron 341
-08:42:46 [OW12]   2027: 2 postępowań (portal podaje 2), stron 341
-08:42:46 [OW12]     dokumenty: 12-27-000004/LSZ/03/5/01 (Ogłoszenie)
-08:42:48 [OW12]     dokumenty: 12-27-000005/LSZ/03/5/01 (Ogłoszenie)
-08:42:58 [OW13]   2026: 9 postępowań na programy lekowe (z 74 wszystkich), stron 4
-08:42:58 [OW13]     dokumenty: 13-26-000020/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-08:43:10 [OW13]     dokumenty: 13-26-000021/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-08:43:22 [OW13]     dokumenty: 13-26-000048/SZP/03/5/03.0000.375.02/01 (Roztrzygniete)
-08:43:55 [OW13]     dokumenty: 13-26-000080/SZP/03/5/03.0000.457.02/01 (Roztrzygniete)
-08:44:26 [OW13]   2027: 4 postępowań na programy lekowe (z 9 wszystkich), stron 1
-08:44:35 [OW14]   2026: 26 postępowań na programy lekowe (z 234 wszystkich), stron 12
-08:44:36 [OW14]     dokumenty: 14-26-000045/SZP/03/5/03.0000.396.02/01 (Roztrzygniete)
-08:44:55 [OW14]     dokumenty: 14-26-000048/SZP/03/5/03.0000.436.02/01 (Roztrzygniete)
-08:45:31 [OW14]     dokumenty: 14-26-000049/SZP/03/5/03.0000.459.02/01 (Roztrzygniete)
-08:46:08 [OW14]     dokumenty: 14-26-000050/SZP/03/5/03.0000.468.02/01 (Roztrzygniete)
-08:46:44 [OW14]     dokumenty: 14-26-000051/SZP/03/5/03.0000.469.02/01 (Roztrzygniete)
-08:47:12 [OW14]     dokumenty: 14-26-000052/SZP/03/5/03.0000.470.02/01 (Roztrzygniete)
-08:47:48 [OW14]     dokumenty: 14-26-000053/SZP/03/5/03.0000.471.02/01 (Roztrzygniete)
-08:48:25 [OW14]     dokumenty: 14-26-000054/SZP/03/5/03.0000.472.02/01 (Roztrzygniete)
-08:49:01 [OW14]     dokumenty: 14-26-000055/SZP/03/5/03.0000.473.02/01 (Roztrzygniete)
-08:49:37 [OW14]     dokumenty: 14-26-000056/SZP/03/5/03.0000.474.02/01 (Roztrzygniete)
-08:50:14 [OW14]     dokumenty: 14-26-000058/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-08:50:50 [OW14]     dokumenty: 14-26-000078/SZP/03/5/03.0000.375.02/01 (Roztrzygniete)
-08:51:27 [OW14]     dokumenty: 14-26-000080/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
-08:52:03 [OW14]     dokumenty: 14-26-000244/SZP/03/5/03.0000.469.02/01 (Roztrzygniete)
-08:52:40 [OW14]     dokumenty: 14-26-000248/SZP/03/5/03.0000.451.02/01 (Roztrzygniete)
-08:52:58 [OW14]     dokumenty: 14-26-000253/SZP/03/5/03.0000.453.02/01 (Roztrzygniete)
-08:53:34 [OW14]     dokumenty: 14-26-000254/SZP/03/5/03.0000.454.02/01 (Roztrzygniete)
-08:54:03 [OW14]   2027: 1 postępowań na programy lekowe (z 10 wszystkich), stron 1
-08:54:10 [OW16]   2026: 6 postępowań na programy lekowe (z 37 wszystkich), stron 2
-08:54:11 [OW16]     dokumenty: 16-26-000003/SZP/03/5/03.0000.447.02/01 (Roztrzygniete)
-08:54:51 [OW16]     dokumenty: 16-26-000022/SZP/03/5/03.0000.401.02/01 (Roztrzygniete)
-08:55:32 [OW16]     dokumenty: 16-26-000023/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
-08:56:10 [OW16]     dokumenty: 16-26-000024/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-08:56:51 [OW16]   2027: 0 postępowań na programy lekowe (z 4 wszystkich), stron 1
-OW01 dolnośląskie: OK, zmian 0, 138s
-OW04 lubuskie: OK, zmian 0, 78s
-OW05 łódzkie: OK, zmian 0, 302s
-OW06 małopolskie: OK, zmian 0, 81s
-OW07 mazowieckie: OK, zmian 0, 285s
-OW08 opolskie: OK, zmian 0, 460s
-OW09 podkarpackie: OK, zmian 0, 188s
-OW11 pomorskie: OK, zmian 0, 170s
-OW12 śląskie: OK, zmian 0, 638s
-OW13 świętokrzyskie: OK, zmian 0, 98s
-OW14 warmińsko-mazurskie: OK, zmian 0, 575s
-OW16 zachodniopomorskie: OK, zmian 0, 168s
+Start 2026-12-12 07:49
+07:51:13 [OW01]   2026: 12 postępowań (portal podaje 12), stron 351
+07:51:16 [OW01]   2027: brak typu umowy PROGRAMY LEKOWE w filtrze
+07:52:45 [OW04]   2026: 15 postępowań (portal podaje 15), stron 344
+07:52:47 [OW04]   2027: brak typu umowy PROGRAMY LEKOWE w filtrze
+07:54:26 [OW05]   2026: 49 postępowań (portal podaje 49), stron 351
+07:56:00 [OW05]   2027: 4 postępowań (portal podaje 4), stron 351
+07:56:00 [OW05]     dokumenty: 05-27-000008/LSZ/03/5/03.0000.451.02/01 (Ogłoszenie)
+07:56:01 [OW05]     dokumenty: 05-27-000009/LSZ/03/5/03.0000.480.02/01 (Ogłoszenie)
+07:56:05 [OW05]     dokumenty: 05-27-000010/LSZ/03/5/03.0000.481.02/01 (Ogłoszenie)
+07:56:07 [OW05]     dokumenty: 05-27-000011/LSZ/03/5/03.0000.483.02/01 (Ogłoszenie)
+07:57:43 [OW06]   2026: 62 postępowań (portal podaje 62), stron 351
+07:57:48 [OW06]   2027: pusta strona 2
+07:57:48 [OW06]   2027: 0 postępowań (portal podaje 0), stron 1
+07:57:55 [OW07]   2026: 12 postępowań na programy lekowe (z 120 wszystkich), stron 6
+07:57:56 [OW07]     dokumenty: 07-26-000010/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+07:58:40 [OW07]     dokumenty: 07-26-000011/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
+07:59:24 [OW07]     dokumenty: 07-26-000105/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
+07:59:55 [OW07]     dokumenty: 07-26-000106/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
+08:00:35 [OW07]     dokumenty: 07-26-000114/SZP/03/5/03.0000.479.02/01 (Roztrzygniete)
+08:01:14 [OW07]     dokumenty: 07-26-000115/SZP/03/5/03.0000.451.02/01 (Roztrzygniete)
+08:01:52 [OW07]     dokumenty: 07-26-000124/SZP/03/5/03.0000.464.02/01 (Roztrzygniete)
+08:02:34 [OW07]   2027: 6 postępowań na programy lekowe (z 22 wszystkich), stron 2
+08:12:53 [OW08]   2026: 18 postępowań (portal podaje 18), stron 341
+08:12:57 [OW08]   2027: brak typu umowy PROGRAMY LEKOWE w filtrze
+08:14:41 [OW09]   2026: 12 postępowań (portal podaje 12), stron 341
+08:16:18 [OW09]   2027: 5 postępowań (portal podaje 5), stron 341
+08:16:18 [OW09]     dokumenty: 09-27-001107/LSZ/03/5/03.0000.480.02/01 (Ogłoszenie)
+08:16:19 [OW09]     dokumenty: 09-27-001083/LSZ/03/5/01 (Ogłoszenie)
+08:16:19 [OW09]     dokumenty: 09-27-001085/LSZ/03/5/01 (Ogłoszenie)
+08:16:20 [OW09]     dokumenty: 09-27-001086/LSZ/03/5/01 (Ogłoszenie)
+08:18:24 [OW11]   2026: 5 postępowań (portal podaje 5), stron 351
+08:20:31 [OW11]   2027: 5 postępowań (portal podaje 5), stron 351
+08:20:31 [OW11]     dokumenty: 11-27-000013/LSZ/03/5/01 (Ogłoszenie)
+08:20:33 [OW11]     dokumenty: 11-27-000014/LSZ/03/5/01 (Ogłoszenie)
+08:20:34 [OW11]     dokumenty: 11-27-000015/LSZ/03/5/01 (Ogłoszenie)
+08:20:35 [OW11]     dokumenty: 11-27-000016/LSZ/03/5/01 (Ogłoszenie)
+08:20:36 [OW11]     dokumenty: 11-27-000017/LSZ/03/5/01 (Ogłoszenie)
+08:35:10 [OW12]   2026: 20 postępowań (portal podaje 20), stron 341
+08:42:37 [OW12]   2027: 2 postępowań (portal podaje 2), stron 341
+08:42:37 [OW12]     dokumenty: 12-27-000004/LSZ/03/5/01 (Ogłoszenie)
+08:42:43 [OW12]     dokumenty: 12-27-000005/LSZ/03/5/01 (Ogłoszenie)
+08:42:55 [OW13]   2026: 9 postępowań na programy lekowe (z 74 wszystkich), stron 4
+08:42:55 [OW13]     dokumenty: 13-26-000020/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+08:43:35 [OW13]     dokumenty: 13-26-000021/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+08:43:55 [OW13]     dokumenty: 13-26-000048/SZP/03/5/03.0000.375.02/01 (Roztrzygniete)
+08:44:25 [OW13]     dokumenty: 13-26-000080/SZP/03/5/03.0000.457.02/01 (Roztrzygniete)
+08:45:05 [OW13]   2027: 4 postępowań na programy lekowe (z 9 wszystkich), stron 1
+08:45:13 [OW14]   2026: 26 postępowań na programy lekowe (z 234 wszystkich), stron 12
+08:45:14 [OW14]     dokumenty: 14-26-000045/SZP/03/5/03.0000.396.02/01 (Roztrzygniete)
+08:45:34 [OW14]     dokumenty: 14-26-000048/SZP/03/5/03.0000.436.02/01 (Roztrzygniete)
+08:46:11 [OW14]     dokumenty: 14-26-000049/SZP/03/5/03.0000.459.02/01 (Roztrzygniete)
+08:46:39 [OW14]     dokumenty: 14-26-000050/SZP/03/5/03.0000.468.02/01 (Roztrzygniete)
+08:47:17 [OW14]     dokumenty: 14-26-000051/SZP/03/5/03.0000.469.02/01 (Roztrzygniete)
+08:47:54 [OW14]     dokumenty: 14-26-000052/SZP/03/5/03.0000.470.02/01 (Roztrzygniete)
+08:48:22 [OW14]     dokumenty: 14-26-000053/SZP/03/5/03.0000.471.02/01 (Roztrzygniete)
+08:48:59 [OW14]     dokumenty: 14-26-000054/SZP/03/5/03.0000.472.02/01 (Roztrzygniete)
+08:49:36 [OW14]     dokumenty: 14-26-000055/SZP/03/5/03.0000.473.02/01 (Roztrzygniete)
+08:50:13 [OW14]     dokumenty: 14-26-000056/SZP/03/5/03.0000.474.02/01 (Roztrzygniete)
+08:50:50 [OW14]     dokumenty: 14-26-000058/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+08:51:18 [OW14]     dokumenty: 14-26-000078/SZP/03/5/03.0000.375.02/01 (Roztrzygniete)
+08:51:56 [OW14]     dokumenty: 14-26-000080/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
+08:52:33 [OW14]     dokumenty: 14-26-000244/SZP/03/5/03.0000.469.02/01 (Roztrzygniete)
+08:53:01 [OW14]     dokumenty: 14-26-000248/SZP/03/5/03.0000.451.02/01 (Roztrzygniete)
+08:53:29 [OW14]     dokumenty: 14-26-000253/SZP/03/5/03.0000.453.02/01 (Roztrzygniete)
+08:54:06 [OW14]     dokumenty: 14-26-000254/SZP/03/5/03.0000.454.02/01 (Roztrzygniete)
+08:54:45 [OW14]   2027: 1 postępowań na programy lekowe (z 10 wszystkich), stron 1
+08:54:52 [OW16]   2026: 6 postępowań na programy lekowe (z 37 wszystkich), stron 2
+08:54:53 [OW16]     dokumenty: 16-26-000003/SZP/03/5/03.0000.447.02/01 (Roztrzygniete)
+08:55:16 [OW16]     dokumenty: 16-26-000022/SZP/03/5/03.0000.401.02/01 (Roztrzygniete)
+08:55:55 [OW16]     dokumenty: 16-26-000023/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
+08:56:34 [OW16]     dokumenty: 16-26-000024/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+08:57:16 [OW16]   2027: 0 postępowań na programy lekowe (z 4 wszystkich), stron 1
+OW01 dolnośląskie: OK, zmian 0, 131s
+OW04 lubuskie: OK, zmian 0, 91s
+OW05 łódzkie: OK, zmian 0, 204s
+OW06 małopolskie: OK, zmian 0, 96s
+OW07 mazowieckie: OK, zmian 0, 289s
+OW08 opolskie: OK, zmian 0, 619s
+OW09 podkarpackie: OK, zmian 0, 206s
+OW11 pomorskie: OK, zmian 0, 257s
+OW12 śląskie: OK, zmian 0, 1328s
+OW13 świętokrzyskie: OK, zmian 0, 139s
+OW14 warmińsko-mazurskie: OK, zmian 0, 579s
+OW16 zachodniopomorskie: OK, zmian 0, 151s
