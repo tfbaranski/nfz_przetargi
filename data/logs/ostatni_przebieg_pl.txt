@@ -1,45 +1,45 @@
-Start 2026-12-12 02:16
-02:16:18 [OW02]   2026: 5 postępowań na programy lekowe (z 53 wszystkich), stron 3
-02:16:18 [OW02]     dokumenty: 02-26-000057/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-02:16:56 [OW02]     dokumenty: 02-26-000058/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
-02:17:34 [OW02]     dokumenty: 02-26-000092/SZP/03/5/03.0000.409.02/01 (Roztrzygniete)
-02:18:10 [OW02]     dokumenty: 02-26-000093/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
-02:18:47 [OW02]     dokumenty: 02-26-000094/SZP/03/5/03.0000.479.02/01 (Roztrzygniete)
-02:19:25 [OW02]   2027: 0 postępowań na programy lekowe (z 19 wszystkich), stron 1
-02:19:38 [OW03]   2026: 34 postępowań na programy lekowe (z 404 wszystkich), stron 21
-02:19:39 [OW03]     dokumenty: 03-26-000269/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-02:20:07 [OW03]     dokumenty: 03-26-000270/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
-02:20:25 [OW03]     dokumenty: 03-26-000271/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
-02:20:54 [OW03]     dokumenty: 03-26-000337/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
-02:21:31 [OW03]     dokumenty: 03-26-000338/SZP/03/5/03.0000.379.02/01 (Roztrzygniete)
-02:21:58 [OW03]     dokumenty: 03-26-000339/SZP/03/5/03.0000.414.02/01 (Roztrzygniete)
-02:22:34 [OW03]     dokumenty: 03-26-000340/SZP/03/5/03.0000.415.02/01 (Roztrzygniete)
-02:23:11 [OW03]     dokumenty: 03-26-000341/SZP/03/5/03.0000.427.02/01 (Roztrzygniete)
-02:23:54 [OW03]     dokumenty: 03-26-000343/SZP/03/5/03.0000.431.02/01 (Roztrzygniete)
-02:24:21 [OW03]     dokumenty: 03-26-000344/SZP/03/5/03.0000.431.02/01 (Roztrzygniete)
-02:24:59 [OW03]     dokumenty: 03-26-000346/SZP/03/5/03.0000.432.02/01 (Roztrzygniete)
-02:25:38 [OW03]     dokumenty: 03-26-000347/SZP/03/5/03.0000.432.02/01 (Roztrzygniete)
-02:26:16 [OW03]     dokumenty: 03-26-000348/SZP/03/5/03.0000.322.02/01 (Roztrzygniete)
-02:26:52 [OW03]     dokumenty: 03-26-000349/SZP/03/5/03.0000.332.02/01 (Roztrzygniete)
-02:27:29 [OW03]     dokumenty: 03-26-000350/SZP/03/5/03.0000.355.02/01 (Roztrzygniete)
-02:28:06 [OW03]     dokumenty: 03-26-000351/SZP/03/5/03.0000.356.02/01 (Roztrzygniete)
-02:28:42 [OW03]     dokumenty: 03-26-000352/SZP/03/5/03.0000.412.02/01 (Roztrzygniete)
-02:29:10 [OW03]     dokumenty: 03-26-000354/SZP/03/5/03.0000.435.02/01 (Roztrzygniete)
-02:29:46 [OW03]     dokumenty: 03-26-000355/SZP/03/5/03.0000.337.02/01 (Roztrzygniete)
-02:30:25 [OW03]     dokumenty: 03-26-000356/SZP/03/5/03.0000.370.02/01 (Roztrzygniete)
-02:31:02 [OW03]     dokumenty: 03-26-000357/SZP/03/5/03.0000.370.02/01 (Roztrzygniete)
-02:31:39 [OW03]     dokumenty: 03-26-000358/SZP/03/5/03.0000.433.02/01 (Roztrzygniete)
-02:32:15 [OW03]     dokumenty: 03-26-000359/SZP/03/5/03.0000.339.02/01 (Roztrzygniete)
-02:32:43 [OW03]     dokumenty: 03-26-000360/SZP/03/5/03.0000.339.02/01 (Roztrzygniete)
-02:33:19 [OW03]     dokumenty: 03-26-000361/SZP/03/5/03.0000.339.02/01 (Roztrzygniete)
-02:34:08 [OW03]     dokumenty: 03-26-000362/SZP/03/5/03.0000.357.02/01 (Roztrzygniete)
-02:34:45 [OW03]     dokumenty: 03-26-000494/SZP/03/5/03.0000.479.02/01 (Roztrzygniete)
-02:35:22 [OW03]   2027: 10 postępowań na programy lekowe (z 19 wszystkich), stron 1
-02:35:23 [OW03]     dokumenty: 03-27-000001/SZP/03/5/03.0000.332.02/01 (Roztrzygniete)
-02:35:47 [OW03]     dokumenty: 03-27-000002/SZP/03/5/03.0000.355.02/01 (Roztrzygniete)
-02:36:20 [OW10] BŁĄD: RuntimeError('portal niedostępny (przerwa serwisowa lub błąd)')
-02:36:22 [OW15] BŁĄD: RuntimeError('portal niedostępny (przerwa serwisowa lub błąd)')
-OW02 kujawsko-pomorskie: OK, zmian 0, 194s
-OW03 lubelskie: OK, zmian 0, 1013s
+Start 2026-12-12 02:37
+02:37:08 [OW02]   2026: 5 postępowań na programy lekowe (z 53 wszystkich), stron 3
+02:37:09 [OW02]     dokumenty: 02-26-000057/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+02:37:45 [OW02]     dokumenty: 02-26-000058/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
+02:38:22 [OW02]     dokumenty: 02-26-000092/SZP/03/5/03.0000.409.02/01 (Roztrzygniete)
+02:38:59 [OW02]     dokumenty: 02-26-000093/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
+02:39:36 [OW02]     dokumenty: 02-26-000094/SZP/03/5/03.0000.479.02/01 (Roztrzygniete)
+02:40:14 [OW02]   2027: 0 postępowań na programy lekowe (z 19 wszystkich), stron 1
+02:40:28 [OW03]   2026: 34 postępowań na programy lekowe (z 404 wszystkich), stron 21
+02:40:29 [OW03]     dokumenty: 03-26-000269/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+02:40:57 [OW03]     dokumenty: 03-26-000270/SZP/03/5/03.0000.476.02/01 (Roztrzygniete)
+02:41:33 [OW03]     dokumenty: 03-26-000271/SZP/03/5/03.0000.477.02/01 (Roztrzygniete)
+02:42:00 [OW03]     dokumenty: 03-26-000337/SZP/03/5/03.0000.478.02/01 (Roztrzygniete)
+02:42:36 [OW03]     dokumenty: 03-26-000338/SZP/03/5/03.0000.379.02/01 (Roztrzygniete)
+02:43:13 [OW03]     dokumenty: 03-26-000339/SZP/03/5/03.0000.414.02/01 (Roztrzygniete)
+02:43:49 [OW03]     dokumenty: 03-26-000340/SZP/03/5/03.0000.415.02/01 (Roztrzygniete)
+02:44:26 [OW03]     dokumenty: 03-26-000341/SZP/03/5/03.0000.427.02/01 (Roztrzygniete)
+02:45:03 [OW03]     dokumenty: 03-26-000343/SZP/03/5/03.0000.431.02/01 (Roztrzygniete)
+02:45:39 [OW03]     dokumenty: 03-26-000344/SZP/03/5/03.0000.431.02/01 (Roztrzygniete)
+02:46:17 [OW03]     dokumenty: 03-26-000346/SZP/03/5/03.0000.432.02/01 (Roztrzygniete)
+02:46:54 [OW03]     dokumenty: 03-26-000347/SZP/03/5/03.0000.432.02/01 (Roztrzygniete)
+02:47:35 [OW03]     dokumenty: 03-26-000348/SZP/03/5/03.0000.322.02/01 (Roztrzygniete)
+02:48:11 [OW03]     dokumenty: 03-26-000349/SZP/03/5/03.0000.332.02/01 (Roztrzygniete)
+02:48:48 [OW03]     dokumenty: 03-26-000350/SZP/03/5/03.0000.355.02/01 (Roztrzygniete)
+02:49:24 [OW03]     dokumenty: 03-26-000351/SZP/03/5/03.0000.356.02/01 (Roztrzygniete)
+02:50:01 [OW03]     dokumenty: 03-26-000352/SZP/03/5/03.0000.412.02/01 (Roztrzygniete)
+02:50:37 [OW03]     dokumenty: 03-26-000354/SZP/03/5/03.0000.435.02/01 (Roztrzygniete)
+02:51:14 [OW03]     dokumenty: 03-26-000355/SZP/03/5/03.0000.337.02/01 (Roztrzygniete)
+02:51:50 [OW03]     dokumenty: 03-26-000356/SZP/03/5/03.0000.370.02/01 (Roztrzygniete)
+02:52:27 [OW03]     dokumenty: 03-26-000357/SZP/03/5/03.0000.370.02/01 (Roztrzygniete)
+02:53:03 [OW03]     dokumenty: 03-26-000358/SZP/03/5/03.0000.433.02/01 (Roztrzygniete)
+02:53:50 [OW03]     dokumenty: 03-26-000359/SZP/03/5/03.0000.339.02/01 (Roztrzygniete)
+02:54:27 [OW03]     dokumenty: 03-26-000360/SZP/03/5/03.0000.339.02/01 (Roztrzygniete)
+02:55:03 [OW03]     dokumenty: 03-26-000361/SZP/03/5/03.0000.339.02/01 (Roztrzygniete)
+02:55:40 [OW03]     dokumenty: 03-26-000362/SZP/03/5/03.0000.357.02/01 (Roztrzygniete)
+02:56:17 [OW03]     dokumenty: 03-26-000494/SZP/03/5/03.0000.479.02/01 (Roztrzygniete)
+02:56:55 [OW03]   2027: 10 postępowań na programy lekowe (z 19 wszystkich), stron 1
+02:56:56 [OW03]     dokumenty: 03-27-000001/SZP/03/5/03.0000.332.02/01 (Roztrzygniete)
+02:57:21 [OW03]     dokumenty: 03-27-000002/SZP/03/5/03.0000.355.02/01 (Roztrzygniete)
+02:57:50 [OW10] BŁĄD: RuntimeError('portal niedostępny (przerwa serwisowa lub błąd)')
+02:57:51 [OW15] BŁĄD: RuntimeError('portal niedostępny (przerwa serwisowa lub błąd)')
+OW02 kujawsko-pomorskie: OK, zmian 0, 191s
+OW03 lubelskie: OK, zmian 0, 1054s
 OW10 podlaskie: BŁĄD, zmian 0, 2s
 OW15 wielkopolskie: BŁĄD, zmian 0, 1s
